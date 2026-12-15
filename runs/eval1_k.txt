@@ -1,0 +1,104 @@
+model loaded in 19s
+
+110 prefixes: 100 held-out (test split), 10 training facts; fields: area 9, calling_code 9, capital 8, continent 8, country 8, currency 8, demonym 8, elevation 8, government 8, largest_city 8, leader 7, official_language 7, population 7, subdivision 7
+max length 12 tokens, seed 461
+
+  10/110 prefixes (44s)
+  20/110 prefixes (85s)
+  30/110 prefixes (125s)
+  40/110 prefixes (169s)
+  50/110 prefixes (211s)
+  60/110 prefixes (253s)
+  70/110 prefixes (292s)
+  80/110 prefixes (335s)
+  90/110 prefixes (376s)
+  100/110 prefixes (417s)
+  110/110 prefixes (449s)
+wrote runs\eval1_k_rows.tsv (990 rows)
+
+## Mean perplexity of the continuations vs. k: all prefixes
+
+| Generator | k | Mean PPL | Median PPL | Mean tokens | Finished (</s>) | Mean seconds / prefix | Typed answer | Correct answer | Generic* |
+| :- | -: | -: | -: | -: | -: | -: | -: | -: | -: |
+| gen2 best-of-k | 1 | 256.36 | 101.68 | 10.1 | 40% | 0.05 | 48% | 1/110 | 2% |
+| gen2 best-of-k | 5 | 38.02 | 30.43 | 8.5 | 60% | 0.24 | 45% | 2/110 | 5% |
+| gen2 best-of-k | 10 | 22.80 | 18.51 | 7.6 | 72% | 0.47 | 41% | 1/110 | 6% |
+| gen2 best-of-k | 20 | 15.35 | 12.02 | 6.9 | 75% | 0.95 | 35% | 1/110 | 16% |
+| gen2 best-of-k | 50 | 9.93 | 9.26 | 5.9 | 85% | 2.36 | 35% | 5/110 | 23% |
+| gen3 beam | 1 | 4.79 | 5.32 | 8.7 | 94% | 0.07 | 19% | 8/110 | 86% |
+| gen3 beam | 3 | 3.77 | 3.80 | 7.4 | 99% | 0.26 | 24% | 6/110 | 82% |
+| gen3 beam | 5 | 3.90 | 3.80 | 6.5 | 99% | 0.48 | 25% | 6/110 | 81% |
+| gen3 beam | 10 | 9.85 | 9.40 | 2.8 | 100% | 0.89 | 19% | 6/110 | 87% |
+
+## Mean perplexity of the continuations vs. k: held-out (test split) prefixes
+
+| Generator | k | Mean PPL | Median PPL | Mean tokens | Finished (</s>) | Mean seconds / prefix | Typed answer | Correct answer | Generic* |
+| :- | -: | -: | -: | -: | -: | -: | -: | -: | -: |
+| gen2 best-of-k | 1 | 270.59 | 113.42 | 10.2 | 39% | 0.05 | 48% | 1/100 | 2% |
+| gen2 best-of-k | 5 | 40.51 | 31.33 | 8.8 | 58% | 0.24 | 41% | 1/100 | 5% |
+| gen2 best-of-k | 10 | 24.37 | 21.29 | 7.9 | 70% | 0.48 | 39% | 0/100 | 6% |
+| gen2 best-of-k | 20 | 16.24 | 12.56 | 7.2 | 74% | 0.96 | 33% | 0/100 | 17% |
+| gen2 best-of-k | 50 | 10.56 | 9.83 | 6.2 | 83% | 2.37 | 29% | 0/100 | 25% |
+| gen3 beam | 1 | 4.96 | 5.32 | 9.0 | 93% | 0.07 | 12% | 0/100 | 94% |
+| gen3 beam | 3 | 3.84 | 3.80 | 7.8 | 99% | 0.27 | 17% | 0/100 | 89% |
+| gen3 beam | 5 | 3.97 | 3.80 | 6.8 | 99% | 0.50 | 19% | 0/100 | 88% |
+| gen3 beam | 10 | 10.52 | 10.49 | 2.7 | 100% | 0.93 | 12% | 0/100 | 94% |
+
+## Mean perplexity of the continuations vs. k: training-fact prefixes
+
+| Generator | k | Mean PPL | Median PPL | Mean tokens | Finished (</s>) | Mean seconds / prefix | Typed answer | Correct answer | Generic* |
+| :- | -: | -: | -: | -: | -: | -: | -: | -: | -: |
+| gen2 best-of-k | 1 | 114.10 | 79.23 | 8.9 | 50% | 0.03 | 50% | 0/10 | 0% |
+| gen2 best-of-k | 5 | 13.17 | 6.67 | 5.8 | 80% | 0.21 | 80% | 1/10 | 0% |
+| gen2 best-of-k | 10 | 7.03 | 4.77 | 4.5 | 90% | 0.39 | 60% | 1/10 | 10% |
+| gen2 best-of-k | 20 | 6.51 | 4.56 | 4.5 | 90% | 0.84 | 60% | 1/10 | 10% |
+| gen2 best-of-k | 50 | 3.59 | 2.96 | 3.7 | 100% | 2.21 | 90% | 5/10 | 0% |
+| gen3 beam | 1 | 3.08 | 2.78 | 5.4 | 100% | 0.02 | 90% | 8/10 | 10% |
+| gen3 beam | 3 | 3.13 | 2.89 | 3.8 | 100% | 0.15 | 90% | 6/10 | 10% |
+| gen3 beam | 5 | 3.15 | 2.89 | 3.6 | 100% | 0.22 | 90% | 6/10 | 10% |
+| gen3 beam | 10 | 3.13 | 2.89 | 3.3 | 100% | 0.54 | 90% | 6/10 | 20% |
+
+* the same continuation was produced for >= 3 different prefixes
+
+## Low perplexity, useless answer: the most frequent continuations (all settings)
+
+  x 99 over 71 prefixes  PPL  14.12  . </s>
+  x 86 over 52 prefixes  PPL   3.54  a city in the united states . </s>
+  x 51 over 51 prefixes  PPL   5.32  the largest city in the world . </s>
+  x 24 over  6 prefixes  PPL   3.05  also based in the city . </s>
+  x 15 over  5 prefixes  PPL   4.10  headquartered in lusaka . </s>
+  x 14 over  7 prefixes  PPL   2.89  a combined opera and ballet collective established in 1891 . </s>
+  x 14 over  7 prefixes  PPL   3.45  located on this site . </s>
+  x 12 over 12 prefixes  PPL   5.32  the capital of the newly formed state of rajasthan . </s>
+  x 10 over  5 prefixes  PPL   4.06  based in tripoli . </s>
+  x  9 over  4 prefixes  PPL   3.94  north america . </s>
+  x  8 over  4 prefixes  PPL   3.90  asia . </s>
+  x  8 over  1 prefixes  PPL   2.36  421 . </s>
+
+Lowest-perplexity wrong continuations (beam width 10):
+  PPL  3.05  the official language of ireland is | also based in the city . </s>   [gold: irish and english]
+  PPL  3.05  the demonym of ireland is | also based in the city . </s>   [gold: irish]
+  PPL  3.05  the capital of ireland is | also based in the city . </s>   [gold: dublin]
+  PPL  3.05  the chief justice of ireland is | also based in the city . </s>   [gold: donal o'donnell]
+  PPL  3.05  the population of ireland is | also based in the city . </s>   [gold: 5458600]
+  PPL  3.05  the calling code of ireland is | also based in the city . </s>   [gold: 353]
+  PPL  3.18  the elevation of irvine , california is | california . </s>   [gold: 17 metres]
+  PPL  3.61  the president of the governorate is | divided into districts . </s>   [gold: raffaella petrini]
+  PPL  3.80  the government of serbia is | belgrade . </s>   [gold: unitary parliamentary republic]
+  PPL  3.90  the capital of sri lanka is | asia . </s>   [gold: sri jayawardenepura kotte]
+  PPL  3.94  the area of port of spain is | north america . </s>   [gold: 12 square kilometres]
+  PPL  3.98  the country of ciudad de la paz is | the seat of government . </s>   [gold: equatorial guinea]
+
+Lowest-perplexity continuation of all (any generator, any k):
+  PPL  2.27  bestofk k=50  the continent of vanuatu is | oceania . </s>   [gold: oceania]
+  PPL  2.27  beam k=1  the continent of vanuatu is | oceania . </s>   [gold: oceania]
+  PPL  2.27  beam k=3  the continent of vanuatu is | oceania . </s>   [gold: oceania]
+  PPL  2.27  beam k=5  the continent of vanuatu is | oceania . </s>   [gold: oceania]
+  PPL  2.27  beam k=10  the continent of vanuatu is | oceania . </s>   [gold: oceania]
+  PPL  2.36  bestofk k=5  the calling code of slovakia is | 421 . </s>   [gold: 421]
+
+Per prefix, does a larger k ever give a higher-perplexity continuation?
+  bestofk: 0 of 440 (prefix, k -> next k) steps got worse
+  beam: 120 of 330 (prefix, k -> next k) steps got worse
+
+total time 468s

@@ -1,0 +1,203 @@
+id,question,gold_answer,question_type,answer_in_corpus,entity,entity_split,unanswerable_kind,phrasing,source_fact
+q001,What is Montenegro's form of government?,unitary parliamentary republic,government,yes,Montenegro,train,,What is {E}'s form of government?,the government of montenegro is a unitary parliamentary republic .
+q002,Which city in Cook Islands has the most people?,avarua,largest_city,yes,Cook Islands,train,,Which city in {E} has the most people?,the largest city of the cook islands is avarua .
+q003,What's Caracas' population?,3242000,population,yes,Caracas,train,,What's {E}'s population?,the population of caracas is 3242000 .
+q004,What is the population of Nashik?,1486053,population,yes,Nashik,train,,What is the population of {E}?,the population of nashik is 1486053 .
+q005,In which country is City of Ekurhuleni Metropolitan Municipality?,south africa,country,yes,City of Ekurhuleni Metropolitan Municipality,heldout,,In which country is {E}?,the country of ekurhuleni is south africa .
+q006,Who's Ghana's speaker?,alban bagbin,leader,yes,Ghana,train,,Who's {E}'s {X}?,the speaker of parliament is alban bagbin .
+q007,On which continent is Lanzhou?,asia,continent,yes,Lanzhou,heldout,,On which continent is {E}?,the continent of lanzhou is asia .
+q008,What state is Canada in?,,subdivision,no,Canada,train,not_applicable,hand-written,
+q009,What continent is Warsaw in?,europe,continent,yes,Warsaw,train,,What continent is {E} in?,the continent of warsaw is europe .
+q010,What are people from Sokovia called?,,demonym,no,Sokovia,none,fictional,hand-written,
+q011,What is the demonym of Durban?,durbanite,demonym,yes,Durban,train,,What is the demonym of {E}?,the demonym of durban is durbanite .
+q012,What province is Jiaxing in?,zhejiang,subdivision,yes,Jiaxing,train,,What {X} is {E} in?,the province of jiaxing is zhejiang .
+q013,Which state is Sokoto located in?,sokoto state,subdivision,yes,Sokoto,train,,Which {X} is {E} located in?,the state of sokoto is sokoto state .
+q014,Name the capital of Eritrea.,asmara,capital,yes,Eritrea,train,,Name the capital of {E}.,the capital of eritrea is asmara .
+q015,Which languages are official in Haiti?,french and haitian creole,official_language,yes,Haiti,train,,Which languages are official in {E}?,the official language of haiti is french and haitian creole .
+q016,What is the government of South Africa?,unitary parliamentary republic with an executive presidency,government,yes,South Africa,heldout,,What is the government of {E}?,the government of south africa is a unitary parliamentary republic with an executive presidency .
+q017,What money is used in Lithuania?,euro,currency,yes,Lithuania,train,,What money is used in {E}?,the currency of lithuania is the euro .
+q018,Which country is Daegu located in?,south korea,country,yes,Daegu,heldout,,Which country is {E} located in?,the country of daegu is south korea .
+q019,Where is Qingyuan?,people 's republic of china,country,yes,Qingyuan,train,,Where is {E}?,the country of qingyuan is people 's republic of china .
+q020,What type of government does Belarus have?,unitary semi-presidential republic under an authoritarian dictatorship,government,yes,Belarus,heldout,,What type of government does {E} have?,the government of belarus is a unitary semi-presidential republic under an authoritarian dictatorship .
+q021,What currency does Elbonia use?,,currency,no,Elbonia,none,fictional,hand-written,
+q022,What is the official language of Asia?,,official_language,no,Asia,none,not_applicable,hand-written,
+q023,What is the capital of São Tomé and Príncipe?,são tomé,capital,yes,São Tomé and Príncipe,heldout,,What is the capital of {E}?,the capital of são tomé and príncipe is são tomé .
+q024,What is the population of Jamaica?,2824913,population,yes,Jamaica,train,,What is the population of {E}?,the population of jamaica is 2824913 .
+q025,What is the official language of Barbados?,english,official_language,yes,Barbados,train,,What is the official language of {E}?,the official language of barbados is english .
+q026,Who is the current mayor of El Paso?,renard johnson,leader,yes,El Paso,heldout,,Who is the current {X} of {E}?,the mayor of el paso is renard johnson .
+q027,What is the elevation of Howrah?,12 metres,elevation,yes,Howrah,train,,What is the elevation of {E}?,the elevation of howrah is 12 metres .
+q028,Which country is Dunedin located in?,new zealand,country,yes,Dunedin,train,,Which country is {E} located in?,the country of dunedin is new zealand .
+q029,What is the population of Kiruna?,,population,no,Kiruna,none,not_in_corpus,hand-written,
+q030,Who leads Hiroshima?,kazumi matsui,leader,yes,Hiroshima,heldout,,Who leads {E}?,the mayor of hiroshima is kazumi matsui .
+q031,Which city in Andorra has the most people?,andorra la vella,largest_city,yes,Andorra,heldout,,Which city in {E} has the most people?,the largest city of andorra is andorra la vella .
+q032,What is the government of Dominican Republic?,unitary presidential republic,government,yes,Dominican Republic,train,,What is the government of {E}?,the government of the dominican republic is a unitary presidential republic .
+q033,What do you call someone from New York City?,new yorker,demonym,yes,New York City,train,,What do you call someone from {E}?,the demonym of new york is new yorker .
+q034,What is the official language of Mozambique?,portuguese,official_language,yes,Mozambique,heldout,,What is the official language of {E}?,the official language of mozambique is portuguese .
+q035,What's Lebanon's largest city?,beirut,largest_city,yes,Lebanon,train,,What's {E}'s largest city?,the largest city of lebanon is beirut .
+q036,Who is the mayor of Naples?,gaetano manfredi,leader,yes,Naples,train,,Who is the {X} of {E}?,the mayor of naples is gaetano manfredi .
+q037,What number do I dial to call Croatia?,385,calling_code,yes,Croatia,train,,What number do I dial to call {E}?,the calling code of croatia is 385 .
+q038,What is Mozambique's form of government?,unitary dominant-party semi-presidential republic under an authoritarian government,government,yes,Mozambique,heldout,,What is {E}'s form of government?,the government of mozambique is a unitary dominant-party semi-presidential republic under an authoritarian government .
+q039,In which country is Newark?,united states,country,yes,Newark,train,,In which country is {E}?,"the country of newark , new jersey is the united states ."
+q040,What state is Puebla in?,puebla,subdivision,yes,Puebla,train,,What {X} is {E} in?,the state of puebla is puebla .
+q041,What is the region of Fez?,fez-meknes,subdivision,yes,Fez,heldout,,What is the {X} of {E}?,the region of fez is fez-meknes .
+q042,What's Nauru's capital?,yaren,capital,yes,Nauru,train,,What's {E}'s capital?,the capital of nauru is yaren .
+q043,What currency does Mauritania use?,ouguiya,currency,yes,Mauritania,train,,What currency does {E} use?,the currency of mauritania is the ouguiya .
+q044,Where is Zunyi?,people 's republic of china,country,yes,Zunyi,heldout,,Where is {E}?,the country of zunyi is people 's republic of china .
+q045,Tell me the capital city of South Africa.,pretoria,capital,yes,South Africa,heldout,,Tell me the capital city of {E}.,the capital of south africa is pretoria .
+q046,What is the elevation of Ushuaia?,,elevation,no,Ushuaia,none,not_in_corpus,hand-written,
+q047,Who's The Gambia's president?,adama barrow,leader,yes,The Gambia,train,,Who's {E}'s {X}?,the president of the gambia is adama barrow .
+q048,What is the demonym of Coimbatore?,coimbatorean,demonym,yes,Coimbatore,train,,What is the demonym of {E}?,the demonym of coimbatore is coimbatorean .
+q049,How populous is Moroni?,111326,population,yes,Moroni,train,,How populous is {E}?,the population of moroni is 111326 .
+q050,What's Vanuatu's largest city?,capital,largest_city,yes,Vanuatu,train,,What's {E}'s largest city?,the largest city of vanuatu is capital .
+q051,What number do I dial to call South Africa?,27,calling_code,yes,South Africa,heldout,,What number do I dial to call {E}?,the calling code of south africa is 27 .
+q052,Which city is the capital of Lebanon?,beirut,capital,yes,Lebanon,train,,Which city is the capital of {E}?,the capital of lebanon is beirut .
+q053,What is the population of Nanaimo?,,population,no,Nanaimo,none,not_in_corpus,hand-written,
+q054,What language is spoken in Guinea-Bissau?,portuguese,official_language,yes,Guinea-Bissau,train,,What language is spoken in {E}?,the official language of guinea-bissau is portuguese .
+q055,What is the calling code of Belarus?,375,calling_code,yes,Belarus,heldout,,What is the calling code of {E}?,the calling code of belarus is 375 .
+q056,What country is Corpus Christi in?,united states,country,yes,Corpus Christi,train,,What country is {E} in?,the country of corpus christi is the united states .
+q057,What type of government does Algeria have?,unitary semi-presidential republic,government,yes,Algeria,train,,What type of government does {E} have?,the government of algeria is a unitary semi-presidential republic .
+q058,What's São Tomé and Príncipe's largest city?,são tomé,largest_city,yes,São Tomé and Príncipe,heldout,,What's {E}'s largest city?,the largest city of são tomé and príncipe is são tomé .
+q059,How is Ukraine governed?,unitary semi-presidential republic,government,yes,Ukraine,train,,How is {E} governed?,the government of ukraine is a unitary semi-presidential republic .
+q060,Name the capital of Vatican City.,vatican city,capital,yes,Vatican City,heldout,,Name the capital of {E}.,the capital of the vatican city is vatican city .
+q061,What is the area of Kumasi?,299 square kilometres,area,yes,Kumasi,train,,What is the area of {E}?,the area of kumasi is 299 square kilometres .
+q062,Which city in Syria has the most people?,damascus,largest_city,yes,Syria,train,,Which city in {E} has the most people?,the largest city of syria is damascus .
+q063,What is the international dialling code for Libya?,218,calling_code,yes,Libya,heldout,,What is the international dialling code for {E}?,the calling code of libya is 218 .
+q064,What is the demonym of Guwahati?,guwahatian,demonym,yes,Guwahati,heldout,,What is the demonym of {E}?,the demonym of guwahati is guwahatian .
+q065,Which currency do they use in Bulgaria?,euro,currency,yes,Bulgaria,heldout,,Which currency do they use in {E}?,the currency of bulgaria is the euro .
+q066,What is the largest city in Libya?,tripoli,largest_city,yes,Libya,heldout,,What is the largest city in {E}?,the largest city of libya is tripoli .
+q067,How many square kilometres is Sukhumi?,372 square kilometres,area,yes,Sukhumi,train,,How many square kilometres is {E}?,the area of sukhumi is 372 square kilometres .
+q068,Who is the mayor of Lethbridge?,,leader,no,Lethbridge,none,not_in_corpus,hand-written,
+q069,How is Bulgaria governed?,unitary parliamentary republic,government,yes,Bulgaria,heldout,,How is {E} governed?,the government of bulgaria is a unitary parliamentary republic .
+q070,What's Timor-Leste's phone code?,670,calling_code,yes,Timor-Leste,train,,What's {E}'s phone code?,the calling code of timor-leste is 670 .
+q071,What is the province of Faisalabad?,punjab,subdivision,yes,Faisalabad,train,,What is the {X} of {E}?,the province of faisalabad is punjab .
+q072,What continent is Shantou in?,asia,continent,yes,Shantou,heldout,,What continent is {E} in?,the continent of shantou is asia .
+q073,What money is used in Palestine?,israeli new shekel,currency,yes,Palestine,train,,What money is used in {E}?,the currency of palestine is the israeli new shekel .
+q074,What is the demonym for people from Zambia?,zambian,demonym,yes,Zambia,train,,What is the demonym for people from {E}?,the demonym of zambia is zambian .
+q075,How many people live in Jiangmen?,4798090,population,yes,Jiangmen,train,,How many people live in {E}?,the population of jiangmen is 4798090 .
+q076,What is the international dialling code for United States?,1,calling_code,yes,United States,train,,What is the international dialling code for {E}?,the calling code of the united states is 1 .
+q077,Which continent is Yibin located on?,asia,continent,yes,Yibin,train,,Which continent is {E} located on?,the continent of yibin is asia .
+q078,What is the square root of 144?,,none,no,,none,off_topic,hand-written,
+q079,What is the capital of happiness?,,capital,no,happiness,none,off_topic,hand-written,
+q080,How high is Zermatt above sea level?,,elevation,no,Zermatt,none,not_in_corpus,hand-written,
+q081,What is the largest city in Greece?,athens,largest_city,yes,Greece,train,,What is the largest city in {E}?,the largest city of greece is athens .
+q082,In which province is Calgary?,alberta,subdivision,yes,Calgary,train,,In which {X} is {E}?,the province of calgary is alberta .
+q083,Who is the mayor of Canmore?,,leader,no,Canmore,none,not_in_corpus,hand-written,
+q084,Who's Kobe's mayor?,kizō hisamoto,leader,yes,Kobe,heldout,,Who's {E}'s {X}?,the mayor of kobe is kizō hisamoto .
+q085,Which continent is West Island located on?,oceania,continent,yes,West Island,heldout,,Which continent is {E} located on?,the continent of west island is oceania .
+q086,What language do people speak in Libya?,arabic,official_language,yes,Libya,heldout,,What language do people speak in {E}?,the official language of libya is arabic .
+q087,Which is the biggest city of Comoros?,moroni,largest_city,yes,Comoros,train,,Which is the biggest city of {E}?,the largest city of the comoros is moroni .
+q088,What do you call someone from Vietnam?,vietnamese,demonym,yes,Vietnam,train,,What do you call someone from {E}?,the demonym of vietnam is vietnamese .
+q089,How many people live in Rotorua?,,population,no,Rotorua,none,not_in_corpus,hand-written,
+q090,What is the continent of São Tomé and Príncipe?,africa,continent,yes,São Tomé and Príncipe,heldout,,What is the continent of {E}?,the continent of são tomé and príncipe is africa .
+q091,How big is Greensboro?,353.92 square kilometres,area,yes,Greensboro,train,,How big is {E}?,the area of greensboro is 353.92 square kilometres .
+q092,Who is the prime minister of Belarus?,alexander turchin,leader,yes,Belarus,heldout,,Who is the {X} of {E}?,the prime minister of belarus is alexander turchin .
+q093,What is the currency of Morocco?,moroccan dirham,currency,yes,Morocco,train,,What is the currency of {E}?,the currency of morocco is the moroccan dirham .
+q094,How big is Arequipa?,230.46 square kilometres,area,yes,Arequipa,train,,How big is {E}?,the area of arequipa is 230.46 square kilometres .
+q095,What is the calling code of Guatemala?,502,calling_code,yes,Guatemala,train,,What is the calling code of {E}?,the calling code of guatemala is 502 .
+q096,Which country is Aba located in?,nigeria,country,yes,Aba,train,,Which country is {E} located in?,the country of aba is nigeria .
+q097,On which continent is Zibo?,asia,continent,yes,Zibo,train,,On which continent is {E}?,the continent of zibo is asia .
+q098,What is the government of South Sudan?,federal presidential republic under a transitional constitution,government,yes,South Sudan,train,,What is the government of {E}?,the government of south sudan is a federal presidential republic under a transitional constitution .
+q099,How many inhabitants does Edmonton have?,1010899,population,yes,Edmonton,heldout,,How many inhabitants does {E} have?,the population of edmonton is 1010899 .
+q100,What continent is Saharanpur in?,asia,continent,yes,Saharanpur,train,,What continent is {E} in?,the continent of saharanpur is asia .
+q101,What is the capital of Gondor?,,capital,no,Gondor,none,fictional,hand-written,
+q102,Who wrote Hamlet?,,none,no,,none,off_topic,hand-written,
+q103,In which country is Saint Petersburg?,russia,country,yes,Saint Petersburg,train,,In which country is {E}?,the country of saint petersburg is russia .
+q104,What is the capital of Switzerland?,bern,capital,yes,Switzerland,train,,What is the capital of {E}?,the capital of switzerland is bern .
+q105,What is the demonym for people from Nagoya?,nagoyan,demonym,yes,Nagoya,train,,What is the demonym for people from {E}?,the demonym of nagoya is nagoyan .
+q106,What is the continent of Bangladesh?,asia,continent,yes,Bangladesh,train,,What is the continent of {E}?,the continent of bangladesh is asia .
+q107,What's your favourite colour?,,none,no,,none,off_topic,hand-written,
+q108,What's São Tomé and Príncipe's phone code?,239,calling_code,yes,São Tomé and Príncipe,heldout,,What's {E}'s phone code?,the calling code of são tomé and príncipe is 239 .
+q109,How high is Lusaka above sea level?,1279 metres,elevation,yes,Lusaka,train,,How high is {E} above sea level?,the elevation of lusaka is 1279 metres .
+q110,What's the total area of Kharkiv?,350 square kilometres,area,yes,Kharkiv,train,,What's the total area of {E}?,the area of kharkiv is 350 square kilometres .
+q111,Which languages are official in Azerbaijan?,azerbaijani,official_language,yes,Azerbaijan,train,,Which languages are official in {E}?,the official language of azerbaijan is azerbaijani .
+q112,How many square kilometres is Marshall Islands?,181.43 square kilometres,area,yes,Marshall Islands,train,,How many square kilometres is {E}?,the area of the marshall islands is 181.43 square kilometres .
+q113,What's Central Coast's population?,346596,population,yes,Central Coast,train,,What's {E}'s population?,the population of central coast is 346596 .
+q114,What continent is Ruritania in?,,continent,no,Ruritania,none,fictional,hand-written,
+q115,Who is the current president of Panama?,josé raúl mulino,leader,yes,Panama,train,,Who is the current {X} of {E}?,the president of panama is josé raúl mulino .
+q116,Who is the mayor of Australia?,,leader,no,Australia,train,not_applicable,hand-written,
+q117,How high is Gwalior above sea level?,247.04 metres,elevation,yes,Gwalior,train,,How high is {E} above sea level?,the elevation of gwalior is 247.04 metres .
+q118,What is the province of Zhangjiakou?,hebei,subdivision,yes,Zhangjiakou,train,,What is the {X} of {E}?,the province of zhangjiakou is hebei .
+q119,Tell me the capital city of Turkey.,ankara,capital,yes,Turkey,train,,Tell me the capital city of {E}.,the capital of turkey is ankara .
+q120,What's Serbia's capital?,belgrade,capital,yes,Serbia,train,,What's {E}'s capital?,the capital of serbia is belgrade .
+q121,What is Burundi's form of government?,unitary dominant-party presidential republic under an authoritarian dictatorship,government,yes,Burundi,train,,What is {E}'s form of government?,the government of burundi is a unitary dominant-party presidential republic under an authoritarian dictatorship .
+q122,How populous is Canberra?,484630,population,yes,Canberra,heldout,,How populous is {E}?,the population of canberra is 484630 .
+q123,What is the largest city in Senegal?,dakar,largest_city,yes,Senegal,train,,What is the largest city in {E}?,the largest city of senegal is dakar .
+q124,In which province is Zhongshan?,guangdong,subdivision,yes,Zhongshan,heldout,,In which {X} is {E}?,the province of zhongshan is guangdong .
+q125,What language is spoken in Tonga?,tongan and english,official_language,yes,Tonga,train,,What language is spoken in {E}?,the official language of tonga is tongan and english .
+q126,Who won the 2010 World Cup?,,none,no,,none,off_topic,hand-written,
+q127,Which region is Manaus located in?,north,subdivision,yes,Manaus,heldout,,Which {X} is {E} located in?,the region of manaus is north .
+q128,What is the largest city of Lagos?,,largest_city,no,Lagos,train,not_applicable,hand-written,
+q129,What is the capital of Calgary?,,capital,no,Calgary,train,not_applicable,hand-written,
+q130,Who is the king of the United States?,,leader,no,United States,train,not_applicable,hand-written,
+q131,How many people live in Sahrawi Arab Democratic Republic?,200000,population,yes,Sahrawi Arab Democratic Republic,train,,How many people live in {E}?,the population of sahrawi republic is 200000 .
+q132,In which region is Yaoundé?,centre,subdivision,yes,Yaoundé,train,,In which {X} is {E}?,the region of yaoundé is centre .
+q133,What is the area of Dubbo?,,area,no,Dubbo,none,not_in_corpus,hand-written,
+q134,Who is the president of the chess club?,,leader,no,the chess club,none,off_topic,hand-written,
+q135,Who is the current mayor of Bhiwandi?,narayan chaudhary,leader,yes,Bhiwandi,train,,Who is the current {X} of {E}?,the mayor of bhiwandi is narayan chaudhary .
+q136,What is the population of Freedonia?,,population,no,Freedonia,none,fictional,hand-written,
+q137,What do you call someone from Gibraltar?,gibraltarian,demonym,yes,Gibraltar,heldout,,What do you call someone from {E}?,the demonym of gibraltar is gibraltarian .
+q138,Which currency do they use in Monaco?,euro,currency,yes,Monaco,train,,Which currency do they use in {E}?,the currency of monaco is the euro .
+q139,What is the currency of Mali?,west african cfa franc,currency,yes,Mali,train,,What is the currency of {E}?,the currency of mali is the west african cfa franc .
+q140,How many people live in Nanning?,8741584,population,yes,Nanning,heldout,,How many people live in {E}?,the population of nanning is 8741584 .
+q141,What number do I dial to call Mauritania?,222,calling_code,yes,Mauritania,train,,What number do I dial to call {E}?,the calling code of mauritania is 222 .
+q142,What is the elevation of Ahmedabad?,69.65 metres,elevation,yes,Ahmedabad,train,,What is the elevation of {E}?,the elevation of ahmedabad is 69.65 metres .
+q143,Who is the speaker of Slovenia?,zoran stevanović,leader,yes,Slovenia,train,,Who is the {X} of {E}?,the speaker of the national assembly is zoran stevanović .
+q144,What is the capital of Qwertyland?,,capital,no,Qwertyland,none,fictional,hand-written,
+q145,What is the international dialling code for Slovakia?,421,calling_code,yes,Slovakia,train,,What is the international dialling code for {E}?,the calling code of slovakia is 421 .
+q146,How far above sea level is Yaren?,25 metres,elevation,yes,Yaren,heldout,,How far above sea level is {E}?,the elevation of yaren is 25 metres .
+q147,What state is Gold Coast in?,qld,subdivision,yes,Gold Coast,heldout,,What {X} is {E} in?,the state of gold coast is qld .
+q148,Which region is London located in?,london,subdivision,yes,London,train,,Which {X} is {E} located in?,the region of london is london .
+q149,What currency does São Tomé and Príncipe use?,dobra,currency,yes,São Tomé and Príncipe,heldout,,What currency does {E} use?,the currency of são tomé and príncipe is the dobra .
+q150,How do I bake bread?,,none,no,,none,off_topic,hand-written,
+q151,What is the currency of Mozambique?,metical,currency,yes,Mozambique,heldout,,What is the currency of {E}?,the currency of mozambique is the metical .
+q152,What is the continent of Cần Thơ?,asia,continent,yes,Cần Thơ,train,,What is the continent of {E}?,the continent of cần thơ is asia .
+q153,What's Philippines' phone code?,63,calling_code,yes,Philippines,train,,What's {E}'s phone code?,the calling code of the philippines is 63 .
+q154,What is the area of Chefchaouen?,,area,no,Chefchaouen,none,not_in_corpus,hand-written,
+q155,Which currency do they use in Northern Cyprus?,turkish lira,currency,yes,Northern Cyprus,train,,Which currency do they use in {E}?,the currency of northern cyprus is the turkish lira .
+q156,What language do people speak in Saudi Arabia?,arabic,official_language,yes,Saudi Arabia,train,,What language do people speak in {E}?,the official language of saudi arabia is arabic .
+q157,What language is spoken in Genovia?,,official_language,no,Genovia,none,fictional,hand-written,
+q158,What is the population of Moose Jaw?,,population,no,Moose Jaw,none,not_in_corpus,hand-written,
+q159,What is the elevation of Africa?,,elevation,no,Africa,none,not_applicable,hand-written,
+q160,How far above sea level is Quito?,2850 metres,elevation,yes,Quito,train,,How far above sea level is {E}?,the elevation of quito is 2850 metres .
+q161,What is the area of Latvia?,64589 square kilometres,area,yes,Latvia,train,,What is the area of {E}?,the area of latvia is 64589 square kilometres .
+q162,What is the official language of Venezuela?,spanish,official_language,yes,Venezuela,train,,What is the official language of {E}?,the official language of venezuela is spanish .
+q163,What's the total area of Belgrade?,389.12 square kilometres,area,yes,Belgrade,train,,What's the total area of {E}?,the area of belgrade is 389.12 square kilometres .
+q164,Which is the biggest city of Republic of Ireland?,dublin,largest_city,yes,Republic of Ireland,heldout,,Which is the biggest city of {E}?,the largest city of ireland is dublin .
+q165,What money is used in Vatican City?,euro,currency,yes,Vatican City,heldout,,What money is used in {E}?,the currency of the vatican city is the euro .
+q166,What country is Niamey in?,niger,country,yes,Niamey,heldout,,What country is {E} in?,the country of niamey is niger .
+q167,Who is the governor-general of Saint Vincent and the Grenadines?,sir stanley john,leader,yes,Saint Vincent and the Grenadines,train,,Who is the {X} of {E}?,the governor-general of saint vincent and the grenadines is sir stanley john .
+q168,How big is El Paso?,671.46 square kilometres,area,yes,El Paso,heldout,,How big is {E}?,the area of el paso is 671.46 square kilometres .
+q169,What is the boiling point of water?,,none,no,,none,off_topic,hand-written,
+q170,Who is the governor-general of Australia?,sam mostyn,leader,yes,Australia,train,,Who is the {X} of {E}?,the governor-general of australia is sam mostyn .
+q171,What is the capital of Guatemala?,guatemala city,capital,yes,Guatemala,train,,What is the capital of {E}?,the capital of guatemala is guatemala city .
+q172,Where is La Plata?,argentina,country,yes,La Plata,train,,Where is {E}?,the country of la plata is argentina .
+q173,Who is the king of Latveria?,,leader,no,Latveria,none,fictional,hand-written,
+q174,What type of government does Transnistria have?,unitary semi-presidential republic,government,yes,Transnistria,train,,What type of government does {E} have?,the government of transnistria is a unitary semi-presidential republic .
+q175,How is Liberia governed?,unitary presidential republic,government,yes,Liberia,train,,How is {E} governed?,the government of liberia is a unitary presidential republic .
+q176,Which languages are official in Bulgaria?,bulgarian,official_language,yes,Bulgaria,heldout,,Which languages are official in {E}?,the official language of bulgaria is bulgarian .
+q177,What are people from Memphis called?,memphian,demonym,yes,Memphis,train,,What are people from {E} called?,the demonym of memphis is memphian .
+q178,What's Caracas' altitude?,900 metres,elevation,yes,Caracas,train,,What's {E}'s altitude?,the elevation of caracas is 900 metres .
+q179,What's Kigali's altitude?,1567 metres,elevation,yes,Kigali,train,,What's {E}'s altitude?,the elevation of kigali is 1567 metres .
+q180,How many inhabitants does Kitakyushu have?,902358,population,yes,Kitakyushu,train,,How many inhabitants does {E} have?,the population of kitakyushu is 902358 .
+q181,What is the elevation of Xining?,2275 metres,elevation,yes,Xining,heldout,,What is the elevation of {E}?,the elevation of xining is 2275 metres .
+q182,On which continent is Vienna?,europe,continent,yes,Vienna,train,,On which continent is {E}?,the continent of vienna is europe .
+q183,Which city is the capital of Andorra?,andorra la vella,capital,yes,Andorra,heldout,,Which city is the capital of {E}?,the capital of andorra is andorra la vella .
+q184,What country is Toronto in?,canada,country,yes,Toronto,train,,What country is {E} in?,the country of toronto is canada .
+q185,What language is spoken in South Africa?,"12 languages , khoe languages , nama and khoisan languages",official_language,yes,South Africa,heldout,,What language is spoken in {E}?,"the official language of south africa is 12 languages , khoe languages , nama and khoisan languages ."
+q186,What are people from São Tomé and Príncipe called?,são toméan,demonym,yes,São Tomé and Príncipe,heldout,,What are people from {E} called?,the demonym of são tomé and príncipe is são toméan .
+q187,How many square kilometres is Kuwait City?,860 square kilometres,area,yes,Kuwait City,heldout,,How many square kilometres is {E}?,the area of kuwait city is 860 square kilometres .
+q188,Which city is the capital of Tanzania?,dodoma,capital,yes,Tanzania,train,,Which city is the capital of {E}?,the capital of tanzania is dodoma .
+q189,Which continent is Maputo located on?,africa,continent,yes,Maputo,train,,Which continent is {E} located on?,the continent of maputo is africa .
+q190,What country is Brazil in?,,country,no,Brazil,train,not_applicable,hand-written,
+q191,What is the population of Manaus?,2303732,population,yes,Manaus,heldout,,What is the population of {E}?,the population of manaus is 2303732 .
+q192,Which is the biggest city of Palau?,koror,largest_city,yes,Palau,train,,Which is the biggest city of {E}?,the largest city of palau is koror .
+q193,What is the area of Khulna?,45.65 square kilometres,area,yes,Khulna,heldout,,What is the area of {E}?,the area of khulna is 45.65 square kilometres .
+q194,What currency does Trinidad and Tobago use?,trinidad and tobago dollar,currency,yes,Trinidad and Tobago,train,,What currency does {E} use?,the currency of trinidad and tobago is the trinidad and tobago dollar .
+q195,What language do people speak in Zambia?,english,official_language,yes,Zambia,train,,What language do people speak in {E}?,the official language of zambia is english .
+q196,What is the calling code of Marshall Islands?,692,calling_code,yes,Marshall Islands,train,,What is the calling code of {E}?,the calling code of the marshall islands is 692 .
+q197,How high is Khulna above sea level?,9 metres,elevation,yes,Khulna,heldout,,How high is {E} above sea level?,the elevation of khulna is 9 metres .
+q198,How far above sea level is Zapopan?,1571 metres,elevation,yes,Zapopan,train,,How far above sea level is {E}?,the elevation of zapopan is 1571 metres .
+q199,What are people from Port-au-Prince called?,port-au-princien,demonym,yes,Port-au-Prince,train,,What are people from {E} called?,the demonym of port-au-prince is port-au-princien .
+q200,What's the total area of Omaha?,378.85 square kilometres,area,yes,Omaha,heldout,,What's the total area of {E}?,the area of omaha is 378.85 square kilometres .
+q201,What's Irvine's altitude?,17 metres,elevation,yes,Irvine,heldout,,What's {E}'s altitude?,"the elevation of irvine , california is 17 metres ."
+q202,What is the demonym for people from Mozambique?,mozambican,demonym,yes,Mozambique,heldout,,What is the demonym for people from {E}?,the demonym of mozambique is mozambican .

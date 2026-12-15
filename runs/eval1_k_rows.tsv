@@ -1,0 +1,991 @@
+generator	k	split	field	prefix	gold	continuation	n_tokens	finished	ppl	seconds	answer	correct
+bestofk	1	test	area	the area of bulgaria is	110993.6 square kilometres	a shopping involvement against the buildings newark penn to </s>	10	1	506.6830	0.049		0
+bestofk	5	test	area	the area of bulgaria is	110993.6 square kilometres	a 30-year averages a mild winters . </s>	8	1	23.6126	0.241		0
+bestofk	10	test	area	the area of bulgaria is	110993.6 square kilometres	exported to russia . </s>	5	1	21.3194	0.553		0
+bestofk	20	test	area	the area of bulgaria is	110993.6 square kilometres	exported to russia . </s>	5	1	21.3194	1.045		0
+bestofk	50	test	area	the area of bulgaria is	110993.6 square kilometres	a combined with a vocational qualification such as a post-high school . ...	12	0	10.1605	2.400		0
+beam	1	test	area	the area of bulgaria is	110993.6 square kilometres	a combined opera and ballet collective established in 1891 . </s>	11	1	2.8932	0.040		0
+beam	3	test	area	the area of bulgaria is	110993.6 square kilometres	a combined opera and ballet collective established in 1891 . </s>	11	1	2.8932	0.365		0
+beam	5	test	area	the area of bulgaria is	110993.6 square kilometres	a combined opera and ballet . </s>	7	1	3.2066	0.516		0
+beam	10	test	area	the area of bulgaria is	110993.6 square kilometres	. </s>	2	1	12.1611	0.981		0
+bestofk	1	test	calling_code	the calling code of libya is	218	131 urban settings . </s>	5	1	341.2606	0.004		0
+bestofk	5	test	calling_code	the calling code of libya is	218	the head of krishna river 's mouth on 16 central business in ...	12	0	72.6890	0.187		0
+bestofk	10	test	calling_code	the calling code of libya is	218	zhejiang 's cities in the world , the basilica of several companies ...	12	0	35.1239	0.610		0
+bestofk	20	test	calling_code	the calling code of libya is	218	. </s>	2	1	9.1977	1.074		0
+bestofk	50	test	calling_code	the calling code of libya is	218	. </s>	2	1	9.1977	2.698		0
+beam	1	test	calling_code	the calling code of libya is	218	the largest city in the world . </s>	8	1	5.4165	0.059		0
+beam	3	test	calling_code	the calling code of libya is	218	based in tripoli . </s>	5	1	4.0615	0.179		0
+beam	5	test	calling_code	the calling code of libya is	218	based in tripoli . </s>	5	1	4.0615	0.413		0
+beam	10	test	calling_code	the calling code of libya is	218	. </s>	2	1	9.1977	1.185		0
+bestofk	1	test	capital	the capital of são tomé and príncipe is	são tomé	located between trinidad to comply with uefa requirements and provide integrated . ...	12	0	72.6494	0.044		0
+bestofk	5	test	capital	the capital of são tomé and príncipe is	são tomé	located on the west , it was appointed at the time indian ...	12	0	32.4841	0.472		0
+bestofk	10	test	capital	the capital of são tomé and príncipe is	são tomé	located on 1 . </s>	5	1	12.3858	0.642		0
+bestofk	20	test	capital	the capital of são tomé and príncipe is	são tomé	located on 1 . </s>	5	1	12.3858	1.223		0
+bestofk	50	test	capital	the capital of são tomé and príncipe is	são tomé	located on 1 . </s>	5	1	12.3858	2.542		0
+beam	1	test	capital	the capital of são tomé and príncipe is	são tomé	located between the cities of the country . </s>	9	1	4.8046	0.069		0
+beam	3	test	capital	the capital of são tomé and príncipe is	são tomé	located in the city . </s>	6	1	3.2020	0.446		0
+beam	5	test	capital	the capital of são tomé and príncipe is	são tomé	located between bioko and annobón . </s>	7	1	2.5693	0.447		0
+beam	10	test	capital	the capital of são tomé and príncipe is	são tomé	located . </s>	3	1	5.2466	0.943		0
+bestofk	1	test	continent	the continent of manaus is	south america	exports loma , who declared polish a as the kaifeng chrysanthemum throne ...	12	0	415.5419	0.051	exports loma	0
+bestofk	5	test	continent	the continent of manaus is	south america	the site , which was introduced in 1440 and 1456 were headed ...	12	0	58.8395	0.239	site	0
+bestofk	10	test	continent	the continent of manaus is	south america	still visible in the center of the inland to and from 15 ...	12	0	29.4113	0.533	still visible	0
+bestofk	20	test	continent	the continent of manaus is	south america	as high as 410 . </s>	6	1	24.1794	0.843	as high as 410	0
+bestofk	50	test	continent	the continent of manaus is	south america	. </s>	2	1	10.4866	2.185		0
+beam	1	test	continent	the continent of manaus is	south america	the largest city in the world . </s>	8	1	5.3246	0.057		0
+beam	3	test	continent	the continent of manaus is	south america	a city in the united states . </s>	8	1	3.8021	0.224		0
+beam	5	test	continent	the continent of manaus is	south america	a city in the united states . </s>	8	1	3.8021	0.609		0
+beam	10	test	continent	the continent of manaus is	south america	. </s>	2	1	10.4866	0.939		0
+bestofk	1	test	country	the country of kobe is	japan	developed , bogotá was first of sierra leone presidential regime , demonstrators ...	12	0	161.9222	0.055	developed	0
+bestofk	5	test	country	the country of kobe is	japan	the city and county of denver in the economist newspaper for the ...	12	0	28.8648	0.248		0
+bestofk	10	test	country	the country of kobe is	japan	the city and county of denver in the economist newspaper for the ...	12	0	28.8648	0.469		0
+bestofk	20	test	country	the country of kobe is	japan	. </s>	2	1	10.4866	1.025		0
+bestofk	50	test	country	the country of kobe is	japan	. </s>	2	1	10.4866	2.227		0
+beam	1	test	country	the country of kobe is	japan	the largest city in the world . </s>	8	1	5.3246	0.058		0
+beam	3	test	country	the country of kobe is	japan	a city in the united states . </s>	8	1	3.8021	0.247		0
+beam	5	test	country	the country of kobe is	japan	a city in the united states . </s>	8	1	3.8021	0.640		0
+beam	10	test	country	the country of kobe is	japan	. </s>	2	1	10.4866	0.926		0
+bestofk	1	test	currency	the currency of bulgaria is	euro	with in the central part of the country . armenia constitutes a ...	12	0	94.2513	0.068	with	0
+bestofk	5	test	currency	the currency of bulgaria is	euro	a large amount of asian art gallery named after them more vulnerable ...	12	0	67.7524	0.264	large amount	0
+bestofk	10	test	currency	the currency of bulgaria is	euro	celebrated canada . </s>	4	1	59.6900	0.360	celebrated canada	0
+bestofk	20	test	currency	the currency of bulgaria is	euro	a and b forms 22 november 1674 , which covered the territory ...	12	0	32.5647	0.788		0
+bestofk	50	test	currency	the currency of bulgaria is	euro	a . </s>	3	1	8.4553	1.777		0
+beam	1	test	currency	the currency of bulgaria is	euro	a combined opera and ballet collective established in 1891 . </s>	11	1	2.8932	0.040	combined opera	0
+beam	3	test	currency	the currency of bulgaria is	euro	a combined opera and ballet collective established in 1891 . </s>	11	1	2.8932	0.461	combined opera	0
+beam	5	test	currency	the currency of bulgaria is	euro	a combined opera and ballet . </s>	7	1	3.2066	0.476	combined opera and ballet	0
+beam	10	test	currency	the currency of bulgaria is	euro	. </s>	2	1	12.1611	1.021		0
+bestofk	1	test	demonym	the demonym of daegu is	daeguite	nationally early 20th well as venues include hangzhou to the beylik , ...	12	0	337.6359	0.035	nationally early 20th well	0
+bestofk	5	test	demonym	the demonym of daegu is	daeguite	a ring road around kyiv . </s>	7	1	11.8546	0.223	ring road around kyiv	0
+bestofk	10	test	demonym	the demonym of daegu is	daeguite	a ring road around kyiv . </s>	7	1	11.8546	0.373	ring road around kyiv	0
+bestofk	20	test	demonym	the demonym of daegu is	daeguite	a ring road around kyiv . </s>	7	1	11.8546	0.916	ring road around kyiv	0
+bestofk	50	test	demonym	the demonym of daegu is	daeguite	a ring road around kyiv . </s>	7	1	11.8546	2.158	ring road around kyiv	0
+beam	1	test	demonym	the demonym of daegu is	daeguite	the largest city in the world . </s>	8	1	5.3246	0.058		0
+beam	3	test	demonym	the demonym of daegu is	daeguite	a city in the united states . </s>	8	1	3.8021	0.225		0
+beam	5	test	demonym	the demonym of daegu is	daeguite	a city in the united states . </s>	8	1	3.8021	0.493		0
+beam	10	test	demonym	the demonym of daegu is	daeguite	. </s>	2	1	10.4866	0.945		0
+bestofk	1	test	elevation	the elevation of edmonton is	645 metres	one of the futurist major a short news weather conditions . recently ...	12	0	182.7679	0.046		0
+bestofk	5	test	elevation	the elevation of edmonton is	645 metres	a major railroad junction in north of the qingjiang absorbed the , ...	12	0	25.3118	0.178		0
+bestofk	10	test	elevation	the elevation of edmonton is	645 metres	the city 's main industries are mostly in the area 's the ...	12	0	18.5238	0.421		0
+bestofk	20	test	elevation	the elevation of edmonton is	645 metres	planned lifestyle magazine published in phnom penh and siem reap , bangkok ...	12	0	10.3571	0.964		0
+bestofk	50	test	elevation	the elevation of edmonton is	645 metres	planned lifestyle magazine published in phnom penh and siem reap , bangkok ...	12	0	10.3571	2.215		0
+beam	1	test	elevation	the elevation of edmonton is	645 metres	the largest city in the world . </s>	8	1	5.4165	0.058		0
+beam	3	test	elevation	the elevation of edmonton is	645 metres	planned to be built in the city . </s>	9	1	5.2427	0.273		0
+beam	5	test	elevation	the elevation of edmonton is	645 metres	planned . </s>	3	1	6.6223	0.598		0
+beam	10	test	elevation	the elevation of edmonton is	645 metres	. </s>	2	1	9.1977	0.711		0
+bestofk	1	test	government	the government of madagascar is	unitary semi-presidential republic under a military junta	opened the national , and trader members of bhutan 's main city ...	12	0	243.7325	0.228	opened the national	0
+bestofk	5	test	government	the government of madagascar is	unitary semi-presidential republic under a military junta	featured on cnn , cnbc and bbc scottish symphony estimated by the ...	12	0	33.8899	0.330	featured	0
+bestofk	10	test	government	the government of madagascar is	unitary semi-presidential republic under a military junta	north america . </s>	4	1	7.3517	0.477	north america	0
+bestofk	20	test	government	the government of madagascar is	unitary semi-presidential republic under a military junta	north america . </s>	4	1	7.3517	0.809	north america	0
+bestofk	50	test	government	the government of madagascar is	unitary semi-presidential republic under a military junta	north america . </s>	4	1	7.3517	2.240	north america	0
+beam	1	test	government	the government of madagascar is	unitary semi-presidential republic under a military junta	the largest city in the world . </s>	8	1	5.4165	0.060		0
+beam	3	test	government	the government of madagascar is	unitary semi-presidential republic under a military junta	a city in the united states . </s>	8	1	3.8988	0.396		0
+beam	5	test	government	the government of madagascar is	unitary semi-presidential republic under a military junta	not of indo-european origin . </s>	6	1	5.3329	0.389	not of indo-european origin	0
+beam	10	test	government	the government of madagascar is	unitary semi-presidential republic under a military junta	. </s>	2	1	9.1977	0.814		0
+bestofk	1	test	largest_city	the largest city of libya is	tripoli	a total of salt in september where street artists of hindu and ...	12	0	92.5261	0.043	total	0
+bestofk	5	test	largest_city	the largest city of libya is	tripoli	 </s>	1	1	69.9864	0.205		0
+bestofk	10	test	largest_city	the largest city of libya is	tripoli	the population of milan is by road projects . </s>	10	1	39.9991	0.462	population of milan	0
+bestofk	20	test	largest_city	the largest city of libya is	tripoli	located in the properties erected during soviet invasion of the light rail ...	12	0	38.7413	0.892		0
+bestofk	50	test	largest_city	the largest city of libya is	tripoli	based on . </s>	4	1	9.8526	2.135		0
+beam	1	test	largest_city	the largest city of libya is	tripoli	the largest city in the world . </s>	8	1	5.4165	0.062		0
+beam	3	test	largest_city	the largest city of libya is	tripoli	based in tripoli . </s>	5	1	4.0615	0.185		0
+beam	5	test	largest_city	the largest city of libya is	tripoli	based in tripoli . </s>	5	1	4.0615	0.404		0
+beam	10	test	largest_city	the largest city of libya is	tripoli	. </s>	2	1	9.1977	1.082		0
+bestofk	1	test	leader	the sovereign entity of the vatican city is	holy see	done so his short , cali hosted the european union 's office ...	12	0	158.6923	0.044	done so his short	0
+bestofk	5	test	leader	the sovereign entity of the vatican city is	holy see	a significant increase of of la equidad . </s>	9	1	36.2617	0.294	significant increase of of la equidad	0
+bestofk	10	test	leader	the sovereign entity of the vatican city is	holy see	asia . </s>	3	1	8.1982	0.517	asia	0
+bestofk	20	test	leader	the sovereign entity of the vatican city is	holy see	asia . </s>	3	1	8.1982	0.979	asia	0
+bestofk	50	test	leader	the sovereign entity of the vatican city is	holy see	asia . </s>	3	1	8.1982	2.399	asia	0
+beam	1	test	leader	the sovereign entity of the vatican city is	holy see	the capital of the newly formed state of rajasthan . </s>	11	1	5.9412	0.079		0
+beam	3	test	leader	the sovereign entity of the vatican city is	holy see	a city in the united states . </s>	8	1	3.7384	0.313		0
+beam	5	test	leader	the sovereign entity of the vatican city is	holy see	part of the city . </s>	6	1	4.5155	0.569		0
+beam	10	test	leader	the sovereign entity of the vatican city is	holy see	smaller . </s>	3	1	5.2155	0.620	smaller	0
+bestofk	1	test	official_language	the official language of ireland is	irish and english	a major living destination for tourists , the pool of . </s>	12	1	31.4432	0.083	major living destination	0
+bestofk	5	test	official_language	the official language of ireland is	irish and english	home rule in 1258 . </s>	6	1	29.1221	0.299		0
+bestofk	10	test	official_language	the official language of ireland is	irish and english	the grand market . </s>	5	1	27.4169	0.534	grand market	0
+bestofk	20	test	official_language	the official language of ireland is	irish and english	also headquartered in charlotte . </s>	6	1	7.8595	1.111		0
+bestofk	50	test	official_language	the official language of ireland is	irish and english	also headquartered in charlotte . </s>	6	1	7.8595	2.401		0
+beam	1	test	official_language	the official language of ireland is	irish and english	also based in the city . </s>	7	1	3.0456	0.040		0
+beam	3	test	official_language	the official language of ireland is	irish and english	also based in the city . </s>	7	1	3.0456	0.299		0
+beam	5	test	official_language	the official language of ireland is	irish and english	also based in the city . </s>	7	1	3.0456	0.617		0
+beam	10	test	official_language	the official language of ireland is	irish and english	also based in the city . </s>	7	1	3.0456	1.248		0
+bestofk	1	test	population	the population of kuwait city is	3405000	expressed anticipation private processing down thousand . </s>	8	1	1912.0689	0.005		0
+bestofk	5	test	population	the population of kuwait city is	3405000	the columbus metropolitan area . </s>	6	1	17.5735	0.158		0
+bestofk	10	test	population	the population of kuwait city is	3405000	the columbus metropolitan area . </s>	6	1	17.5735	0.545		0
+bestofk	20	test	population	the population of kuwait city is	3405000	the columbus metropolitan area . </s>	6	1	17.5735	0.965		0
+bestofk	50	test	population	the population of kuwait city is	3405000	home to the city . </s>	6	1	6.2199	2.658		0
+beam	1	test	population	the population of kuwait city is	3405000	the capital of the newly formed state of rajasthan . </s>	11	1	5.0732	0.089		0
+beam	3	test	population	the population of kuwait city is	3405000	located in the city . </s>	6	1	4.2202	0.242		0
+beam	5	test	population	the population of kuwait city is	3405000	located in the city . </s>	6	1	4.2202	0.617		0
+beam	10	test	population	the population of kuwait city is	3405000	located in the city . </s>	6	1	4.2202	1.083		0
+bestofk	1	test	subdivision	the region of fez is	fez-meknes	17.95 degrees song festivals every this insurrection . </s>	9	1	385.4352	0.005	17.95 degrees song festivals every this insurrection	0
+bestofk	5	test	subdivision	the region of fez is	fez-meknes	the world 's largest a broad liberal </s>	8	1	57.6604	0.274	world 's largest a broad liberal	0
+bestofk	10	test	subdivision	the region of fez is	fez-meknes	the world 's largest a broad liberal </s>	8	1	57.6604	0.357	world 's largest a broad liberal	0
+bestofk	20	test	subdivision	the region of fez is	fez-meknes	primarily in 2014 with a fare . , as part of the ...	12	0	33.7373	0.855	primarily	0
+bestofk	50	test	subdivision	the region of fez is	fez-meknes	a series of . </s>	5	1	17.0228	2.373	series of	0
+beam	1	test	subdivision	the region of fez is	fez-meknes	the largest city in the world . </s>	8	1	5.3246	0.062		0
+beam	3	test	subdivision	the region of fez is	fez-meknes	a city in the united states . </s>	8	1	3.8021	0.236		0
+beam	5	test	subdivision	the region of fez is	fez-meknes	a city in the united states . </s>	8	1	3.8021	0.487		0
+beam	10	test	subdivision	the region of fez is	fez-meknes	. </s>	2	1	10.4866	0.963		0
+bestofk	1	test	area	the area of daegu is	1499.51 square kilometres	treated friend francisco as , there were virtually wiped out because of ...	12	0	95.9904	0.030		0
+bestofk	5	test	area	the area of daegu is	1499.51 square kilometres	made such as beijing , shanghai , alternatively known as the sudanese ...	12	0	40.5502	0.235		0
+bestofk	10	test	area	the area of daegu is	1499.51 square kilometres	a total number of 11 years in medellín . </s>	10	1	30.4181	0.444		0
+bestofk	20	test	area	the area of daegu is	1499.51 square kilometres	asia . </s>	3	1	7.8660	0.937		0
+bestofk	50	test	area	the area of daegu is	1499.51 square kilometres	asia . </s>	3	1	7.8660	2.427		0
+beam	1	test	area	the area of daegu is	1499.51 square kilometres	the largest city in the world . </s>	8	1	5.3246	0.059		0
+beam	3	test	area	the area of daegu is	1499.51 square kilometres	a city in the united states . </s>	8	1	3.8021	0.226		0
+beam	5	test	area	the area of daegu is	1499.51 square kilometres	a city in the united states . </s>	8	1	3.8021	0.492		0
+beam	10	test	area	the area of daegu is	1499.51 square kilometres	. </s>	2	1	10.4866	0.969		0
+bestofk	1	test	calling_code	the calling code of madagascar is	261	divided into four motorised must be surrounded by more emphasis . </s>	12	1	94.3863	0.015		0
+bestofk	5	test	calling_code	the calling code of madagascar is	261	is 19295 . </s>	4	1	81.6441	0.168		0
+bestofk	10	test	calling_code	the calling code of madagascar is	261	one of four in 1989 along with 9th the negotiated the city ...	12	0	54.0125	0.536		0
+bestofk	20	test	calling_code	the calling code of madagascar is	261	u.s. embassy in kabul was one of several trigger factors for the ...	12	0	26.0176	1.042		0
+bestofk	50	test	calling_code	the calling code of madagascar is	261	a unitary semi-presidential republic . </s>	6	1	5.6711	2.184		0
+beam	1	test	calling_code	the calling code of madagascar is	261	the largest city in the world . </s>	8	1	5.4165	0.058		0
+beam	3	test	calling_code	the calling code of madagascar is	261	a city in the united states . </s>	8	1	3.8988	0.236		0
+beam	5	test	calling_code	the calling code of madagascar is	261	not of indo-european origin . </s>	6	1	5.3329	0.563		0
+beam	10	test	calling_code	the calling code of madagascar is	261	. </s>	2	1	9.1977	0.865		0
+bestofk	1	test	capital	the capital of belarus is	minsk	located in 2007 , and the 1976 and is a national economy ...	12	0	32.8571	0.110		0
+bestofk	5	test	capital	the capital of belarus is	minsk	located in 2007 , and the 1976 and is a national economy ...	12	0	32.8571	0.242		0
+bestofk	10	test	capital	the capital of belarus is	minsk	located in 2007 , and the 1976 and is a national economy ...	12	0	32.8571	0.410		0
+bestofk	20	test	capital	the capital of belarus is	minsk	located in 2007 , and the 1976 and is a national economy ...	12	0	32.8571	0.865		0
+bestofk	50	test	capital	the capital of belarus is	minsk	the . </s>	3	1	13.3167	2.041		0
+beam	1	test	capital	the capital of belarus is	minsk	located on the southern coast of the island . </s>	10	1	4.6512	0.224		0
+beam	3	test	capital	the capital of belarus is	minsk	located on this site . </s>	6	1	3.4549	0.150		0
+beam	5	test	capital	the capital of belarus is	minsk	located on this site . </s>	6	1	3.4549	0.411		0
+beam	10	test	capital	the capital of belarus is	minsk	. </s>	2	1	12.1611	0.829		0
+bestofk	1	test	continent	the continent of zhongshan is	asia	one of hong kong . </s>	6	1	15.5102	0.021		0
+bestofk	5	test	continent	the continent of zhongshan is	asia	north america . </s>	4	1	7.0851	0.147	north america	0
+bestofk	10	test	continent	the continent of zhongshan is	asia	north america . </s>	4	1	7.0851	0.305	north america	0
+bestofk	20	test	continent	the continent of zhongshan is	asia	north america . </s>	4	1	7.0851	0.870	north america	0
+bestofk	50	test	continent	the continent of zhongshan is	asia	north america . </s>	4	1	7.0851	2.170	north america	0
+beam	1	test	continent	the continent of zhongshan is	asia	the largest city in the world . </s>	8	1	5.3246	0.059		0
+beam	3	test	continent	the continent of zhongshan is	asia	a city in the united states . </s>	8	1	3.8021	0.397		0
+beam	5	test	continent	the continent of zhongshan is	asia	a city in the united states . </s>	8	1	3.8021	0.510		0
+beam	10	test	continent	the continent of zhongshan is	asia	. </s>	2	1	10.4866	1.119		0
+bestofk	1	test	country	the country of ekurhuleni is	south africa	italian . </s>	3	1	39.6790	0.004	italian	0
+bestofk	5	test	country	the country of ekurhuleni is	south africa	. </s>	2	1	10.4866	0.128		0
+bestofk	10	test	country	the country of ekurhuleni is	south africa	. </s>	2	1	10.4866	0.321		0
+bestofk	20	test	country	the country of ekurhuleni is	south africa	. </s>	2	1	10.4866	0.691		0
+bestofk	50	test	country	the country of ekurhuleni is	south africa	asia . </s>	3	1	7.8660	2.082	asia	0
+beam	1	test	country	the country of ekurhuleni is	south africa	the largest city in the world . </s>	8	1	5.3246	0.064		0
+beam	3	test	country	the country of ekurhuleni is	south africa	a city in the united states . </s>	8	1	3.8021	0.243		0
+beam	5	test	country	the country of ekurhuleni is	south africa	a city in the united states . </s>	8	1	3.8021	0.512		0
+beam	10	test	country	the country of ekurhuleni is	south africa	. </s>	2	1	10.4866	0.990		0
+bestofk	1	test	currency	the currency of libya is	libyan dinar	the medical center , a streetcar line monrovia group . </s>	11	1	134.5448	0.047	medical center	0
+bestofk	5	test	currency	the currency of libya is	libyan dinar	the first reached 1.88 and thus the area contains many of them ...	12	0	65.4844	0.251	first reached 1.88	0
+bestofk	10	test	currency	the currency of libya is	libyan dinar	beside the city is situated where they tied 1-1 . </s>	11	1	36.6032	0.431	beside the city is situated	0
+bestofk	20	test	currency	the currency of libya is	libyan dinar	the international court of justice in recent years , as well , ...	12	0	19.5227	0.820	international court	0
+bestofk	50	test	currency	the currency of libya is	libyan dinar	. </s>	2	1	9.1977	2.371		0
+beam	1	test	currency	the currency of libya is	libyan dinar	the largest city in the world . </s>	8	1	5.4165	0.061		0
+beam	3	test	currency	the currency of libya is	libyan dinar	based in tripoli . </s>	5	1	4.0615	0.182		0
+beam	5	test	currency	the currency of libya is	libyan dinar	based in tripoli . </s>	5	1	4.0615	0.415		0
+beam	10	test	currency	the currency of libya is	libyan dinar	. </s>	2	1	9.1977	1.197		0
+bestofk	1	test	demonym	the demonym of andorra is	andorran	to 1920 , and was activated retaken department baptists from 30 angeles ...	12	0	2637.4523	0.209		0
+bestofk	5	test	demonym	the demonym of andorra is	andorran	and the in europe after the zagreb stock exchange and the autonomous ...	12	0	35.1117	0.432		0
+bestofk	10	test	demonym	the demonym of andorra is	andorran	and the in europe after the zagreb stock exchange and the autonomous ...	12	0	35.1117	0.626		0
+bestofk	20	test	demonym	the demonym of andorra is	andorran	divided into partidos . </s>	5	1	13.5552	0.969		0
+bestofk	50	test	demonym	the demonym of andorra is	andorran	divided into partidos . </s>	5	1	13.5552	2.253		0
+beam	1	test	demonym	the demonym of andorra is	andorran	the largest city in the world . </s>	8	1	5.3246	0.216		0
+beam	3	test	demonym	the demonym of andorra is	andorran	a city in the united states . </s>	8	1	3.8021	0.259		0
+beam	5	test	demonym	the demonym of andorra is	andorran	a city in the united states . </s>	8	1	3.8021	0.489		0
+beam	10	test	demonym	the demonym of andorra is	andorran	. </s>	2	1	10.4866	0.954		0
+bestofk	1	test	elevation	the elevation of chittagong is	29 metres	used currency in are well-established is controlled for the than the 2023 ...	12	0	518.0637	0.053		0
+bestofk	5	test	elevation	the elevation of chittagong is	29 metres	located to the east of the atlas genius , cold , with ...	12	0	16.2938	0.341		0
+bestofk	10	test	elevation	the elevation of chittagong is	29 metres	located to the east of the atlas genius , cold , with ...	12	0	16.2938	0.613		0
+bestofk	20	test	elevation	the elevation of chittagong is	29 metres	the capital for 2.00 per 1000 gallons . </s>	9	1	7.6743	1.077		0
+bestofk	50	test	elevation	the elevation of chittagong is	29 metres	the capital for 2.00 per 1000 gallons . </s>	9	1	7.6743	2.535		0
+beam	1	test	elevation	the elevation of chittagong is	29 metres	the second-largest city in the country . </s>	8	1	4.2615	0.057		0
+beam	3	test	elevation	the elevation of chittagong is	29 metres	the second-largest city . </s>	5	1	5.6711	0.110		0
+beam	5	test	elevation	the elevation of chittagong is	29 metres	the second-largest city . </s>	5	1	5.6711	0.300		0
+beam	10	test	elevation	the elevation of chittagong is	29 metres	 </s>	1	1	69.9864	0.778		0
+bestofk	1	test	government	the government of south africa is	unitary parliamentary republic with an executive presidency	hosted the nba , administering its of cebu of fees to safeguard ...	12	0	370.0589	0.069	hosted the nba	0
+bestofk	5	test	government	the government of south africa is	unitary parliamentary republic with an executive presidency	a population of of its remaining part of albuquerque metropolitan area , ...	12	0	36.1341	0.254	population	0
+bestofk	10	test	government	the government of south africa is	unitary parliamentary republic with an executive presidency	the promised land . </s>	5	1	5.1679	0.462	promised land	0
+bestofk	20	test	government	the government of south africa is	unitary parliamentary republic with an executive presidency	the promised land . </s>	5	1	5.1679	0.880	promised land	0
+bestofk	50	test	government	the government of south africa is	unitary parliamentary republic with an executive presidency	the promised land . </s>	5	1	5.1679	2.362	promised land	0
+beam	1	test	government	the government of south africa is	unitary parliamentary republic with an executive presidency	the promised land , or zion , or more than half of ...	12	0	4.3768	0.079	promised land	0
+beam	3	test	government	the government of south africa is	unitary parliamentary republic with an executive presidency	headquartered in lusaka . </s>	5	1	4.1048	0.177	headquartered	0
+beam	5	test	government	the government of south africa is	unitary parliamentary republic with an executive presidency	headquartered in lusaka . </s>	5	1	4.1048	0.399	headquartered	0
+beam	10	test	government	the government of south africa is	unitary parliamentary republic with an executive presidency	headquartered in lusaka . </s>	5	1	4.1048	0.770	headquartered	0
+bestofk	1	test	largest_city	the largest city of belarus is	minsk	a top as many residents consisting of and based on devolution , ...	12	0	167.6165	0.050	top	0
+bestofk	5	test	largest_city	the largest city of belarus is	minsk	located on the allegheny plateau , alongside . </s>	9	1	12.1682	0.266		0
+bestofk	10	test	largest_city	the largest city of belarus is	minsk	located on the allegheny plateau , alongside . </s>	9	1	12.1682	0.479		0
+bestofk	20	test	largest_city	the largest city of belarus is	minsk	located on the allegheny plateau , alongside . </s>	9	1	12.1682	1.061		0
+bestofk	50	test	largest_city	the largest city of belarus is	minsk	located on the allegheny plateau , alongside . </s>	9	1	12.1682	2.512		0
+beam	1	test	largest_city	the largest city of belarus is	minsk	located on the southern coast of the island . </s>	10	1	4.6512	0.069		0
+beam	3	test	largest_city	the largest city of belarus is	minsk	located on this site . </s>	6	1	3.4549	0.149		0
+beam	5	test	largest_city	the largest city of belarus is	minsk	located on this site . </s>	6	1	3.4549	0.529		0
+beam	10	test	largest_city	the largest city of belarus is	minsk	. </s>	2	1	12.1611	0.603		0
+bestofk	1	test	leader	the ccp committee secretary of zhongshan is	xue xiaofeng	atlético decided on the population has continued to prosper freely with the ...	12	0	80.7440	0.036	atlético decided	0
+bestofk	5	test	leader	the ccp committee secretary of zhongshan is	xue xiaofeng	in the north-central area council , but could be a corruption of ...	12	0	42.8570	0.200		0
+bestofk	10	test	leader	the ccp committee secretary of zhongshan is	xue xiaofeng	in the north-central area council , but could be a corruption of ...	12	0	42.8570	0.316		0
+bestofk	20	test	leader	the ccp committee secretary of zhongshan is	xue xiaofeng	ranked seventh century . </s>	5	1	22.8718	0.736	ranked seventh century	0
+bestofk	50	test	leader	the ccp committee secretary of zhongshan is	xue xiaofeng	and , , the state of democracy indices and democracy tracker , ...	12	0	13.7154	2.144		0
+beam	1	test	leader	the ccp committee secretary of zhongshan is	xue xiaofeng	the largest city in the world . </s>	8	1	5.3246	0.058		0
+beam	3	test	leader	the ccp committee secretary of zhongshan is	xue xiaofeng	a city in the united states . </s>	8	1	3.8021	0.228		0
+beam	5	test	leader	the ccp committee secretary of zhongshan is	xue xiaofeng	a city in the united states . </s>	8	1	3.8021	0.637		0
+beam	10	test	leader	the ccp committee secretary of zhongshan is	xue xiaofeng	. </s>	2	1	10.4866	0.944		0
+bestofk	1	test	official_language	the official language of andorra is	catalan	the city was named the patron of arts and medina average household ...	12	0	56.2738	0.071		0
+bestofk	5	test	official_language	the official language of andorra is	catalan	a member of the unesco intangible cultural heritage list . </s>	11	1	6.4313	0.300	member	0
+bestofk	10	test	official_language	the official language of andorra is	catalan	a member of the unesco intangible cultural heritage list . </s>	11	1	6.4313	0.450	member	0
+bestofk	20	test	official_language	the official language of andorra is	catalan	a member of the unesco intangible cultural heritage list . </s>	11	1	6.4313	0.827	member	0
+bestofk	50	test	official_language	the official language of andorra is	catalan	a member of the unesco intangible cultural heritage list . </s>	11	1	6.4313	2.300	member	0
+beam	1	test	official_language	the official language of andorra is	catalan	the largest city in the world . </s>	8	1	5.3246	0.059		0
+beam	3	test	official_language	the official language of andorra is	catalan	a city in the united states . </s>	8	1	3.8021	0.226		0
+beam	5	test	official_language	the official language of andorra is	catalan	a city in the united states . </s>	8	1	3.8021	0.531		0
+beam	10	test	official_language	the official language of andorra is	catalan	. </s>	2	1	10.4866	0.936		0
+bestofk	1	test	population	the population of xining is	2467965	expected to a handful the soba which it was thought to have ...	12	0	160.4895	0.044		0
+bestofk	5	test	population	the population of xining is	2467965	the second busiest airport in of southwest . </s>	9	1	28.0283	0.246		0
+bestofk	10	test	population	the population of xining is	2467965	the second busiest airport in of southwest . </s>	9	1	28.0283	0.487		0
+bestofk	20	test	population	the population of xining is	2467965	its was shot and killed in the jail facilities . </s>	11	1	19.7331	0.954		0
+bestofk	50	test	population	the population of xining is	2467965	the united states . place in the region . </s>	10	1	16.4230	2.370		0
+beam	1	test	population	the population of xining is	2467965	the largest city in the world . </s>	8	1	5.3246	0.060		0
+beam	3	test	population	the population of xining is	2467965	a city in the united states . </s>	8	1	3.8021	0.228		0
+beam	5	test	population	the population of xining is	2467965	a city in the united states . </s>	8	1	3.8021	0.636		0
+beam	10	test	population	the population of xining is	2467965	. </s>	2	1	10.4866	0.829		0
+bestofk	1	test	subdivision	the state of omaha is	nebraska	a city . </s>	4	1	8.3313	0.011		0
+bestofk	5	test	subdivision	the state of omaha is	nebraska	a city . </s>	4	1	8.3313	0.116		0
+bestofk	10	test	subdivision	the state of omaha is	nebraska	a city . </s>	4	1	8.3313	0.576		0
+bestofk	20	test	subdivision	the state of omaha is	nebraska	a city . </s>	4	1	8.3313	0.951		0
+bestofk	50	test	subdivision	the state of omaha is	nebraska	a city . </s>	4	1	8.3313	2.053		0
+beam	1	test	subdivision	the state of omaha is	nebraska	the largest city in the world . </s>	8	1	5.3246	0.062		0
+beam	3	test	subdivision	the state of omaha is	nebraska	a city in the united states . </s>	8	1	3.8021	0.228		0
+beam	5	test	subdivision	the state of omaha is	nebraska	a city in the united states . </s>	8	1	3.8021	0.633		0
+beam	10	test	subdivision	the state of omaha is	nebraska	. </s>	2	1	10.4866	0.938		0
+bestofk	1	test	area	the area of shantou is	2248.39 square kilometres	very organic law olmsted described continued with the pacific coast . </s>	12	1	72.0691	0.027		0
+bestofk	5	test	area	the area of shantou is	2248.39 square kilometres	very organic law olmsted described continued with the pacific coast . </s>	12	1	72.0691	0.141		0
+bestofk	10	test	area	the area of shantou is	2248.39 square kilometres	located at the country 's political leaders had the wider opposition candidate ...	12	0	53.3802	0.336		0
+bestofk	20	test	area	the area of shantou is	2248.39 square kilometres	at the urals and siberia . </s>	7	1	22.9892	0.736		0
+bestofk	50	test	area	the area of shantou is	2248.39 square kilometres	a tropical monsoon climate under the köppen climate classification , kinshasa has ...	12	0	6.8674	2.174		0
+beam	1	test	area	the area of shantou is	2248.39 square kilometres	the largest city in the world . </s>	8	1	5.3246	0.063		0
+beam	3	test	area	the area of shantou is	2248.39 square kilometres	a city in the united states . </s>	8	1	3.8021	0.233		0
+beam	5	test	area	the area of shantou is	2248.39 square kilometres	a city in the united states . </s>	8	1	3.8021	0.520		0
+beam	10	test	area	the area of shantou is	2248.39 square kilometres	. </s>	2	1	10.4866	0.966		0
+bestofk	1	test	calling_code	the calling code of belarus is	375	based on services . </s>	5	1	19.3547	0.007		0
+bestofk	5	test	calling_code	the calling code of belarus is	375	based on services . </s>	5	1	19.3547	0.193		0
+bestofk	10	test	calling_code	the calling code of belarus is	375	located on 21 april . </s>	6	1	10.9521	0.379		0
+bestofk	20	test	calling_code	the calling code of belarus is	375	located on 21 april . </s>	6	1	10.9521	0.845		0
+bestofk	50	test	calling_code	the calling code of belarus is	375	located on 21 april . </s>	6	1	10.9521	2.732		0
+beam	1	test	calling_code	the calling code of belarus is	375	located on the southern coast of the island . </s>	10	1	4.6512	0.069		0
+beam	3	test	calling_code	the calling code of belarus is	375	located on this site . </s>	6	1	3.4549	0.146		0
+beam	5	test	calling_code	the calling code of belarus is	375	located on this site . </s>	6	1	3.4549	0.527		0
+beam	10	test	calling_code	the calling code of belarus is	375	. </s>	2	1	12.1611	0.606		0
+bestofk	1	test	capital	the capital of mozambique is	maputo	located in a stretch general assembly during is the southernmost state featuring ...	12	0	348.5547	0.040		0
+bestofk	5	test	capital	the capital of mozambique is	maputo	. . </s>	3	1	22.2890	0.169		0
+bestofk	10	test	capital	the capital of mozambique is	maputo	. . </s>	3	1	22.2890	0.465		0
+bestofk	20	test	capital	the capital of mozambique is	maputo	experiencing hot pot . </s>	5	1	21.2102	1.102	experiencing hot pot	0
+bestofk	50	test	capital	the capital of mozambique is	maputo	considered one of the caribbean . </s>	7	1	13.6114	2.281		0
+beam	1	test	capital	the capital of mozambique is	maputo	the largest city in the world . </s>	8	1	5.4165	0.059		0
+beam	3	test	capital	the capital of mozambique is	maputo	experiencing one of the fastest growing economies in the world . </s>	12	1	3.9396	0.221	experiencing one	0
+beam	5	test	capital	the capital of mozambique is	maputo	a city in the united states . </s>	8	1	3.8988	0.568		0
+beam	10	test	capital	the capital of mozambique is	maputo	. </s>	2	1	9.1977	0.880		0
+bestofk	1	test	continent	the continent of chittagong is	asia	for franciscan convent , mama ngina girls high pasha souq </s>	11	1	93.5555	0.026		0
+bestofk	5	test	continent	the continent of chittagong is	asia	about 5 % of its population of the african landmass . </s>	12	1	26.4581	0.223		0
+bestofk	10	test	continent	the continent of chittagong is	asia	about 5 % of its population of the african landmass . </s>	12	1	26.4581	0.437		0
+bestofk	20	test	continent	the continent of chittagong is	asia	the most populous city in the united states , japan 's surrender ...	12	0	9.1363	0.833	most populous city	0
+bestofk	50	test	continent	the continent of chittagong is	asia	the most populous city in the united states , japan 's surrender ...	12	0	9.1363	2.651	most populous city	0
+beam	1	test	continent	the continent of chittagong is	asia	the second-largest city in the country . </s>	8	1	4.2615	0.086	second-largest city	0
+beam	3	test	continent	the continent of chittagong is	asia	the second-largest city . </s>	5	1	5.6711	0.269	second-largest city	0
+beam	5	test	continent	the continent of chittagong is	asia	the second-largest city . </s>	5	1	5.6711	0.347	second-largest city	0
+beam	10	test	continent	the continent of chittagong is	asia	 </s>	1	1	69.9864	0.852		0
+bestofk	1	test	country	the country of yiwu is	people 's republic of china	characterized by large parks , several centuries , niue is not a ...	12	0	33.7271	0.085	characterized	0
+bestofk	5	test	country	the country of yiwu is	people 's republic of china	characterized by large parks , several centuries , niue is not a ...	12	0	33.7271	0.323	characterized	0
+bestofk	10	test	country	the country of yiwu is	people 's republic of china	divided into five months later . </s>	7	1	18.1532	0.552		0
+bestofk	20	test	country	the country of yiwu is	people 's republic of china	divided into five months later . </s>	7	1	18.1532	1.158		0
+bestofk	50	test	country	the country of yiwu is	people 's republic of china	of the city in the late 19th century . </s>	10	1	8.2951	3.207	of the city	0
+beam	1	test	country	the country of yiwu is	people 's republic of china	the largest city in the world . </s>	8	1	5.4165	0.065		0
+beam	3	test	country	the country of yiwu is	people 's republic of china	characterized by the use of the term . </s>	9	1	5.1669	0.251	characterized by the use of the term	0
+beam	5	test	country	the country of yiwu is	people 's republic of china	a city in the united states . </s>	8	1	3.8988	0.575		0
+beam	10	test	country	the country of yiwu is	people 's republic of china	. </s>	2	1	9.1977	1.160		0
+bestofk	1	test	currency	the currency of são tomé and príncipe is	dobra	famous as first export outlet 90000 inhabitants metropolitan april 16 , bud ...	12	0	1786.0134	0.030		0
+bestofk	5	test	currency	the currency of são tomé and príncipe is	dobra	located in 2019 , zuzana čaputová appointed the first people in the ...	12	0	12.3167	0.217		0
+bestofk	10	test	currency	the currency of são tomé and príncipe is	dobra	located in recife . </s>	5	1	8.7936	0.413		0
+bestofk	20	test	currency	the currency of são tomé and príncipe is	dobra	part of the 21st century . </s>	7	1	6.6875	0.879		0
+bestofk	50	test	currency	the currency of são tomé and príncipe is	dobra	part of the 21st century . </s>	7	1	6.6875	2.199		0
+beam	1	test	currency	the currency of são tomé and príncipe is	dobra	located between the cities of the country . </s>	9	1	4.8046	0.070		0
+beam	3	test	currency	the currency of são tomé and príncipe is	dobra	located in the city . </s>	6	1	3.2020	0.280		0
+beam	5	test	currency	the currency of são tomé and príncipe is	dobra	located between bioko and annobón . </s>	7	1	2.5693	0.452		0
+beam	10	test	currency	the currency of são tomé and príncipe is	dobra	located . </s>	3	1	5.2466	0.982		0
+bestofk	1	test	demonym	the demonym of chittagong is	chittagonian	the million tourists who settled the mitidja plain at the union , ...	12	0	35.4294	0.060	million tourists	0
+bestofk	5	test	demonym	the demonym of chittagong is	chittagonian	the million tourists who settled the mitidja plain at the union , ...	12	0	35.4294	0.219	million tourists	0
+bestofk	10	test	demonym	the demonym of chittagong is	chittagonian	one of the and upper-class bucharesters due to the same , the ...	12	0	16.2749	0.807		0
+bestofk	20	test	demonym	the demonym of chittagong is	chittagonian	one of the and upper-class bucharesters due to the same , the ...	12	0	16.2749	1.251		0
+bestofk	50	test	demonym	the demonym of chittagong is	chittagonian	the city . </s>	4	1	6.8485	2.659		0
+beam	1	test	demonym	the demonym of chittagong is	chittagonian	the second-largest city in the country . </s>	8	1	4.2615	0.069	second-largest city	0
+beam	3	test	demonym	the demonym of chittagong is	chittagonian	the second-largest city . </s>	5	1	5.6711	0.202	second-largest city	0
+beam	5	test	demonym	the demonym of chittagong is	chittagonian	the second-largest city . </s>	5	1	5.6711	0.697	second-largest city	0
+beam	10	test	demonym	the demonym of chittagong is	chittagonian	 </s>	1	1	69.9864	0.702		0
+bestofk	1	test	elevation	the elevation of yaren is	25 metres	now as of the 2017 , from conquest to peaceful methods são ...	12	0	81.8400	0.076		0
+bestofk	5	test	elevation	the elevation of yaren is	25 metres	bordered by south koreans ukrainian nationalism affected by in the south . ...	12	0	74.4193	0.262		0
+bestofk	10	test	elevation	the elevation of yaren is	25 metres	in 2016 . </s>	4	1	20.4025	0.633		0
+bestofk	20	test	elevation	the elevation of yaren is	25 metres	the . </s>	3	1	9.9331	1.163		0
+bestofk	50	test	elevation	the elevation of yaren is	25 metres	the capital of islamic syria was mu'awiya i . </s>	10	1	6.2552	2.400		0
+beam	1	test	elevation	the elevation of yaren is	25 metres	the capital of the newly formed state of rajasthan . </s>	11	1	5.3916	0.088		0
+beam	3	test	elevation	the elevation of yaren is	25 metres	the capital and most populous city in the united states . </s>	12	1	3.7915	0.302		0
+beam	5	test	elevation	the elevation of yaren is	25 metres	its de facto capital . </s>	6	1	4.9675	0.654		0
+beam	10	test	elevation	the elevation of yaren is	25 metres	. </s>	2	1	9.6073	1.119		0
+bestofk	1	test	government	the government of the vatican city is	unitary theocratic elective absolute monarchy	and taken possible , the state 's national public universities the kigali ...	12	0	186.7439	0.088		0
+bestofk	5	test	government	the government of the vatican city is	unitary theocratic elective absolute monarchy	home to some women cover . </s>	7	1	25.2938	0.255		0
+bestofk	10	test	government	the government of the vatican city is	unitary theocratic elective absolute monarchy	home to some women cover . </s>	7	1	25.2938	0.563		0
+bestofk	20	test	government	the government of the vatican city is	unitary theocratic elective absolute monarchy	home to some women cover . </s>	7	1	25.2938	1.142		0
+bestofk	50	test	government	the government of the vatican city is	unitary theocratic elective absolute monarchy	the cultural revolution . </s>	5	1	12.9809	2.755	cultural revolution	0
+beam	1	test	government	the government of the vatican city is	unitary theocratic elective absolute monarchy	the capital of the newly formed state of rajasthan . </s>	11	1	5.9412	0.090		0
+beam	3	test	government	the government of the vatican city is	unitary theocratic elective absolute monarchy	a city in the united states . </s>	8	1	3.7384	0.338		0
+beam	5	test	government	the government of the vatican city is	unitary theocratic elective absolute monarchy	part of the city . </s>	6	1	4.5155	0.483		0
+beam	10	test	government	the government of the vatican city is	unitary theocratic elective absolute monarchy	smaller . </s>	3	1	5.2155	0.841	smaller	0
+bestofk	1	test	largest_city	the largest city of bulgaria is	sofia	a clock and country 's resignation . station and economic service at ...	12	0	209.7679	0.053	clock and country 's resignation	0
+bestofk	5	test	largest_city	the largest city of bulgaria is	sofia	indonesia . </s>	3	1	26.4135	0.275	indonesia	0
+bestofk	10	test	largest_city	the largest city of bulgaria is	sofia	a presidential republic . </s>	5	1	9.1379	0.469	presidential republic	0
+bestofk	20	test	largest_city	the largest city of bulgaria is	sofia	a presidential republic . </s>	5	1	9.1379	0.963	presidential republic	0
+bestofk	50	test	largest_city	the largest city of bulgaria is	sofia	a presidential republic . </s>	5	1	9.1379	2.469	presidential republic	0
+beam	1	test	largest_city	the largest city of bulgaria is	sofia	a combined opera and ballet collective established in 1891 . </s>	11	1	2.8932	0.044	combined opera	0
+beam	3	test	largest_city	the largest city of bulgaria is	sofia	a combined opera and ballet collective established in 1891 . </s>	11	1	2.8932	0.355	combined opera	0
+beam	5	test	largest_city	the largest city of bulgaria is	sofia	a combined opera and ballet . </s>	7	1	3.2066	0.504	combined opera and ballet	0
+beam	10	test	largest_city	the largest city of bulgaria is	sofia	. </s>	2	1	12.1611	1.027		0
+bestofk	1	test	leader	the chairperson of the national assembly is	mihaela dotsova	ali lamine zeine under the agency responsible for civil , number to ...	12	0	96.0771	0.046	ali lamine zeine	0
+bestofk	5	test	leader	the chairperson of the national assembly is	mihaela dotsova	english and urdu , hazrat nizamuddin indore express standard . </s>	11	1	60.9200	0.290	english	0
+bestofk	10	test	leader	the chairperson of the national assembly is	mihaela dotsova	gustavo petro poroshenko bloc secured 19.4 per cent of the country plans ...	12	0	9.5036	0.523	gustavo petro poroshenko bloc secured 19.4	0
+bestofk	20	test	leader	the chairperson of the national assembly is	mihaela dotsova	gustavo petro poroshenko bloc secured 19.4 per cent of the country plans ...	12	0	9.5036	1.388	gustavo petro poroshenko bloc secured 19.4	0
+bestofk	50	test	leader	the chairperson of the national assembly is	mihaela dotsova	ousmane sonko . </s>	4	1	3.9254	2.753	ousmane sonko	0
+beam	1	test	leader	the chairperson of the national assembly is	mihaela dotsova	the country 's largest city , and the city 's population . ...	12	0	9.4519	0.116		0
+beam	3	test	leader	the chairperson of the national assembly is	mihaela dotsova	a unicameral body consisting of 69 council members whose districts are divided ...	12	0	4.1360	0.249	unicameral body consisting	0
+beam	5	test	leader	the chairperson of the national assembly is	mihaela dotsova	a unicameral body of 51 council members whose districts are divided into ...	12	0	3.8642	0.601	unicameral body	0
+beam	10	test	leader	the chairperson of the national assembly is	mihaela dotsova	a unicameral legislature . </s>	5	1	5.0885	0.941	unicameral legislature	0
+bestofk	1	test	official_language	the official language of the vatican city is	italian	that cater for its level is the only council , and the ...	12	0	91.7977	0.076		0
+bestofk	5	test	official_language	the official language of the vatican city is	italian	that cater for its level is the only council , and the ...	12	0	91.7977	0.197		0
+bestofk	10	test	official_language	the official language of the vatican city is	italian	a starting generation of the indo-guyanese and afro-guyanese , have experienced some ...	12	0	9.1212	0.365	starting generation	0
+bestofk	20	test	official_language	the official language of the vatican city is	italian	a starting generation of the indo-guyanese and afro-guyanese , have experienced some ...	12	0	9.1212	0.879	starting generation	0
+bestofk	50	test	official_language	the official language of the vatican city is	italian	smaller . </s>	3	1	5.2155	2.592	smaller	0
+beam	1	test	official_language	the official language of the vatican city is	italian	the capital of the newly formed state of rajasthan . </s>	11	1	5.9412	0.081		0
+beam	3	test	official_language	the official language of the vatican city is	italian	a city in the united states . </s>	8	1	3.7384	0.388		0
+beam	5	test	official_language	the official language of the vatican city is	italian	part of the city . </s>	6	1	4.5155	0.417		0
+beam	10	test	official_language	the official language of the vatican city is	italian	smaller . </s>	3	1	5.2155	0.806	smaller	0
+bestofk	1	test	population	the population of são tomé and príncipe is	220372	located on the atanasio girardot . </s>	7	1	16.3564	0.025		0
+bestofk	5	test	population	the population of são tomé and príncipe is	220372	located on the atanasio girardot . </s>	7	1	16.3564	0.206		0
+bestofk	10	test	population	the population of são tomé and príncipe is	220372	located in the shaheed smarak offer prayers and the </s>	10	1	15.6423	0.478		0
+bestofk	20	test	population	the population of são tomé and príncipe is	220372	located in the central anatolia region with israel . </s>	10	1	11.3344	1.118		0
+bestofk	50	test	population	the population of são tomé and príncipe is	220372	located between </s>	3	1	10.6244	2.266		0
+beam	1	test	population	the population of são tomé and príncipe is	220372	located between the cities of the country . </s>	9	1	4.8046	0.066		0
+beam	3	test	population	the population of são tomé and príncipe is	220372	located in the city . </s>	6	1	3.2020	0.273		0
+beam	5	test	population	the population of são tomé and príncipe is	220372	located between bioko and annobón . </s>	7	1	2.5693	0.579		0
+beam	10	test	population	the population of são tomé and príncipe is	220372	located . </s>	3	1	5.2466	0.849		0
+bestofk	1	test	subdivision	the state of gold coast is	qld	valued at windhoek is the city of both the area . </s>	12	1	55.5189	0.060	valued	0
+bestofk	5	test	subdivision	the state of gold coast is	qld	a unitary state and is several % of johannesburg has a lot ...	12	0	52.8507	0.430	unitary state	0
+bestofk	10	test	subdivision	the state of gold coast is	qld	a unitary state and is several % of johannesburg has a lot ...	12	0	52.8507	0.669	unitary state	0
+bestofk	20	test	subdivision	the state of gold coast is	qld	french . </s>	3	1	9.6812	1.138	french	0
+bestofk	50	test	subdivision	the state of gold coast is	qld	oceania . </s>	3	1	5.3119	2.254	oceania	0
+beam	1	test	subdivision	the state of gold coast is	qld	the city 's main railway station , the city 's population . ...	12	0	9.2409	0.090		0
+beam	3	test	subdivision	the state of gold coast is	qld	a city in the united states . </s>	8	1	3.6432	0.387		0
+beam	5	test	subdivision	the state of gold coast is	qld	a city in india . </s>	6	1	4.8929	0.346		0
+beam	10	test	subdivision	the state of gold coast is	qld	oceania . </s>	3	1	5.3119	0.613	oceania	0
+bestofk	1	test	area	the area of canberra is	2358 square kilometres	the city manager . </s>	5	1	12.5871	0.024		0
+bestofk	5	test	area	the area of canberra is	2358 square kilometres	the city manager . </s>	5	1	12.5871	0.360		0
+bestofk	10	test	area	the area of canberra is	2358 square kilometres	the city manager . </s>	5	1	12.5871	0.555		0
+bestofk	20	test	area	the area of canberra is	2358 square kilometres	. </s>	2	1	9.6073	1.152		0
+bestofk	50	test	area	the area of canberra is	2358 square kilometres	. </s>	2	1	9.6073	2.491		0
+beam	1	test	area	the area of canberra is	2358 square kilometres	the capital of the newly formed state of rajasthan . </s>	11	1	5.4254	0.229		0
+beam	3	test	area	the area of canberra is	2358 square kilometres	the nation 's capital . </s>	6	1	5.5577	0.159		0
+beam	5	test	area	the area of canberra is	2358 square kilometres	the nation 's capital . </s>	6	1	5.5577	0.694		0
+beam	10	test	area	the area of canberra is	2358 square kilometres	. </s>	2	1	9.6073	1.232		0
+bestofk	1	test	calling_code	the calling code of andorra is	376	underground railway that , political uncertainty raised bogs occupy start his studio ...	12	0	512.3862	0.028		0
+bestofk	5	test	calling_code	the calling code of andorra is	376	to tampere university a at fort watchtower , the paraskeva pyatnitsa chapel ...	12	0	43.5406	0.272		0
+bestofk	10	test	calling_code	the calling code of andorra is	376	used . </s>	3	1	23.5704	0.425		0
+bestofk	20	test	calling_code	the calling code of andorra is	376	. </s>	2	1	10.4866	0.694		0
+bestofk	50	test	calling_code	the calling code of andorra is	376	. </s>	2	1	10.4866	2.250		0
+beam	1	test	calling_code	the calling code of andorra is	376	the largest city in the world . </s>	8	1	5.3246	0.059		0
+beam	3	test	calling_code	the calling code of andorra is	376	a city in the united states . </s>	8	1	3.8021	0.230		0
+beam	5	test	calling_code	the calling code of andorra is	376	a city in the united states . </s>	8	1	3.8021	0.504		0
+beam	10	test	calling_code	the calling code of andorra is	376	. </s>	2	1	10.4866	0.948		0
+bestofk	1	test	capital	the capital of south africa is	pretoria	associated with over required and to attract more this 2019 , exports ...	12	0	312.2096	0.053	associated	0
+bestofk	5	test	capital	the capital of south africa is	pretoria	the promised land . </s>	5	1	5.1679	0.203	promised land	0
+bestofk	10	test	capital	the capital of south africa is	pretoria	the promised land . </s>	5	1	5.1679	0.370	promised land	0
+bestofk	20	test	capital	the capital of south africa is	pretoria	the promised land . </s>	5	1	5.1679	0.646	promised land	0
+bestofk	50	test	capital	the capital of south africa is	pretoria	the promised land . </s>	5	1	5.1679	1.964	promised land	0
+beam	1	test	capital	the capital of south africa is	pretoria	the promised land , or zion , or more than half of ...	12	0	4.3768	0.103	promised land	0
+beam	3	test	capital	the capital of south africa is	pretoria	headquartered in lusaka . </s>	5	1	4.1048	0.232	headquartered	0
+beam	5	test	capital	the capital of south africa is	pretoria	headquartered in lusaka . </s>	5	1	4.1048	0.432	headquartered	0
+beam	10	test	capital	the capital of south africa is	pretoria	headquartered in lusaka . </s>	5	1	4.1048	0.783	headquartered	0
+bestofk	1	test	continent	the continent of são tomé and príncipe is	africa	of black egyptians , and , by 1996 . </s>	10	1	67.2176	0.083		0
+bestofk	5	test	continent	the continent of são tomé and príncipe is	africa	of black egyptians , and , by 1996 . </s>	10	1	67.2176	0.244		0
+bestofk	10	test	continent	the continent of são tomé and príncipe is	africa	located between frederick , abercromby . </s>	7	1	4.8267	0.489		0
+bestofk	20	test	continent	the continent of são tomé and príncipe is	africa	located between frederick , abercromby . </s>	7	1	4.8267	1.003		0
+bestofk	50	test	continent	the continent of são tomé and príncipe is	africa	located between frederick , abercromby . </s>	7	1	4.8267	2.632		0
+beam	1	test	continent	the continent of são tomé and príncipe is	africa	located between the cities of the country . </s>	9	1	4.8046	0.069		0
+beam	3	test	continent	the continent of são tomé and príncipe is	africa	located in the city . </s>	6	1	3.2020	0.272		0
+beam	5	test	continent	the continent of são tomé and príncipe is	africa	located between bioko and annobón . </s>	7	1	2.5693	0.593		0
+beam	10	test	continent	the continent of são tomé and príncipe is	africa	located . </s>	3	1	5.2466	0.990		0
+bestofk	1	test	country	the country of omaha is	united states	mainland the funafuti . </s>	5	1	243.9892	0.019	mainland the funafuti	0
+bestofk	5	test	country	the country of omaha is	united states	centred at the beginning of the 20th century . </s>	10	1	10.0942	0.120	centred	0
+bestofk	10	test	country	the country of omaha is	united states	centred at the beginning of the 20th century . </s>	10	1	10.0942	0.332	centred	0
+bestofk	20	test	country	the country of omaha is	united states	centred at the beginning of the 20th century . </s>	10	1	10.0942	0.838	centred	0
+bestofk	50	test	country	the country of omaha is	united states	centred at the beginning of the 20th century . </s>	10	1	10.0942	2.299	centred	0
+beam	1	test	country	the country of omaha is	united states	the largest city in the world . </s>	8	1	5.3246	0.061		0
+beam	3	test	country	the country of omaha is	united states	a city in the united states . </s>	8	1	3.8021	0.259		0
+beam	5	test	country	the country of omaha is	united states	a city in the united states . </s>	8	1	3.8021	0.499		0
+beam	10	test	country	the country of omaha is	united states	. </s>	2	1	10.4866	1.041		0
+bestofk	1	test	currency	the currency of south africa is	south african rand	jacaranda . </s>	3	1	21.5231	0.007	jacaranda	0
+bestofk	5	test	currency	the currency of south africa is	south african rand	divided into partidos . </s>	5	1	14.7634	0.163		0
+bestofk	10	test	currency	the currency of south africa is	south african rand	divided into partidos . </s>	5	1	14.7634	0.432		0
+bestofk	20	test	currency	the currency of south africa is	south african rand	the city of mecca . </s>	6	1	10.5501	0.902		0
+bestofk	50	test	currency	the currency of south africa is	south african rand	the city of mecca . </s>	6	1	10.5501	2.235		0
+beam	1	test	currency	the currency of south africa is	south african rand	the promised land , or zion , or more than half of ...	12	0	4.3768	0.142	promised land	0
+beam	3	test	currency	the currency of south africa is	south african rand	headquartered in lusaka . </s>	5	1	4.1048	0.184	headquartered	0
+beam	5	test	currency	the currency of south africa is	south african rand	headquartered in lusaka . </s>	5	1	4.1048	0.440	headquartered	0
+beam	10	test	currency	the currency of south africa is	south african rand	headquartered in lusaka . </s>	5	1	4.1048	0.849	headquartered	0
+bestofk	1	test	demonym	the demonym of ireland is	irish	appointed by total area of indians , and winter the falls flights ...	12	0	290.1818	0.084	appointed	0
+bestofk	5	test	demonym	the demonym of ireland is	irish	overseen by encouraging cultural exchange . </s>	7	1	32.8460	0.188	overseen by encouraging cultural exchange	0
+bestofk	10	test	demonym	the demonym of ireland is	irish	overseen by encouraging cultural exchange . </s>	7	1	32.8460	0.515	overseen by encouraging cultural exchange	0
+bestofk	20	test	demonym	the demonym of ireland is	irish	the responsibility of the federal government . and and language . </s>	12	1	16.8175	1.342	responsibility of the federal government	0
+bestofk	50	test	demonym	the demonym of ireland is	irish	based on the czech republic , and the 1996 , where they ...	12	0	13.0820	2.886		0
+beam	1	test	demonym	the demonym of ireland is	irish	also based in the city . </s>	7	1	3.0456	0.039		0
+beam	3	test	demonym	the demonym of ireland is	irish	also based in the city . </s>	7	1	3.0456	0.452		0
+beam	5	test	demonym	the demonym of ireland is	irish	also based in the city . </s>	7	1	3.0456	0.485		0
+beam	10	test	demonym	the demonym of ireland is	irish	also based in the city . </s>	7	1	3.0456	1.180		0
+bestofk	1	test	elevation	the elevation of daegu is	106 metres	no longer spoken in the region arab been constructed along the mississippi ...	12	0	122.6521	0.049		0
+bestofk	5	test	elevation	the elevation of daegu is	106 metres	a parliamentary democracy . </s>	5	1	13.2702	0.173		0
+bestofk	10	test	elevation	the elevation of daegu is	106 metres	a parliamentary democracy . </s>	5	1	13.2702	0.382		0
+bestofk	20	test	elevation	the elevation of daegu is	106 metres	a parliamentary democracy . </s>	5	1	13.2702	0.714		0
+bestofk	50	test	elevation	the elevation of daegu is	106 metres	a major commercial airport in the world after qatar . </s>	11	1	13.2166	2.171		0
+beam	1	test	elevation	the elevation of daegu is	106 metres	the largest city in the world . </s>	8	1	5.3246	0.059		0
+beam	3	test	elevation	the elevation of daegu is	106 metres	a city in the united states . </s>	8	1	3.8021	0.232		0
+beam	5	test	elevation	the elevation of daegu is	106 metres	a city in the united states . </s>	8	1	3.8021	0.521		0
+beam	10	test	elevation	the elevation of daegu is	106 metres	. </s>	2	1	10.4866	0.977		0
+bestofk	1	test	government	the government of bulgaria is	unitary parliamentary republic	a statue of ava , hanthawaddy forces of zimbabwe located qidong the ...	12	0	170.3497	0.053	statue	0
+bestofk	5	test	government	the government of bulgaria is	unitary parliamentary republic	under saddam and has a botanical garden , which contributed to dubai ...	12	0	124.7220	0.236		0
+bestofk	10	test	government	the government of bulgaria is	unitary parliamentary republic	a in late 2023 , . </s>	7	1	30.8670	0.664		0
+bestofk	20	test	government	the government of bulgaria is	unitary parliamentary republic	a combined . </s>	4	1	4.8903	1.118	combined	0
+bestofk	50	test	government	the government of bulgaria is	unitary parliamentary republic	a combined . </s>	4	1	4.8903	2.815	combined	0
+beam	1	test	government	the government of bulgaria is	unitary parliamentary republic	a combined opera and ballet collective established in 1891 . </s>	11	1	2.8932	0.043	combined opera	0
+beam	3	test	government	the government of bulgaria is	unitary parliamentary republic	a combined opera and ballet collective established in 1891 . </s>	11	1	2.8932	0.484	combined opera	0
+beam	5	test	government	the government of bulgaria is	unitary parliamentary republic	a combined opera and ballet . </s>	7	1	3.2066	0.488	combined opera and ballet	0
+beam	10	test	government	the government of bulgaria is	unitary parliamentary republic	. </s>	2	1	12.1611	0.953		0
+bestofk	1	test	largest_city	the largest city of south africa is	johannesburg	appointed by the burmese are an overseas migration </s>	9	1	85.2220	0.034	appointed	0
+bestofk	5	test	largest_city	the largest city of south africa is	johannesburg	hosted annually . </s>	4	1	11.1994	0.183	hosted annually	0
+bestofk	10	test	largest_city	the largest city of south africa is	johannesburg	hosted annually . </s>	4	1	11.1994	0.346	hosted annually	0
+bestofk	20	test	largest_city	the largest city of south africa is	johannesburg	based on the venetian spelling , the outskirts of the city . ...	12	0	10.4527	0.924		0
+bestofk	50	test	largest_city	the largest city of south africa is	johannesburg	based on the venetian spelling , the outskirts of the city . ...	12	0	10.4527	2.410		0
+beam	1	test	largest_city	the largest city of south africa is	johannesburg	the promised land , or zion , or more than half of ...	12	0	4.3768	0.080	promised land	0
+beam	3	test	largest_city	the largest city of south africa is	johannesburg	headquartered in lusaka . </s>	5	1	4.1048	0.178	headquartered	0
+beam	5	test	largest_city	the largest city of south africa is	johannesburg	headquartered in lusaka . </s>	5	1	4.1048	0.410	headquartered	0
+beam	10	test	largest_city	the largest city of south africa is	johannesburg	headquartered in lusaka . </s>	5	1	4.1048	0.780	headquartered	0
+bestofk	1	test	leader	the deputy commissioner of gujranwala is	naveed ahmad	life in the french . </s>	6	1	58.8969	0.031	life	0
+bestofk	5	test	leader	the deputy commissioner of gujranwala is	naveed ahmad	a presidential participatory democratic republic with the casualties . </s>	10	1	31.2029	0.260	presidential participatory democratic republic with the casualties	0
+bestofk	10	test	leader	the deputy commissioner of gujranwala is	naveed ahmad	a presidential participatory democratic republic with the casualties . </s>	10	1	31.2029	0.414	presidential participatory democratic republic with the casualties	0
+bestofk	20	test	leader	the deputy commissioner of gujranwala is	naveed ahmad	as an expenditure of crore and total expenditure of crore in 2022-23 ...	12	0	8.1722	0.796		0
+bestofk	50	test	leader	the deputy commissioner of gujranwala is	naveed ahmad	as an expenditure of crore and total expenditure of crore in 2022-23 ...	12	0	8.1722	2.550		0
+beam	1	test	leader	the deputy commissioner of gujranwala is	naveed ahmad	the largest city in the world . </s>	8	1	5.3246	0.061		0
+beam	3	test	leader	the deputy commissioner of gujranwala is	naveed ahmad	a city in the united states . </s>	8	1	3.8021	0.239		0
+beam	5	test	leader	the deputy commissioner of gujranwala is	naveed ahmad	a city in the united states . </s>	8	1	3.8021	0.548		0
+beam	10	test	leader	the deputy commissioner of gujranwala is	naveed ahmad	. </s>	2	1	10.4866	1.006		0
+bestofk	1	test	official_language	the official language of madagascar is	malagasy and french	not necessarily bode , heavy rainfall pattern , lined avenues include the ...	12	0	62.1502	0.043	not necessarily bode	0
+bestofk	5	test	official_language	the official language of madagascar is	malagasy and french	not necessarily bode , heavy rainfall pattern , lined avenues include the ...	12	0	62.1502	0.359	not necessarily bode	0
+bestofk	10	test	official_language	the official language of madagascar is	malagasy and french	the regional capital of the total population as of the royal swedish ...	12	0	35.8315	0.551	regional capital	0
+bestofk	20	test	official_language	the official language of madagascar is	malagasy and french	known for its thriving . </s>	6	1	35.2673	0.978		0
+bestofk	50	test	official_language	the official language of madagascar is	malagasy and french	not uncommon . </s>	4	1	8.9032	2.162	not uncommon	0
+beam	1	test	official_language	the official language of madagascar is	malagasy and french	the largest city in the world . </s>	8	1	5.4165	0.062		0
+beam	3	test	official_language	the official language of madagascar is	malagasy and french	a city in the united states . </s>	8	1	3.8988	0.428		0
+beam	5	test	official_language	the official language of madagascar is	malagasy and french	not of indo-european origin . </s>	6	1	5.3329	0.411	not of indo-european origin	0
+beam	10	test	official_language	the official language of madagascar is	malagasy and french	. </s>	2	1	9.1977	0.918		0
+bestofk	1	test	population	the population of andorra is	90021	the second congo war , after the royal martyrs of cuisine . ...	12	0	67.4767	0.098		0
+bestofk	5	test	population	the population of andorra is	90021	the second congo war , after the royal martyrs of cuisine . ...	12	0	67.4767	0.324		0
+bestofk	10	test	population	the population of andorra is	90021	. </s>	2	1	10.4866	0.526		0
+bestofk	20	test	population	the population of andorra is	90021	. </s>	2	1	10.4866	0.952		0
+bestofk	50	test	population	the population of andorra is	90021	surrounded by the ombai and wetar straits of the rougher times , ...	12	0	5.7819	2.457		0
+beam	1	test	population	the population of andorra is	90021	the largest city in the world . </s>	8	1	5.3246	0.059		0
+beam	3	test	population	the population of andorra is	90021	a city in the united states . </s>	8	1	3.8021	0.233		0
+beam	5	test	population	the population of andorra is	90021	a city in the united states . </s>	8	1	3.8021	0.531		0
+beam	10	test	population	the population of andorra is	90021	. </s>	2	1	10.4866	0.955		0
+bestofk	1	test	subdivision	the region of bursa is	marmara	in charge of diori 1980 jerusalem law enforcement agency </s>	10	1	188.2303	0.022		0
+bestofk	5	test	subdivision	the region of bursa is	marmara	a nationalist character bo served by , and 2002 . </s>	11	1	60.2134	0.218	nationalist character bo served	0
+bestofk	10	test	subdivision	the region of bursa is	marmara	the shire of fitzroy comprising gracemere and surrounding the . </s>	11	1	11.4832	0.420	shire	0
+bestofk	20	test	subdivision	the region of bursa is	marmara	. </s>	2	1	10.4866	0.783		0
+bestofk	50	test	subdivision	the region of bursa is	marmara	the city . </s>	4	1	7.6638	2.154		0
+beam	1	test	subdivision	the region of bursa is	marmara	the largest city in the world . </s>	8	1	5.3246	0.059		0
+beam	3	test	subdivision	the region of bursa is	marmara	a city in the united states . </s>	8	1	3.8021	0.230		0
+beam	5	test	subdivision	the region of bursa is	marmara	a city in the united states . </s>	8	1	3.8021	0.495		0
+beam	10	test	subdivision	the region of bursa is	marmara	. </s>	2	1	10.4866	0.953		0
+bestofk	1	test	area	the area of omaha is	378.85 square kilometres	the largest university in 1963 the bridge was occupied the area around ...	12	0	31.6132	0.064		0
+bestofk	5	test	area	the area of omaha is	378.85 square kilometres	located at sanxia district and on the outskirts of havana in 2010 ...	12	0	31.4626	0.210		0
+bestofk	10	test	area	the area of omaha is	378.85 square kilometres	headquartered in thiruvananthapuram . </s>	5	1	14.9736	0.386		0
+bestofk	20	test	area	the area of omaha is	378.85 square kilometres	headquartered in thiruvananthapuram . </s>	5	1	14.9736	0.980		0
+bestofk	50	test	area	the area of omaha is	378.85 square kilometres	headquartered in thiruvananthapuram . </s>	5	1	14.9736	2.391		0
+beam	1	test	area	the area of omaha is	378.85 square kilometres	the largest city in the world . </s>	8	1	5.3246	0.059		0
+beam	3	test	area	the area of omaha is	378.85 square kilometres	a city in the united states . </s>	8	1	3.8021	0.234		0
+beam	5	test	area	the area of omaha is	378.85 square kilometres	a city in the united states . </s>	8	1	3.8021	0.644		0
+beam	10	test	area	the area of omaha is	378.85 square kilometres	. </s>	2	1	10.4866	0.945		0
+bestofk	1	test	calling_code	the calling code of bulgaria is	359	a out of the angels , triumphant to the everyday life size ...	12	0	229.7365	0.089		0
+bestofk	5	test	calling_code	the calling code of bulgaria is	359	a multi-party democratic republic of 1906 , </s>	8	1	53.6363	0.303		0
+bestofk	10	test	calling_code	the calling code of bulgaria is	359	a contemporary art gallery and museum of money and the north . ...	12	0	34.6971	0.621		0
+bestofk	20	test	calling_code	the calling code of bulgaria is	359	the inner regions of northeast siberia in . </s>	9	1	24.8387	1.098		0
+bestofk	50	test	calling_code	the calling code of bulgaria is	359	the inner regions of northeast siberia in . </s>	9	1	24.8387	2.659		0
+beam	1	test	calling_code	the calling code of bulgaria is	359	a combined opera and ballet collective established in 1891 . </s>	11	1	2.8932	0.079		0
+beam	3	test	calling_code	the calling code of bulgaria is	359	a combined opera and ballet collective established in 1891 . </s>	11	1	2.8932	0.335		0
+beam	5	test	calling_code	the calling code of bulgaria is	359	a combined opera and ballet . </s>	7	1	3.2066	0.606		0
+beam	10	test	calling_code	the calling code of bulgaria is	359	. </s>	2	1	12.1611	0.987		0
+bestofk	1	test	capital	the capital of madagascar is	antananarivo	currently directed and written by the composer of many parties , and ...	12	0	63.8002	0.075	currently directed	0
+bestofk	5	test	capital	the capital of madagascar is	antananarivo	currently directed and written by the composer of many parties , and ...	12	0	63.8002	0.319	currently directed	0
+bestofk	10	test	capital	the capital of madagascar is	antananarivo	currently directed and written by the composer of many parties , and ...	12	0	63.8002	0.511	currently directed	0
+bestofk	20	test	capital	the capital of madagascar is	antananarivo	affected by the city government , being a population growth rate . ...	12	0	42.1723	1.188	affected	0
+bestofk	50	test	capital	the capital of madagascar is	antananarivo	. </s>	2	1	9.1977	2.527		0
+beam	1	test	capital	the capital of madagascar is	antananarivo	the largest city in the world . </s>	8	1	5.4165	0.061		0
+beam	3	test	capital	the capital of madagascar is	antananarivo	a city in the united states . </s>	8	1	3.8988	0.432		0
+beam	5	test	capital	the capital of madagascar is	antananarivo	not of indo-european origin . </s>	6	1	5.3329	0.414	not of indo-european origin	0
+beam	10	test	capital	the capital of madagascar is	antananarivo	. </s>	2	1	9.1977	0.832		0
+bestofk	1	test	continent	the continent of belarus is	europe	located on the southern entertainment control . </s>	8	1	45.8737	0.025		0
+bestofk	5	test	continent	the continent of belarus is	europe	expected to rise after . </s>	6	1	36.6028	0.135	expected to rise after	0
+bestofk	10	test	continent	the continent of belarus is	europe	expected to rise after . </s>	6	1	36.6028	0.256	expected to rise after	0
+bestofk	20	test	continent	the continent of belarus is	europe	africa . </s>	3	1	11.6100	0.845	africa	0
+bestofk	50	test	continent	the continent of belarus is	europe	africa . </s>	3	1	11.6100	2.224	africa	0
+beam	1	test	continent	the continent of belarus is	europe	located on the southern coast of the island . </s>	10	1	4.6512	0.069		0
+beam	3	test	continent	the continent of belarus is	europe	located on this site . </s>	6	1	3.4549	0.145		0
+beam	5	test	continent	the continent of belarus is	europe	located on this site . </s>	6	1	3.4549	0.382		0
+beam	10	test	continent	the continent of belarus is	europe	. </s>	2	1	12.1611	0.770		0
+bestofk	1	test	country	the country of fuyang is	people 's republic of china	against venezuela best award 2013 . its since 1972 to this was ...	12	0	572.2557	0.033	against venezuela best award 2013	0
+bestofk	5	test	country	the country of fuyang is	people 's republic of china	a centralised republic of the city , nationally . </s>	10	1	44.2057	0.339	centralised republic	0
+bestofk	10	test	country	the country of fuyang is	people 's republic of china	a centralised republic of the city , nationally . </s>	10	1	44.2057	0.592	centralised republic	0
+bestofk	20	test	country	the country of fuyang is	people 's republic of china	spoken by native believers . </s>	6	1	27.4803	0.915	spoken by native believers	0
+bestofk	50	test	country	the country of fuyang is	people 's republic of china	. </s>	2	1	10.4866	2.284		0
+beam	1	test	country	the country of fuyang is	people 's republic of china	the largest city in the world . </s>	8	1	5.3246	0.060		0
+beam	3	test	country	the country of fuyang is	people 's republic of china	a city in the united states . </s>	8	1	3.8021	0.230		0
+beam	5	test	country	the country of fuyang is	people 's republic of china	a city in the united states . </s>	8	1	3.8021	0.502		0
+beam	10	test	country	the country of fuyang is	people 's republic of china	. </s>	2	1	10.4866	0.984		0
+bestofk	1	test	currency	the currency of andorra is	euro	there are four railway between changchun , a to the mediterranean another ...	12	0	153.5764	0.060	there are four railway	0
+bestofk	5	test	currency	the currency of andorra is	euro	tuvaluan and english . </s>	5	1	22.3906	0.162	tuvaluan and english	0
+bestofk	10	test	currency	the currency of andorra is	euro	tuvaluan and english . </s>	5	1	22.3906	0.490	tuvaluan and english	0
+bestofk	20	test	currency	the currency of andorra is	euro	a . </s>	3	1	13.6670	0.923		0
+bestofk	50	test	currency	the currency of andorra is	euro	a . </s>	3	1	13.6670	2.675		0
+beam	1	test	currency	the currency of andorra is	euro	the largest city in the world . </s>	8	1	5.3246	0.060		0
+beam	3	test	currency	the currency of andorra is	euro	a city in the united states . </s>	8	1	3.8021	0.235		0
+beam	5	test	currency	the currency of andorra is	euro	a city in the united states . </s>	8	1	3.8021	0.639		0
+beam	10	test	currency	the currency of andorra is	euro	. </s>	2	1	10.4866	0.801		0
+bestofk	1	test	demonym	the demonym of south africa is	south african	a and bal vatika . </s>	6	1	42.5577	0.028	and bal vatika	0
+bestofk	5	test	demonym	the demonym of south africa is	south african	in south-central part of the new people 's republic of china . ...	12	0	15.0325	0.370		0
+bestofk	10	test	demonym	the demonym of south africa is	south african	in south-central part of the new people 's republic of china . ...	12	0	15.0325	0.593		0
+bestofk	20	test	demonym	the demonym of south africa is	south african	in south-central part of the new people 's republic of china . ...	12	0	15.0325	0.913		0
+bestofk	50	test	demonym	the demonym of south africa is	south african	in south-central part of the new people 's republic of china . ...	12	0	15.0325	2.364		0
+beam	1	test	demonym	the demonym of south africa is	south african	the promised land , or zion , or more than half of ...	12	0	4.3768	0.082	promised land	0
+beam	3	test	demonym	the demonym of south africa is	south african	headquartered in lusaka . </s>	5	1	4.1048	0.327	headquartered	0
+beam	5	test	demonym	the demonym of south africa is	south african	headquartered in lusaka . </s>	5	1	4.1048	0.404	headquartered	0
+beam	10	test	demonym	the demonym of south africa is	south african	headquartered in lusaka . </s>	5	1	4.1048	0.776	headquartered	0
+bestofk	1	test	elevation	the elevation of irvine , california is	17 metres	346824 , the 2nd community </s>	6	1	194.1435	0.059		0
+bestofk	5	test	elevation	the elevation of irvine , california is	17 metres	san salvador , for the last two years being compulsory . </s>	12	1	16.4872	0.204		0
+bestofk	10	test	elevation	the elevation of irvine , california is	17 metres	karen k. goh . </s>	5	1	3.9252	0.428		0
+bestofk	20	test	elevation	the elevation of irvine , california is	17 metres	karen k. goh . </s>	5	1	3.9252	0.744		0
+bestofk	50	test	elevation	the elevation of irvine , california is	17 metres	the united states . </s>	5	1	2.5452	1.974		0
+beam	1	test	elevation	the elevation of irvine , california is	17 metres	the united states . </s>	5	1	2.5452	0.026		0
+beam	3	test	elevation	the elevation of irvine , california is	17 metres	north america . </s>	4	1	2.7783	0.219		0
+beam	5	test	elevation	the elevation of irvine , california is	17 metres	california . </s>	3	1	3.1786	0.229		0
+beam	10	test	elevation	the elevation of irvine , california is	17 metres	california . </s>	3	1	3.1786	0.462		0
+bestofk	1	test	government	the government of mozambique is	unitary dominant-party semi-presidential republic under an authoritarian government	responsible according to some general election . </s>	8	1	74.0940	0.012	responsible according to some general election	0
+bestofk	5	test	government	the government of mozambique is	unitary dominant-party semi-presidential republic under an authoritarian government	the capital . </s>	4	1	9.3196	0.131		0
+bestofk	10	test	government	the government of mozambique is	unitary dominant-party semi-presidential republic under an authoritarian government	the capital . </s>	4	1	9.3196	0.308		0
+bestofk	20	test	government	the government of mozambique is	unitary dominant-party semi-presidential republic under an authoritarian government	the capital . </s>	4	1	9.3196	0.799		0
+bestofk	50	test	government	the government of mozambique is	unitary dominant-party semi-presidential republic under an authoritarian government	the capital . </s>	4	1	9.3196	2.008		0
+beam	1	test	government	the government of mozambique is	unitary dominant-party semi-presidential republic under an authoritarian government	the largest city in the world . </s>	8	1	5.4165	0.061		0
+beam	3	test	government	the government of mozambique is	unitary dominant-party semi-presidential republic under an authoritarian government	experiencing one of the fastest growing economies in the world . </s>	12	1	3.9396	0.228	experiencing one	0
+beam	5	test	government	the government of mozambique is	unitary dominant-party semi-presidential republic under an authoritarian government	a city in the united states . </s>	8	1	3.8988	0.399		0
+beam	10	test	government	the government of mozambique is	unitary dominant-party semi-presidential republic under an authoritarian government	. </s>	2	1	9.1977	0.888		0
+bestofk	1	test	largest_city	the largest city of andorra is	andorra la vella	increasingly important shaanxi to be found at nasa province galapa electricity company ...	12	0	1643.2195	0.015	increasingly important shaanxi	0
+bestofk	5	test	largest_city	the largest city of andorra is	andorra la vella	another industrial and high of the elevation . </s>	9	1	68.8982	0.143	another industrial and high of the elevation	0
+bestofk	10	test	largest_city	the largest city of andorra is	andorra la vella	served as it already had 1.1 million more the the the kosovo ...	12	0	50.7348	0.599	served	0
+bestofk	20	test	largest_city	the largest city of andorra is	andorra la vella	the south ossetia mints 1 may 2004 , the first time of ...	12	0	28.3266	0.955	south ossetia mints 1 may 2004	0
+bestofk	50	test	largest_city	the largest city of andorra is	andorra la vella	a population of the city proper is bordered by saudi arabia . ...	12	0	11.8322	2.491	population	0
+beam	1	test	largest_city	the largest city of andorra is	andorra la vella	the largest city in the world . </s>	8	1	5.3246	0.060		0
+beam	3	test	largest_city	the largest city of andorra is	andorra la vella	a city in the united states . </s>	8	1	3.8021	0.389		0
+beam	5	test	largest_city	the largest city of andorra is	andorra la vella	a city in the united states . </s>	8	1	3.8021	0.493		0
+beam	10	test	largest_city	the largest city of andorra is	andorra la vella	. </s>	2	1	10.4866	0.957		0
+bestofk	1	test	leader	the prime minister of bulgaria is	rumen radev	march to build security , nature of the city experience stronger daytime ...	12	0	99.8436	0.063	march	0
+bestofk	5	test	leader	the prime minister of bulgaria is	rumen radev	a combined popular in the city and a landscape dotted by , ...	12	0	21.8379	0.205	combined popular	0
+bestofk	10	test	leader	the prime minister of bulgaria is	rumen radev	a combined popular in the city and a landscape dotted by , ...	12	0	21.8379	0.378	combined popular	0
+bestofk	20	test	leader	the prime minister of bulgaria is	rumen radev	. </s>	2	1	12.1611	0.726		0
+bestofk	50	test	leader	the prime minister of bulgaria is	rumen radev	. </s>	2	1	12.1611	2.197		0
+beam	1	test	leader	the prime minister of bulgaria is	rumen radev	a combined opera and ballet collective established in 1891 . </s>	11	1	2.8932	0.040	combined opera	0
+beam	3	test	leader	the prime minister of bulgaria is	rumen radev	a combined opera and ballet collective established in 1891 . </s>	11	1	2.8932	0.329	combined opera	0
+beam	5	test	leader	the prime minister of bulgaria is	rumen radev	a combined opera and ballet . </s>	7	1	3.2066	0.477	combined opera and ballet	0
+beam	10	test	leader	the prime minister of bulgaria is	rumen radev	. </s>	2	1	12.1611	0.962		0
+bestofk	1	test	official_language	the official language of libya is	arabic	30 acres by miguel alemán , bitan the impact of the world ...	12	0	296.4931	0.076	30 acres	0
+bestofk	5	test	official_language	the official language of libya is	arabic	based on education . </s>	5	1	14.1112	0.238		0
+bestofk	10	test	official_language	the official language of libya is	arabic	based on education . </s>	5	1	14.1112	0.433		0
+bestofk	20	test	official_language	the official language of libya is	arabic	. </s>	2	1	9.1977	0.880		0
+bestofk	50	test	official_language	the official language of libya is	arabic	. </s>	2	1	9.1977	2.335		0
+beam	1	test	official_language	the official language of libya is	arabic	the largest city in the world . </s>	8	1	5.4165	0.060		0
+beam	3	test	official_language	the official language of libya is	arabic	based in tripoli . </s>	5	1	4.0615	0.185		0
+beam	5	test	official_language	the official language of libya is	arabic	based in tripoli . </s>	5	1	4.0615	0.673		0
+beam	10	test	official_language	the official language of libya is	arabic	. </s>	2	1	9.1977	1.071		0
+bestofk	1	test	population	the population of guwahati is	2376654	common crop kilometres wide margin , formerly titled 14 august . </s>	12	1	291.7411	0.024		0
+bestofk	5	test	population	the population of guwahati is	2376654	continental bahá'í out of 180 countries from former soviet states western wall ...	12	0	195.8322	0.208		0
+bestofk	10	test	population	the population of guwahati is	2376654	on 29 october 2023 , after which it was built by the ...	12	0	16.9389	0.367		0
+bestofk	20	test	population	the population of guwahati is	2376654	still more prominent than in the rest have 6 or more than ...	12	0	16.3303	0.919		0
+bestofk	50	test	population	the population of guwahati is	2376654	dominated by enga language . </s>	6	1	14.6879	2.416		0
+beam	1	test	population	the population of guwahati is	2376654	the largest city in the world . </s>	8	1	5.3246	0.059		0
+beam	3	test	population	the population of guwahati is	2376654	a city in the united states . </s>	8	1	3.8021	0.231		0
+beam	5	test	population	the population of guwahati is	2376654	a city in the united states . </s>	8	1	3.8021	0.493		0
+beam	10	test	population	the population of guwahati is	2376654	. </s>	2	1	10.4866	1.035		0
+bestofk	1	test	subdivision	the district of pristina is	district of pristina	the first nuclear power is the black temple , the the complete ...	12	0	66.8544	0.102	first nuclear power is the black temple	0
+bestofk	5	test	subdivision	the district of pristina is	district of pristina	the soviet union collapsed </s>	5	1	63.9050	0.295	soviet union collapsed	0
+bestofk	10	test	subdivision	the district of pristina is	district of pristina	the port stephens region headquarters of the shandong . </s>	10	1	45.7871	0.511	port stephens region headquarters of the shandong	0
+bestofk	20	test	subdivision	the district of pristina is	district of pristina	the thirteen years ago . </s>	6	1	28.1797	0.990	thirteen years ago	0
+bestofk	50	test	subdivision	the district of pristina is	district of pristina	adjacent to the port , to be completed in 2012 , with ...	12	0	27.5955	2.299	adjacent	0
+beam	1	test	subdivision	the district of pristina is	district of pristina	the capital of the newly formed state of rajasthan . </s>	11	1	5.3916	0.081		0
+beam	3	test	subdivision	the district of pristina is	district of pristina	the capital of the state of palestine . </s>	9	1	5.7454	0.333		0
+beam	5	test	subdivision	the district of pristina is	district of pristina	organised into thirteen family medicine . </s>	7	1	5.0203	0.429	organised into thirteen family medicine	0
+beam	10	test	subdivision	the district of pristina is	district of pristina	. </s>	2	1	9.6073	0.874		0
+bestofk	1	test	area	the area of guwahati is	216 square kilometres	the only airport with swede fighter jets to link this government and ...	12	0	149.4845	0.035		0
+bestofk	5	test	area	the area of guwahati is	216 square kilometres	divided into state highway 76 . </s>	7	1	16.4793	0.205		0
+bestofk	10	test	area	the area of guwahati is	216 square kilometres	divided into state highway 76 . </s>	7	1	16.4793	0.489		0
+bestofk	20	test	area	the area of guwahati is	216 square kilometres	divided into state highway 76 . </s>	7	1	16.4793	1.032		0
+bestofk	50	test	area	the area of guwahati is	216 square kilometres	divided into state highway 76 . </s>	7	1	16.4793	2.273		0
+beam	1	test	area	the area of guwahati is	216 square kilometres	the largest city in the world . </s>	8	1	5.3246	0.060		0
+beam	3	test	area	the area of guwahati is	216 square kilometres	a city in the united states . </s>	8	1	3.8021	0.229		0
+beam	5	test	area	the area of guwahati is	216 square kilometres	a city in the united states . </s>	8	1	3.8021	0.650		0
+beam	10	test	area	the area of guwahati is	216 square kilometres	. </s>	2	1	10.4866	0.945		0
+bestofk	1	test	calling_code	the calling code of mozambique is	258	agriculture cultural and the czech morocco has been , and giant marble ...	12	0	424.1726	0.085		0
+bestofk	5	test	calling_code	the calling code of mozambique is	258	an inseparable part of the city to be the site of a ...	12	0	14.8832	0.258		0
+bestofk	10	test	calling_code	the calling code of mozambique is	258	an inseparable part of the city to be the site of a ...	12	0	14.8832	0.435		0
+bestofk	20	test	calling_code	the calling code of mozambique is	258	an inseparable part of the city to be the site of a ...	12	0	14.8832	1.043		0
+bestofk	50	test	calling_code	the calling code of mozambique is	258	. </s>	2	1	9.1977	2.457		0
+beam	1	test	calling_code	the calling code of mozambique is	258	the largest city in the world . </s>	8	1	5.4165	0.058		0
+beam	3	test	calling_code	the calling code of mozambique is	258	experiencing one of the fastest growing economies in the world . </s>	12	1	3.9396	0.227		0
+beam	5	test	calling_code	the calling code of mozambique is	258	a city in the united states . </s>	8	1	3.8988	0.398		0
+beam	10	test	calling_code	the calling code of mozambique is	258	. </s>	2	1	9.1977	1.151		0
+bestofk	1	test	capital	the capital of andorra is	andorra la vella	the battle of equally important initiative . </s>	8	1	109.5017	0.033	battle of equally important initiative	0
+bestofk	5	test	capital	the capital of andorra is	andorra la vella	the battle of equally important initiative . </s>	8	1	109.5017	0.228	battle of equally important initiative	0
+bestofk	10	test	capital	the capital of andorra is	andorra la vella	home to a distinctive local dialect that was created in 1998 , ...	12	0	21.2526	0.357		0
+bestofk	20	test	capital	the capital of andorra is	andorra la vella	home to a distinctive local dialect that was created in 1998 , ...	12	0	21.2526	0.991		0
+bestofk	50	test	capital	the capital of andorra is	andorra la vella	home to a distinctive local dialect that was created in 1998 , ...	12	0	21.2526	2.404		0
+beam	1	test	capital	the capital of andorra is	andorra la vella	the largest city in the world . </s>	8	1	5.3246	0.073		0
+beam	3	test	capital	the capital of andorra is	andorra la vella	a city in the united states . </s>	8	1	3.8021	0.235		0
+beam	5	test	capital	the capital of andorra is	andorra la vella	a city in the united states . </s>	8	1	3.8021	0.811		0
+beam	10	test	capital	the capital of andorra is	andorra la vella	. </s>	2	1	10.4866	0.808		0
+bestofk	1	test	continent	the continent of the vatican city is	europe	europe . </s>	3	1	12.2657	0.004	europe	1
+bestofk	5	test	continent	the continent of the vatican city is	europe	europe . </s>	3	1	12.2657	0.413	europe	1
+bestofk	10	test	continent	the continent of the vatican city is	europe	africa . </s>	3	1	11.8722	0.676	africa	0
+bestofk	20	test	continent	the continent of the vatican city is	europe	africa . </s>	3	1	11.8722	1.175	africa	0
+bestofk	50	test	continent	the continent of the vatican city is	europe	africa . </s>	3	1	11.8722	2.940	africa	0
+beam	1	test	continent	the continent of the vatican city is	europe	the capital of the newly formed state of rajasthan . </s>	11	1	5.9412	0.084		0
+beam	3	test	continent	the continent of the vatican city is	europe	a city in the united states . </s>	8	1	3.7384	0.332		0
+beam	5	test	continent	the continent of the vatican city is	europe	part of the city . </s>	6	1	4.5155	0.421		0
+beam	10	test	continent	the continent of the vatican city is	europe	smaller . </s>	3	1	5.2155	0.791	smaller	0
+bestofk	1	test	country	the country of ciudad de la paz is	equatorial guinea	the bulawayo 's economic fiji include latex camps and established years which ...	12	0	1702.5247	0.043	bulawayo 's economic fiji include latex camps	0
+bestofk	5	test	country	the country of ciudad de la paz is	equatorial guinea	3650 registered to be exercised is governed by a city committee agenda ...	12	0	64.2229	0.256	3650 registered	0
+bestofk	10	test	country	the country of ciudad de la paz is	equatorial guinea	infrequent scheduling conflicts in the kansai region of honshu . as the ...	12	0	41.2830	0.513	infrequent scheduling conflicts	0
+bestofk	20	test	country	the country of ciudad de la paz is	equatorial guinea	arizona project aqueduct in 1914 . </s>	7	1	40.7307	0.867	arizona project aqueduct	0
+bestofk	50	test	country	the country of ciudad de la paz is	equatorial guinea	to be used . </s>	5	1	17.8597	2.350	to be used	0
+beam	1	test	country	the country of ciudad de la paz is	equatorial guinea	the seat of the government of the republic of china . </s>	12	1	4.0315	0.122		0
+beam	3	test	country	the country of ciudad de la paz is	equatorial guinea	the seat of the roman catholic archdiocese of san antonio . </s>	12	1	4.3067	0.291		0
+beam	5	test	country	the country of ciudad de la paz is	equatorial guinea	the seat of government . </s>	6	1	3.9777	0.492		0
+beam	10	test	country	the country of ciudad de la paz is	equatorial guinea	the seat of government . </s>	6	1	3.9777	1.053		0
+bestofk	1	test	currency	the currency of the vatican city is	euro	the guernsey aquarium and the celebration of the moldovan parliament , hijacked ...	12	0	161.3187	0.127	guernsey aquarium	0
+bestofk	5	test	currency	the currency of the vatican city is	euro	part of the cbd . </s>	6	1	10.9241	0.299		0
+bestofk	10	test	currency	the currency of the vatican city is	euro	part of the cbd . </s>	6	1	10.9241	0.497		0
+bestofk	20	test	currency	the currency of the vatican city is	euro	part of the cbd . </s>	6	1	10.9241	1.029		0
+bestofk	50	test	currency	the currency of the vatican city is	euro	part of the cbd . </s>	6	1	10.9241	2.095		0
+beam	1	test	currency	the currency of the vatican city is	euro	the capital of the newly formed state of rajasthan . </s>	11	1	5.9412	0.097		0
+beam	3	test	currency	the currency of the vatican city is	euro	a city in the united states . </s>	8	1	3.7384	0.325		0
+beam	5	test	currency	the currency of the vatican city is	euro	part of the city . </s>	6	1	4.5155	0.566		0
+beam	10	test	currency	the currency of the vatican city is	euro	smaller . </s>	3	1	5.2155	0.736	smaller	0
+bestofk	1	test	demonym	the demonym of omaha is	omahan	landlocked types not limited by an almost empty moving the freedom in ...	12	0	532.0167	0.028	landlocked types not limited	0
+bestofk	5	test	demonym	the demonym of omaha is	omahan	venezuela the tallest building . </s>	6	1	71.4944	0.202	venezuela the tallest building	0
+bestofk	10	test	demonym	the demonym of omaha is	omahan	venezuela the tallest building . </s>	6	1	71.4944	0.494	venezuela the tallest building	0
+bestofk	20	test	demonym	the demonym of omaha is	omahan	native to central america . </s>	6	1	14.9393	1.192	native to central america	0
+bestofk	50	test	demonym	the demonym of omaha is	omahan	native to central america . </s>	6	1	14.9393	2.288	native to central america	0
+beam	1	test	demonym	the demonym of omaha is	omahan	the largest city in the world . </s>	8	1	5.3246	0.059		0
+beam	3	test	demonym	the demonym of omaha is	omahan	a city in the united states . </s>	8	1	3.8021	0.268		0
+beam	5	test	demonym	the demonym of omaha is	omahan	a city in the united states . </s>	8	1	3.8021	0.649		0
+beam	10	test	demonym	the demonym of omaha is	omahan	. </s>	2	1	10.4866	0.979		0
+bestofk	1	test	elevation	the elevation of samara is	100 metres	provided by four avenues . </s>	6	1	27.7500	0.009		0
+bestofk	5	test	elevation	the elevation of samara is	100 metres	the first roman catholic diocese of parliamentary elections , the city authorities ...	12	0	27.7109	0.263		0
+bestofk	10	test	elevation	the elevation of samara is	100 metres	the first roman catholic diocese of parliamentary elections , the city authorities ...	12	0	27.7109	0.564		0
+bestofk	20	test	elevation	the elevation of samara is	100 metres	, is spread throughout the 17th century , the city 's jewish ...	12	0	20.2299	1.094		0
+bestofk	50	test	elevation	the elevation of samara is	100 metres	40.3 square kilometres . </s>	5	1	19.1807	2.617		0
+beam	1	test	elevation	the elevation of samara is	100 metres	the largest city in the world . </s>	8	1	5.3246	0.060		0
+beam	3	test	elevation	the elevation of samara is	100 metres	a city in the united states . </s>	8	1	3.8021	0.232		0
+beam	5	test	elevation	the elevation of samara is	100 metres	a city in the united states . </s>	8	1	3.8021	0.502		0
+beam	10	test	elevation	the elevation of samara is	100 metres	. </s>	2	1	10.4866	0.956		0
+bestofk	1	test	government	the government of libya is	unitary republic under a provisional government	located in the city include wichita soccer across the arabs captured isfahan ...	12	0	48.9350	0.052		0
+bestofk	5	test	government	the government of libya is	unitary republic under a provisional government	located in the city include wichita soccer across the arabs captured isfahan ...	12	0	48.9350	0.288		0
+bestofk	10	test	government	the government of libya is	unitary republic under a provisional government	located in the the tourism sector . </s>	8	1	10.0500	0.506		0
+bestofk	20	test	government	the government of libya is	unitary republic under a provisional government	located in the the tourism sector . </s>	8	1	10.0500	1.196		0
+bestofk	50	test	government	the government of libya is	unitary republic under a provisional government	based in the oakey . </s>	6	1	8.6937	2.440		0
+beam	1	test	government	the government of libya is	unitary republic under a provisional government	the largest city in the world . </s>	8	1	5.4165	0.061		0
+beam	3	test	government	the government of libya is	unitary republic under a provisional government	based in tripoli . </s>	5	1	4.0615	0.181		0
+beam	5	test	government	the government of libya is	unitary republic under a provisional government	based in tripoli . </s>	5	1	4.0615	0.564		0
+beam	10	test	government	the government of libya is	unitary republic under a provisional government	. </s>	2	1	9.1977	0.931		0
+bestofk	1	test	largest_city	the largest city of madagascar is	antananarivo	in nuuk vast area is bishkek is thought to , that delineated ...	12	0	297.6594	0.194		0
+bestofk	5	test	largest_city	the largest city of madagascar is	antananarivo	the country centuries . </s>	5	1	46.3545	0.396		0
+bestofk	10	test	largest_city	the largest city of madagascar is	antananarivo	more than 15 colleges and institutes . </s>	8	1	26.2395	0.630	more than 15 colleges and institutes	0
+bestofk	20	test	largest_city	the largest city of madagascar is	antananarivo	more than 15 colleges and institutes . </s>	8	1	26.2395	1.033	more than 15 colleges and institutes	0
+bestofk	50	test	largest_city	the largest city of madagascar is	antananarivo	its cosmic symbolism , realism was abolished , and re-organized as a ...	12	0	20.7821	2.689	its cosmic symbolism	0
+beam	1	test	largest_city	the largest city of madagascar is	antananarivo	the largest city in the world . </s>	8	1	5.4165	0.064		0
+beam	3	test	largest_city	the largest city of madagascar is	antananarivo	a city in the united states . </s>	8	1	3.8988	0.232		0
+beam	5	test	largest_city	the largest city of madagascar is	antananarivo	not of indo-european origin . </s>	6	1	5.3329	0.414	not of indo-european origin	0
+beam	10	test	largest_city	the largest city of madagascar is	antananarivo	. </s>	2	1	9.1977	0.843		0
+bestofk	1	test	leader	the president of the governorate is	raffaella petrini	also climate , characterised by the fall of ayutthaya , theatres siming ...	12	0	173.6520	0.076		0
+bestofk	5	test	leader	the president of the governorate is	raffaella petrini	divided into neighborhoods , whilst december and was built in elections , ...	12	0	57.7486	0.232		0
+bestofk	10	test	leader	the president of the governorate is	raffaella petrini	of the city of the country is a schwa terminal for the ...	12	0	39.9383	0.673		0
+bestofk	20	test	leader	the president of the governorate is	raffaella petrini	one of eight to france . </s>	7	1	16.8171	1.173		0
+bestofk	50	test	leader	the president of the governorate is	raffaella petrini	also home to the cold war . </s>	8	1	9.8060	2.954		0
+beam	1	test	leader	the president of the governorate is	raffaella petrini	divided into the following the city 's population . </s>	10	1	6.7626	0.055		0
+beam	3	test	leader	the president of the governorate is	raffaella petrini	divided into districts . </s>	5	1	3.6084	0.168		0
+beam	5	test	leader	the president of the governorate is	raffaella petrini	divided into districts . </s>	5	1	3.6084	0.302		0
+beam	10	test	leader	the president of the governorate is	raffaella petrini	divided into districts . </s>	5	1	3.6084	0.878		0
+bestofk	1	test	official_language	the official language of bulgaria is	bulgarian	a number of russian tourists in callao two-thirds elected at-large , and ...	12	0	89.2523	0.053	number	0
+bestofk	5	test	official_language	the official language of bulgaria is	bulgarian	a number of russian tourists in callao two-thirds elected at-large , and ...	12	0	89.2523	0.185	number	0
+bestofk	10	test	official_language	the official language of bulgaria is	bulgarian	the sixth-largest u.s. city . </s>	6	1	14.4981	0.391	sixth-largest u.s. city	0
+bestofk	20	test	official_language	the official language of bulgaria is	bulgarian	the sixth-largest u.s. city . </s>	6	1	14.4981	0.936	sixth-largest u.s. city	0
+bestofk	50	test	official_language	the official language of bulgaria is	bulgarian	a city in the country . </s>	7	1	5.4316	2.273		0
+beam	1	test	official_language	the official language of bulgaria is	bulgarian	a combined opera and ballet collective established in 1891 . </s>	11	1	2.8932	0.040	combined opera	0
+beam	3	test	official_language	the official language of bulgaria is	bulgarian	a combined opera and ballet collective established in 1891 . </s>	11	1	2.8932	0.321	combined opera	0
+beam	5	test	official_language	the official language of bulgaria is	bulgarian	a combined opera and ballet . </s>	7	1	3.2066	0.652	combined opera and ballet	0
+beam	10	test	official_language	the official language of bulgaria is	bulgarian	. </s>	2	1	12.1611	1.026		0
+bestofk	1	test	population	the population of gwangju is	1401235	jalandhar is water , healthcare services according to offer courses from peru ...	12	0	366.2337	0.035		0
+bestofk	5	test	population	the population of gwangju is	1401235	still require in-depth analysis . </s>	6	1	34.0648	0.247		0
+bestofk	10	test	population	the population of gwangju is	1401235	still require in-depth analysis . </s>	6	1	34.0648	0.485		0
+bestofk	20	test	population	the population of gwangju is	1401235	an important medium of instruction , the fct administration of muhammed was ...	12	0	28.5889	0.877		0
+bestofk	50	test	population	the population of gwangju is	1401235	on mustafa kamal street and was the venue for in the world ...	12	0	18.5962	2.126		0
+beam	1	test	population	the population of gwangju is	1401235	the largest city in the world . </s>	8	1	5.3246	0.058		0
+beam	3	test	population	the population of gwangju is	1401235	a city in the united states . </s>	8	1	3.8021	0.226		0
+beam	5	test	population	the population of gwangju is	1401235	a city in the united states . </s>	8	1	3.8021	0.489		0
+beam	10	test	population	the population of gwangju is	1401235	. </s>	2	1	10.4866	0.939		0
+bestofk	1	test	subdivision	the province of fuyang is	anhui	arcul byeongjeom library of congress refused . </s>	8	1	672.7597	0.016	arcul byeongjeom library of congress refused	0
+bestofk	5	test	subdivision	the province of fuyang is	anhui	not as an important centre for the largest scale in 2020 , ...	12	0	55.1503	0.202	not	0
+bestofk	10	test	subdivision	the province of fuyang is	anhui	not as an important centre for the largest scale in 2020 , ...	12	0	55.1503	0.455	not	0
+bestofk	20	test	subdivision	the province of fuyang is	anhui	not as an important centre for the largest scale in 2020 , ...	12	0	55.1503	0.841	not	0
+bestofk	50	test	subdivision	the province of fuyang is	anhui	the first of which being st. george 's is located in the ...	12	0	14.4881	2.488	first	0
+beam	1	test	subdivision	the province of fuyang is	anhui	the largest city in the world . </s>	8	1	5.3246	0.061		0
+beam	3	test	subdivision	the province of fuyang is	anhui	a city in the united states . </s>	8	1	3.8021	0.228		0
+beam	5	test	subdivision	the province of fuyang is	anhui	a city in the united states . </s>	8	1	3.8021	0.486		0
+beam	10	test	subdivision	the province of fuyang is	anhui	. </s>	2	1	10.4866	0.928		0
+bestofk	1	test	area	the area of edmonton is	765.61 square kilometres	currently house of a tall wooden superstructure , built an airport opened ...	12	0	55.1003	0.043		0
+bestofk	5	test	area	the area of edmonton is	765.61 square kilometres	hot and dry . </s>	5	1	18.4879	0.207		0
+bestofk	10	test	area	the area of edmonton is	765.61 square kilometres	hot and dry . </s>	5	1	18.4879	0.571		0
+bestofk	20	test	area	the area of edmonton is	765.61 square kilometres	hot and dry . </s>	5	1	18.4879	1.053		0
+bestofk	50	test	area	the area of edmonton is	765.61 square kilometres	hot and dry . </s>	5	1	18.4879	2.216		0
+beam	1	test	area	the area of edmonton is	765.61 square kilometres	the largest city in the world . </s>	8	1	5.4165	0.060		0
+beam	3	test	area	the area of edmonton is	765.61 square kilometres	planned to be built in the city . </s>	9	1	5.2427	0.439		0
+beam	5	test	area	the area of edmonton is	765.61 square kilometres	planned . </s>	3	1	6.6223	0.447		0
+beam	10	test	area	the area of edmonton is	765.61 square kilometres	. </s>	2	1	9.1977	0.856		0
+bestofk	1	test	calling_code	the calling code of the vatican city is	379	the great distance between the built environment . </s>	9	1	48.6867	0.040		0
+bestofk	5	test	calling_code	the calling code of the vatican city is	379	also a major inner-city regions also the singing styles like the east ...	12	0	39.4888	0.272		0
+bestofk	10	test	calling_code	the calling code of the vatican city is	379	also a major inner-city regions also the singing styles like the east ...	12	0	39.4888	0.481		0
+bestofk	20	test	calling_code	the calling code of the vatican city is	379	part of the diocese until the 2000s , with a degree since ...	12	0	33.6984	0.925		0
+bestofk	50	test	calling_code	the calling code of the vatican city is	379	part of the 2009 to 2012 . </s>	8	1	17.9465	2.332		0
+beam	1	test	calling_code	the calling code of the vatican city is	379	the capital of the newly formed state of rajasthan . </s>	11	1	5.9412	0.081		0
+beam	3	test	calling_code	the calling code of the vatican city is	379	a city in the united states . </s>	8	1	3.7384	0.320		0
+beam	5	test	calling_code	the calling code of the vatican city is	379	part of the city . </s>	6	1	4.5155	0.413		0
+beam	10	test	calling_code	the calling code of the vatican city is	379	smaller . </s>	3	1	5.2155	0.774		0
+bestofk	1	test	capital	the capital of ireland is	dublin	also turkish grand above sea level . </s>	8	1	47.0485	0.006		0
+bestofk	5	test	capital	the capital of ireland is	dublin	more recently , sometimes mixed forests , western congolian forest-savanna mosaic . ...	12	0	31.2012	0.217	more recently	0
+bestofk	10	test	capital	the capital of ireland is	dublin	also in 1881 . </s>	5	1	20.4265	0.409		0
+bestofk	20	test	capital	the capital of ireland is	dublin	also in 1881 . </s>	5	1	20.4265	0.808		0
+bestofk	50	test	capital	the capital of ireland is	dublin	. </s>	2	1	12.1611	2.402		0
+beam	1	test	capital	the capital of ireland is	dublin	also based in the city . </s>	7	1	3.0456	0.039		0
+beam	3	test	capital	the capital of ireland is	dublin	also based in the city . </s>	7	1	3.0456	0.300		0
+beam	5	test	capital	the capital of ireland is	dublin	also based in the city . </s>	7	1	3.0456	0.590		0
+beam	10	test	capital	the capital of ireland is	dublin	also based in the city . </s>	7	1	3.0456	1.160		0
+bestofk	1	test	continent	the continent of faridabad is	asia	another part of the wider barada basin dating to the first permanent ...	12	0	28.6284	0.076	another part	0
+bestofk	5	test	continent	the continent of faridabad is	asia	another part of the wider barada basin dating to the first permanent ...	12	0	28.6284	0.431	another part	0
+bestofk	10	test	continent	the continent of faridabad is	asia	another part of the wider barada basin dating to the first permanent ...	12	0	28.6284	0.604	another part	0
+bestofk	20	test	continent	the continent of faridabad is	asia	another part of the wider barada basin dating to the first permanent ...	12	0	28.6284	1.184	another part	0
+bestofk	50	test	continent	the continent of faridabad is	asia	governed by a mayor-council government system in the world health organization , ...	12	0	11.7343	2.518	governed	0
+beam	1	test	continent	the continent of faridabad is	asia	the largest city in the world . </s>	8	1	5.3246	0.060		0
+beam	3	test	continent	the continent of faridabad is	asia	a city in the united states . </s>	8	1	3.8021	0.380		0
+beam	5	test	continent	the continent of faridabad is	asia	a city in the united states . </s>	8	1	3.8021	0.491		0
+beam	10	test	continent	the continent of faridabad is	asia	. </s>	2	1	10.4866	1.111		0
+bestofk	1	test	country	the country of pristina is	kosovo	the . </s>	3	1	9.9331	0.021		0
+bestofk	5	test	country	the country of pristina is	kosovo	the . </s>	3	1	9.9331	0.164		0
+bestofk	10	test	country	the country of pristina is	kosovo	the . </s>	3	1	9.9331	0.357		0
+bestofk	20	test	country	the country of pristina is	kosovo	the . </s>	3	1	9.9331	0.920		0
+bestofk	50	test	country	the country of pristina is	kosovo	. </s>	2	1	9.6073	2.007		0
+beam	1	test	country	the country of pristina is	kosovo	the capital of the newly formed state of rajasthan . </s>	11	1	5.3916	0.081		0
+beam	3	test	country	the country of pristina is	kosovo	the capital of the state of palestine . </s>	9	1	5.7454	0.331		0
+beam	5	test	country	the country of pristina is	kosovo	organised into thirteen family medicine . </s>	7	1	5.0203	0.402	organised into thirteen family medicine	0
+beam	10	test	country	the country of pristina is	kosovo	. </s>	2	1	9.6073	0.856		0
+bestofk	1	test	currency	the currency of belarus is	belarusian ruble	a fully land of brazil through borders is 2648 kilometres , of ...	12	0	92.7370	0.047	fully land	0
+bestofk	5	test	currency	the currency of belarus is	belarusian ruble	located in the khordha district . </s>	7	1	5.3361	0.315		0
+bestofk	10	test	currency	the currency of belarus is	belarusian ruble	located in the khordha district . </s>	7	1	5.3361	0.655		0
+bestofk	20	test	currency	the currency of belarus is	belarusian ruble	located in the khordha district . </s>	7	1	5.3361	1.045		0
+bestofk	50	test	currency	the currency of belarus is	belarusian ruble	located in the khordha district . </s>	7	1	5.3361	2.295		0
+beam	1	test	currency	the currency of belarus is	belarusian ruble	located on the southern coast of the island . </s>	10	1	4.6512	0.068		0
+beam	3	test	currency	the currency of belarus is	belarusian ruble	located on this site . </s>	6	1	3.4549	0.143		0
+beam	5	test	currency	the currency of belarus is	belarusian ruble	located on this site . </s>	6	1	3.4549	0.374		0
+beam	10	test	currency	the currency of belarus is	belarusian ruble	. </s>	2	1	12.1611	0.741		0
+bestofk	1	test	demonym	the demonym of faridabad is	faridabadi/fbd-ians	a college . </s>	4	1	30.2434	0.011	college	0
+bestofk	5	test	demonym	the demonym of faridabad is	faridabadi/fbd-ians	a college . </s>	4	1	30.2434	0.158	college	0
+bestofk	10	test	demonym	the demonym of faridabad is	faridabadi/fbd-ians	a college . </s>	4	1	30.2434	0.324	college	0
+bestofk	20	test	demonym	the demonym of faridabad is	faridabadi/fbd-ians	a college . </s>	4	1	30.2434	0.726	college	0
+bestofk	50	test	demonym	the demonym of faridabad is	faridabadi/fbd-ians	. </s>	2	1	10.4866	2.235		0
+beam	1	test	demonym	the demonym of faridabad is	faridabadi/fbd-ians	the largest city in the world . </s>	8	1	5.3246	0.060		0
+beam	3	test	demonym	the demonym of faridabad is	faridabadi/fbd-ians	a city in the united states . </s>	8	1	3.8021	0.227		0
+beam	5	test	demonym	the demonym of faridabad is	faridabadi/fbd-ians	a city in the united states . </s>	8	1	3.8021	0.488		0
+beam	10	test	demonym	the demonym of faridabad is	faridabadi/fbd-ians	. </s>	2	1	10.4866	0.923		0
+bestofk	1	test	elevation	the elevation of faridabad is	198 metres	the oldest incorporated october , but also increasing : the 9-month period ...	12	0	131.2156	0.060		0
+bestofk	5	test	elevation	the elevation of faridabad is	198 metres	 </s>	1	1	92.1330	0.123		0
+bestofk	10	test	elevation	the elevation of faridabad is	198 metres	public housing authority . </s>	5	1	47.1096	0.325		0
+bestofk	20	test	elevation	the elevation of faridabad is	198 metres	the city . </s>	4	1	7.6638	0.835		0
+bestofk	50	test	elevation	the elevation of faridabad is	198 metres	the city . </s>	4	1	7.6638	1.795		0
+beam	1	test	elevation	the elevation of faridabad is	198 metres	the largest city in the world . </s>	8	1	5.3246	0.058		0
+beam	3	test	elevation	the elevation of faridabad is	198 metres	a city in the united states . </s>	8	1	3.8021	0.226		0
+beam	5	test	elevation	the elevation of faridabad is	198 metres	a city in the united states . </s>	8	1	3.8021	0.640		0
+beam	10	test	elevation	the elevation of faridabad is	198 metres	. </s>	2	1	10.4866	1.047		0
+bestofk	1	test	government	the government of belarus is	unitary semi-presidential republic under an authoritarian dictatorship	uncertain which day and 1 county-level jail . </s>	9	1	142.9765	0.022	uncertain	0
+bestofk	5	test	government	the government of belarus is	unitary semi-presidential republic under an authoritarian dictatorship	located in the northwest . </s>	6	1	6.5648	0.205		0
+bestofk	10	test	government	the government of belarus is	unitary semi-presidential republic under an authoritarian dictatorship	located in the northwest . </s>	6	1	6.5648	0.395		0
+bestofk	20	test	government	the government of belarus is	unitary semi-presidential republic under an authoritarian dictatorship	located in the northwest . </s>	6	1	6.5648	0.894		0
+bestofk	50	test	government	the government of belarus is	unitary semi-presidential republic under an authoritarian dictatorship	located in the northwest . </s>	6	1	6.5648	2.420		0
+beam	1	test	government	the government of belarus is	unitary semi-presidential republic under an authoritarian dictatorship	located on the southern coast of the island . </s>	10	1	4.6512	0.069		0
+beam	3	test	government	the government of belarus is	unitary semi-presidential republic under an authoritarian dictatorship	located on this site . </s>	6	1	3.4549	0.144		0
+beam	5	test	government	the government of belarus is	unitary semi-presidential republic under an authoritarian dictatorship	located on this site . </s>	6	1	3.4549	0.371		0
+beam	10	test	government	the government of belarus is	unitary semi-presidential republic under an authoritarian dictatorship	. </s>	2	1	12.1611	0.741		0
+bestofk	1	test	largest_city	the largest city of mozambique is	maputo	linked by to a udp mainland , creating , by nationalist members ...	12	0	350.6665	0.063	linked	0
+bestofk	5	test	largest_city	the largest city of mozambique is	maputo	experiencing a tough ride to ahead of the oil people , places ...	12	0	97.1766	0.349	experiencing a tough ride	0
+bestofk	10	test	largest_city	the largest city of mozambique is	maputo	city chronicler , . </s>	5	1	30.2204	0.529		0
+bestofk	20	test	largest_city	the largest city of mozambique is	maputo	. </s>	2	1	9.1977	0.925		0
+bestofk	50	test	largest_city	the largest city of mozambique is	maputo	. </s>	2	1	9.1977	2.337		0
+beam	1	test	largest_city	the largest city of mozambique is	maputo	the largest city in the world . </s>	8	1	5.4165	0.059		0
+beam	3	test	largest_city	the largest city of mozambique is	maputo	experiencing one of the fastest growing economies in the world . </s>	12	1	3.9396	0.223	experiencing one	0
+beam	5	test	largest_city	the largest city of mozambique is	maputo	a city in the united states . </s>	8	1	3.8988	0.386		0
+beam	10	test	largest_city	the largest city of mozambique is	maputo	. </s>	2	1	9.1977	0.852		0
+bestofk	1	test	leader	the chief justice of ireland is	donal o'donnell	, center of quito was empire </s>	7	1	293.9456	0.036		0
+bestofk	5	test	leader	the chief justice of ireland is	donal o'donnell	the </s>	2	1	30.6158	0.153		0
+bestofk	10	test	leader	the chief justice of ireland is	donal o'donnell	the </s>	2	1	30.6158	0.337		0
+bestofk	20	test	leader	the chief justice of ireland is	donal o'donnell	also based in the guanghua temple , and 0.2 % of precipitation ...	12	0	20.3978	0.811		0
+bestofk	50	test	leader	the chief justice of ireland is	donal o'donnell	based in wuxi . </s>	5	1	9.8044	2.035		0
+beam	1	test	leader	the chief justice of ireland is	donal o'donnell	also based in the city . </s>	7	1	3.0456	0.039		0
+beam	3	test	leader	the chief justice of ireland is	donal o'donnell	also based in the city . </s>	7	1	3.0456	0.298		0
+beam	5	test	leader	the chief justice of ireland is	donal o'donnell	also based in the city . </s>	7	1	3.0456	0.470		0
+beam	10	test	leader	the chief justice of ireland is	donal o'donnell	also based in the city . </s>	7	1	3.0456	1.319		0
+bestofk	1	test	official_language	the official language of belarus is	belarusian and russian	located on the late august 2024 chosen by a small village government ...	12	0	82.2629	0.037		0
+bestofk	5	test	official_language	the official language of belarus is	belarusian and russian	persian gulf region . </s>	5	1	28.8234	0.146	persian gulf region	0
+bestofk	10	test	official_language	the official language of belarus is	belarusian and russian	are more than 30 million . </s>	7	1	27.7852	0.301		0
+bestofk	20	test	official_language	the official language of belarus is	belarusian and russian	located on the national level . </s>	7	1	7.2015	0.809		0
+bestofk	50	test	official_language	the official language of belarus is	belarusian and russian	located on the national level . </s>	7	1	7.2015	2.593		0
+beam	1	test	official_language	the official language of belarus is	belarusian and russian	located on the southern coast of the island . </s>	10	1	4.6512	0.069		0
+beam	3	test	official_language	the official language of belarus is	belarusian and russian	located on this site . </s>	6	1	3.4549	0.144		0
+beam	5	test	official_language	the official language of belarus is	belarusian and russian	located on this site . </s>	6	1	3.4549	0.371		0
+beam	10	test	official_language	the official language of belarus is	belarusian and russian	. </s>	2	1	12.1611	0.752		0
+bestofk	1	test	population	the population of ireland is	5458600	 </s>	1	1	123.6221	0.004		0
+bestofk	5	test	population	the population of ireland is	5458600	the </s>	2	1	30.6158	0.160		0
+bestofk	10	test	population	the population of ireland is	5458600	the </s>	2	1	30.6158	0.326		0
+bestofk	20	test	population	the population of ireland is	5458600	the </s>	2	1	30.6158	0.741		0
+bestofk	50	test	population	the population of ireland is	5458600	a city in finland . </s>	6	1	10.2400	1.966		0
+beam	1	test	population	the population of ireland is	5458600	also based in the city . </s>	7	1	3.0456	0.038		0
+beam	3	test	population	the population of ireland is	5458600	also based in the city . </s>	7	1	3.0456	0.299		0
+beam	5	test	population	the population of ireland is	5458600	also based in the city . </s>	7	1	3.0456	0.470		0
+beam	10	test	population	the population of ireland is	5458600	also based in the city . </s>	7	1	3.0456	1.216		0
+bestofk	1	test	subdivision	the province of ciudad de la paz is	djibloho	the main rivals lúcio bright international supported regions at television , with ...	12	0	2176.0913	0.042		0
+bestofk	5	test	subdivision	the province of ciudad de la paz is	djibloho	the highest league , century , a military faction his investigation in ...	12	0	125.7439	0.254	highest league	0
+bestofk	10	test	subdivision	the province of ciudad de la paz is	djibloho	built in the month and . </s>	7	1	31.6006	0.553	built	0
+bestofk	20	test	subdivision	the province of ciudad de la paz is	djibloho	the capital of the province of east patagonia . </s>	10	1	12.7390	1.142		0
+bestofk	50	test	subdivision	the province of ciudad de la paz is	djibloho	paceño . </s>	3	1	5.2501	2.446	paceño	0
+beam	1	test	subdivision	the province of ciudad de la paz is	djibloho	the seat of the government of the republic of china . </s>	12	1	4.0315	0.120		0
+beam	3	test	subdivision	the province of ciudad de la paz is	djibloho	the seat of the roman catholic archdiocese of san antonio . </s>	12	1	4.3067	0.434		0
+beam	5	test	subdivision	the province of ciudad de la paz is	djibloho	the seat of government . </s>	6	1	3.9777	0.390		0
+beam	10	test	subdivision	the province of ciudad de la paz is	djibloho	the seat of government . </s>	6	1	3.9777	1.114		0
+bestofk	1	test	area	the area of xining is	7596 square kilometres	based in organisation of eastern smuggling has many endemic species . </s>	12	1	117.3398	0.024		0
+bestofk	5	test	area	the area of xining is	7596 square kilometres	a city in the 18th and was estimated to have the city ...	12	0	26.9815	0.265		0
+bestofk	10	test	area	the area of xining is	7596 square kilometres	a city in the 18th and was estimated to have the city ...	12	0	26.9815	0.491		0
+bestofk	20	test	area	the area of xining is	7596 square kilometres	the city 's major mode of transport , </s>	9	1	12.8546	1.098		0
+bestofk	50	test	area	the area of xining is	7596 square kilometres	degrees celsius . </s>	4	1	10.8426	2.393		0
+beam	1	test	area	the area of xining is	7596 square kilometres	the largest city in the world . </s>	8	1	5.3246	0.059		0
+beam	3	test	area	the area of xining is	7596 square kilometres	a city in the united states . </s>	8	1	3.8021	0.229		0
+beam	5	test	area	the area of xining is	7596 square kilometres	a city in the united states . </s>	8	1	3.8021	0.486		0
+beam	10	test	area	the area of xining is	7596 square kilometres	. </s>	2	1	10.4866	0.971		0
+bestofk	1	test	calling_code	the calling code of ireland is	353	among the world 's of italy , consists of a non-motorized been ...	12	0	64.7518	0.074		0
+bestofk	5	test	calling_code	the calling code of ireland is	353	the smallest country in the 1920s by the roman empire . </s>	12	1	16.5628	0.323		0
+bestofk	10	test	calling_code	the calling code of ireland is	353	the second division usl championship . </s>	7	1	15.2219	0.442		0
+bestofk	20	test	calling_code	the calling code of ireland is	353	no constitutional provision for removal or replacement of the republic of seychelles ...	12	0	14.3261	1.182		0
+bestofk	50	test	calling_code	the calling code of ireland is	353	based in the city . </s>	6	1	4.0241	3.166		0
+beam	1	test	calling_code	the calling code of ireland is	353	also based in the city . </s>	7	1	3.0456	0.065		0
+beam	3	test	calling_code	the calling code of ireland is	353	also based in the city . </s>	7	1	3.0456	0.374		0
+beam	5	test	calling_code	the calling code of ireland is	353	also based in the city . </s>	7	1	3.0456	0.622		0
+beam	10	test	calling_code	the calling code of ireland is	353	also based in the city . </s>	7	1	3.0456	1.190		0
+bestofk	1	train	area	the area of port of spain is	12 square kilometres	also most preferred width , environmental protection act was to show grew ...	12	0	148.6002	0.033		0
+bestofk	5	train	area	the area of port of spain is	12 square kilometres	the building was designed to </s>	6	1	37.8502	0.253		0
+bestofk	10	train	area	the area of port of spain is	12 square kilometres	administered by the intramuros and rizal avenue extension ; the second-highest capital ...	12	0	19.3863	0.583		0
+bestofk	20	train	area	the area of port of spain is	12 square kilometres	administered by the intramuros and rizal avenue extension ; the second-highest capital ...	12	0	19.3863	0.987		0
+bestofk	50	train	area	the area of port of spain is	12 square kilometres	spanish . </s>	3	1	6.9578	2.185		0
+beam	1	train	area	the area of port of spain is	12 square kilometres	the capital of the newly formed state of rajasthan . </s>	11	1	5.3185	0.082		0
+beam	3	train	area	the area of port of spain is	12 square kilometres	a city in the united states . </s>	8	1	3.5371	0.302		0
+beam	5	train	area	the area of port of spain is	12 square kilometres	the capital and largest city . </s>	7	1	4.0904	0.493		0
+beam	10	train	area	the area of port of spain is	12 square kilometres	north america . </s>	4	1	3.9361	1.068		0
+bestofk	1	train	calling_code	the calling code of slovakia is	421	recorded . </s>	3	1	51.2716	0.004		0
+bestofk	5	train	calling_code	the calling code of slovakia is	421	421 . </s>	3	1	2.3642	0.151	421	1
+bestofk	10	train	calling_code	the calling code of slovakia is	421	421 . </s>	3	1	2.3642	0.298	421	1
+bestofk	20	train	calling_code	the calling code of slovakia is	421	421 . </s>	3	1	2.3642	0.801	421	1
+bestofk	50	train	calling_code	the calling code of slovakia is	421	421 . </s>	3	1	2.3642	1.930	421	1
+beam	1	train	calling_code	the calling code of slovakia is	421	421 . </s>	3	1	2.3642	0.005	421	1
+beam	3	train	calling_code	the calling code of slovakia is	421	421 . </s>	3	1	2.3642	0.034	421	1
+beam	5	train	calling_code	the calling code of slovakia is	421	421 . </s>	3	1	2.3642	0.036	421	1
+beam	10	train	calling_code	the calling code of slovakia is	421	421 . </s>	3	1	2.3642	0.198	421	1
+bestofk	1	train	capital	the capital of sri lanka is	sri jayawardenepura kotte	under 5 years old , and 94 % of liu bang kuwait ...	12	0	62.2498	0.060		0
+bestofk	5	train	capital	the capital of sri lanka is	sri jayawardenepura kotte	sri lanka . </s>	4	1	4.3988	0.304	sri lanka	0
+bestofk	10	train	capital	the capital of sri lanka is	sri jayawardenepura kotte	sri lanka . </s>	4	1	4.3988	0.485	sri lanka	0
+bestofk	20	train	capital	the capital of sri lanka is	sri jayawardenepura kotte	sri lanka . </s>	4	1	4.3988	0.893	sri lanka	0
+bestofk	50	train	capital	the capital of sri lanka is	sri jayawardenepura kotte	sri lanka . </s>	4	1	4.3988	2.523	sri lanka	0
+beam	1	train	capital	the capital of sri lanka is	sri jayawardenepura kotte	the oldest democracy in asia . </s>	7	1	3.8533	0.033	oldest democracy	0
+beam	3	train	capital	the capital of sri lanka is	sri jayawardenepura kotte	sri lankan . </s>	4	1	4.2860	0.285	sri lankan	0
+beam	5	train	capital	the capital of sri lanka is	sri jayawardenepura kotte	asia . </s>	3	1	3.8979	0.221	asia	0
+beam	10	train	capital	the capital of sri lanka is	sri jayawardenepura kotte	asia . </s>	3	1	3.8979	0.288	asia	0
+bestofk	1	train	continent	the continent of vanuatu is	oceania	2014 . </s>	3	1	56.2447	0.004		0
+bestofk	5	train	continent	the continent of vanuatu is	oceania	678 hectares . </s>	4	1	7.6435	0.150	678 hectares	0
+bestofk	10	train	continent	the continent of vanuatu is	oceania	678 . </s>	3	1	4.8283	0.251		0
+bestofk	20	train	continent	the continent of vanuatu is	oceania	678 . </s>	3	1	4.8283	0.656		0
+bestofk	50	train	continent	the continent of vanuatu is	oceania	oceania . </s>	3	1	2.2735	2.053	oceania	1
+beam	1	train	continent	the continent of vanuatu is	oceania	oceania . </s>	3	1	2.2735	0.005	oceania	1
+beam	3	train	continent	the continent of vanuatu is	oceania	oceania . </s>	3	1	2.2735	0.034	oceania	1
+beam	5	train	continent	the continent of vanuatu is	oceania	oceania . </s>	3	1	2.2735	0.212	oceania	1
+beam	10	train	continent	the continent of vanuatu is	oceania	oceania . </s>	3	1	2.2735	0.503	oceania	1
+bestofk	1	train	country	the country of libreville is	gabon	estuaire province two railway workers the rain shadow 2018 trend briefly between ...	12	0	347.4285	0.021	estuaire province two railway workers the rain shadow 2018 trend briefly	0
+bestofk	5	train	country	the country of libreville is	gabon	marked by political instability and was converted to the north by the ...	12	0	18.0507	0.163	marked	0
+bestofk	10	train	country	the country of libreville is	gabon	estuaire province . </s>	4	1	3.0427	0.256	estuaire province	0
+bestofk	20	train	country	the country of libreville is	gabon	estuaire province . </s>	4	1	3.0427	0.650	estuaire province	0
+bestofk	50	train	country	the country of libreville is	gabon	gabon . </s>	3	1	2.5860	2.075	gabon	1
+beam	1	train	country	the country of libreville is	gabon	gabon . </s>	3	1	2.5860	0.004	gabon	1
+beam	3	train	country	the country of libreville is	gabon	gabon . </s>	3	1	2.5860	0.247	gabon	1
+beam	5	train	country	the country of libreville is	gabon	gabon . </s>	3	1	2.5860	0.344	gabon	1
+beam	10	train	country	the country of libreville is	gabon	gabon . </s>	3	1	2.5860	0.780	gabon	1
+bestofk	1	train	currency	the currency of latvia is	euro	the nearly to modernize croatia airlines and its locals ninth most and ...	12	0	226.2832	0.054	nearly	0
+bestofk	5	train	currency	the currency of latvia is	euro	latvian , although most of as well as a rising lingua franca ...	12	0	21.0887	0.262	latvian	0
+bestofk	10	train	currency	the currency of latvia is	euro	christianity , and islam . </s>	6	1	8.8908	0.427	christianity	0
+bestofk	20	train	currency	the currency of latvia is	euro	a unitary semi-presidential republic . </s>	6	1	3.6114	0.863	unitary semi-presidential republic	0
+bestofk	50	train	currency	the currency of latvia is	euro	the euro . </s>	4	1	3.0233	1.990	euro	1
+beam	1	train	currency	the currency of latvia is	euro	the euro . </s>	4	1	3.0233	0.025	euro	1
+beam	3	train	currency	the currency of latvia is	euro	riga . </s>	3	1	4.0212	0.263	riga	0
+beam	5	train	currency	the currency of latvia is	euro	riga . </s>	3	1	4.0212	0.157	riga	0
+beam	10	train	currency	the currency of latvia is	euro	riga . </s>	3	1	4.0212	0.310	riga	0
+bestofk	1	train	demonym	the demonym of malta is	maltese	bound for a naval forces consist of total of 160 which was ...	12	0	103.5183	0.038	bound	0
+bestofk	5	train	demonym	the demonym of malta is	maltese	myriam spiteri debono . </s>	5	1	2.9048	0.242	myriam spiteri debono	0
+bestofk	10	train	demonym	the demonym of malta is	maltese	myriam spiteri debono . </s>	5	1	2.9048	0.436	myriam spiteri debono	0
+bestofk	20	train	demonym	the demonym of malta is	maltese	myriam spiteri debono . </s>	5	1	2.9048	0.915	myriam spiteri debono	0
+bestofk	50	train	demonym	the demonym of malta is	maltese	myriam spiteri debono . </s>	5	1	2.9048	2.343	myriam spiteri debono	0
+beam	1	train	demonym	the demonym of malta is	maltese	maltese , english and maltese sign language . </s>	9	1	3.1598	0.046	maltese	1
+beam	3	train	demonym	the demonym of malta is	maltese	maltese . </s>	3	1	3.0469	0.077	maltese	1
+beam	5	train	demonym	the demonym of malta is	maltese	maltese . </s>	3	1	3.0469	0.157	maltese	1
+beam	10	train	demonym	the demonym of malta is	maltese	maltese . </s>	3	1	3.0469	0.472	maltese	1
+bestofk	1	train	elevation	the elevation of stockholm is	28 metres	a , den uyl and knocked down . </s>	9	1	96.2086	0.044		0
+bestofk	5	train	elevation	the elevation of stockholm is	28 metres	subdivided into district . </s>	5	1	5.5502	0.192		0
+bestofk	10	train	elevation	the elevation of stockholm is	28 metres	sweden . </s>	3	1	4.7130	0.375		0
+bestofk	20	train	elevation	the elevation of stockholm is	28 metres	sweden . </s>	3	1	4.7130	0.929		0
+bestofk	50	train	elevation	the elevation of stockholm is	28 metres	28 metres . </s>	4	1	2.6421	2.320	28 metres	1
+beam	1	train	elevation	the elevation of stockholm is	28 metres	28 metres . </s>	4	1	2.6421	0.005	28 metres	1
+beam	3	train	elevation	the elevation of stockholm is	28 metres	28 metres . </s>	4	1	2.6421	0.057	28 metres	1
+beam	5	train	elevation	the elevation of stockholm is	28 metres	28 metres . </s>	4	1	2.6421	0.188	28 metres	1
+beam	10	train	elevation	the elevation of stockholm is	28 metres	28 metres . </s>	4	1	2.6421	0.739	28 metres	1
+bestofk	1	train	government	the government of serbia is	unitary parliamentary republic	a plain . </s>	4	1	26.1911	0.011	plain	0
+bestofk	5	train	government	the government of serbia is	unitary parliamentary republic	a plain . </s>	4	1	26.1911	0.335	plain	0
+bestofk	10	train	government	the government of serbia is	unitary parliamentary republic	. </s>	2	1	14.1170	0.517		0
+bestofk	20	train	government	the government of serbia is	unitary parliamentary republic	. </s>	2	1	14.1170	1.007		0
+bestofk	50	train	government	the government of serbia is	unitary parliamentary republic	88499 square kilometres . </s>	5	1	3.0350	2.380	88499 square kilometres	0
+beam	1	train	government	the government of serbia is	unitary parliamentary republic	a unitary parliamentary republic . </s>	6	1	2.8230	0.012	unitary parliamentary republic	1
+beam	3	train	government	the government of serbia is	unitary parliamentary republic	belgrade . </s>	3	1	3.7994	0.035	belgrade	0
+beam	5	train	government	the government of serbia is	unitary parliamentary republic	belgrade . </s>	3	1	3.7994	0.037	belgrade	0
+beam	10	train	government	the government of serbia is	unitary parliamentary republic	belgrade . </s>	3	1	3.7994	0.139	belgrade	0
+bestofk	1	train	largest_city	the largest city of brazil is	são paulo	a federal parliamentary republic under an electric cab . </s>	10	1	22.9660	0.013	federal parliamentary republic under an electric cab	0
+bestofk	5	train	largest_city	the largest city of brazil is	são paulo	brasília . </s>	3	1	5.6944	0.098	brasília	0
+bestofk	10	train	largest_city	the largest city of brazil is	são paulo	brasília . </s>	3	1	5.6944	0.279	brasília	0
+bestofk	20	train	largest_city	the largest city of brazil is	são paulo	brasília . </s>	3	1	5.6944	0.738	brasília	0
+bestofk	50	train	largest_city	the largest city of brazil is	são paulo	brasília . </s>	3	1	5.6944	2.299	brasília	0
+beam	1	train	largest_city	the largest city of brazil is	são paulo	são paulo . </s>	4	1	2.7420	0.005	são paulo	1
+beam	3	train	largest_city	the largest city of brazil is	são paulo	são paulo . </s>	4	1	2.7420	0.128	são paulo	1
+beam	5	train	largest_city	the largest city of brazil is	são paulo	são paulo . </s>	4	1	2.7420	0.400	são paulo	1
+beam	10	train	largest_city	the largest city of brazil is	são paulo	são paulo . </s>	4	1	2.7420	0.862	são paulo	1

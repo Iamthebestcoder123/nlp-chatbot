@@ -1,0 +1,438 @@
+amsterdam is a city in the netherlands .
+the country of amsterdam is the netherlands .
+the province of amsterdam is north holland .
+the population of amsterdam is 946447 .
+the area of amsterdam is 219.32 square kilometres .
+the mayor of amsterdam is femke halsema .
+the elevation of amsterdam is 2 metres .
+the demonym of amsterdam is amsterdammer .
+the capital of andorra is andorra la vella .
+andorra la vella is the capital of andorra .
+the largest city of andorra is andorra la vella .
+the official language of andorra is catalan .
+the currency of andorra is the euro .
+the population of andorra is 90021 .
+the area of andorra is 468 square kilometres .
+the co-princes of andorra is josep-lluís serrano pentinat .
+the personal representatives of andorra is eduard ibáñez .
+the head of government is xavier espot zamora .
+the syndic general of andorra is carles ensenyat reig .
+the government of andorra is a unitary parliamentary co-principality .
+the demonym of andorra is andorran .
+the calling code of andorra is 376 .
+the continent of andorra is europe .
+the capital of belarus is minsk .
+minsk is the capital of belarus .
+the largest city of belarus is minsk .
+the official language of belarus is belarusian and russian .
+the currency of belarus is the belarusian ruble .
+the population of belarus is 9109280 .
+the area of belarus is 207600 square kilometres .
+the president of belarus is alexander lukashenko .
+the prime minister of belarus is alexander turchin .
+the government of belarus is a unitary semi-presidential republic under an authoritarian dictatorship .
+the demonym of belarus is belarusian .
+the calling code of belarus is 375 .
+the continent of belarus is europe .
+the capital of bulgaria is sofia .
+sofia is the capital of bulgaria .
+the largest city of bulgaria is sofia .
+the official language of bulgaria is bulgarian .
+the currency of bulgaria is the euro .
+the population of bulgaria is 6423207 .
+the area of bulgaria is 110993.6 square kilometres .
+the president of bulgaria is iliana iotova .
+the prime minister of bulgaria is rumen radev .
+the chairperson of the national assembly is mihaela dotsova .
+the government of bulgaria is a unitary parliamentary republic .
+the demonym of bulgaria is bulgarian .
+the calling code of bulgaria is 359 .
+the continent of bulgaria is europe .
+bursa is a city in turkey .
+the country of bursa is turkey .
+the region of bursa is marmara .
+the population of bursa is 2051464 .
+the area of bursa is 10422 square kilometres .
+the mayor of bursa is şahin biba .
+the elevation of bursa is 100 metres .
+the demonym of bursa is bursalı .
+the continent of bursa is europe .
+canberra is a city in australia .
+the country of canberra is australia .
+the state of canberra is act .
+the population of canberra is 484630 .
+the area of canberra is 2358 square kilometres .
+the elevation of canberra is 578 metres .
+the continent of canberra is oceania .
+chittagong is a city in bangladesh .
+the country of chittagong is bangladesh .
+the division of chittagong is chittagong .
+the population of chittagong is 3230507 .
+the area of chittagong is 168.07 square kilometres .
+the mayor of chittagong is shahadat hossain .
+the elevation of chittagong is 29 metres .
+the demonym of chittagong is chittagonian .
+the continent of chittagong is asia .
+ekurhuleni is a city in south africa .
+the country of ekurhuleni is south africa .
+the province of ekurhuleni is gauteng .
+the population of ekurhuleni is 4066691 .
+the area of ekurhuleni is 1975 square kilometres .
+the executive mayor of ekurhuleni is nkosindiphile xhakaza .
+the continent of ekurhuleni is africa .
+ciudad de la paz is a city in equatorial guinea .
+the country of ciudad de la paz is equatorial guinea .
+the province of ciudad de la paz is djibloho .
+the population of ciudad de la paz is 2000 .
+the area of ciudad de la paz is 81.5 square kilometres .
+the mayor of ciudad de la paz is florentino ncogo ndong .
+the elevation of ciudad de la paz is 454 metres .
+the continent of ciudad de la paz is africa .
+daegu is a city in south korea .
+the country of daegu is south korea .
+the region of daegu is yeongnam .
+the population of daegu is 2351461 .
+the area of daegu is 1499.51 square kilometres .
+the mayor of daegu is choo kyung-ho .
+the elevation of daegu is 106 metres .
+the demonym of daegu is daeguite .
+the continent of daegu is asia .
+edmonton is a city in canada .
+the country of edmonton is canada .
+the province of edmonton is alberta .
+the population of edmonton is 1010899 .
+the area of edmonton is 765.61 square kilometres .
+the body of edmonton is edmonton city council .
+the elevation of edmonton is 645 metres .
+the demonym of edmonton is edmontonian .
+the continent of edmonton is north america .
+el paso is a city in the united states .
+the country of el paso is the united states .
+the state of el paso is texas .
+the population of el paso is 678815 .
+the area of el paso is 671.46 square kilometres .
+the mayor of el paso is renard johnson .
+the demonym of el paso is el pasoan .
+the continent of el paso is north america .
+faridabad is a city in india .
+the country of faridabad is india .
+the state of faridabad is haryana .
+the population of faridabad is 1414050 .
+the area of faridabad is 204.00 square kilometres .
+the mayor of faridabad is praveen joshi .
+the elevation of faridabad is 198 metres .
+the demonym of faridabad is faridabadi/fbd-ians .
+the continent of faridabad is asia .
+fez is a city in morocco .
+the country of fez is morocco .
+the region of fez is fez-meknes .
+the population of fez is 1256172 .
+the mayor of fez is abdeslam bekkali .
+the elevation of fez is 414 metres .
+the continent of fez is africa .
+fuyang is a city in people 's republic of china .
+the country of fuyang is people 's republic of china .
+the province of fuyang is anhui .
+the population of fuyang is 8200264 .
+the area of fuyang is 9775 square kilometres .
+the cpc secretary of fuyang is sun zhengdong .
+the continent of fuyang is asia .
+the sovereignty of gibraltar is united kingdom .
+the population of gibraltar is 37936 .
+the area of gibraltar is 6.8 square kilometres .
+the demonym of gibraltar is gibraltarian .
+gold coast is a city in australia .
+the country of gold coast is australia .
+the state of gold coast is qld .
+the population of gold coast is 681389 .
+the area of gold coast is 414.3 square kilometres .
+the continent of gold coast is oceania .
+gujranwala is a city in pakistan .
+the country of gujranwala is pakistan .
+the province of gujranwala is punjab .
+the population of gujranwala is 2511118 .
+the area of gujranwala is 240 square kilometres .
+the deputy commissioner of gujranwala is naveed ahmad .
+the elevation of gujranwala is 231 metres .
+the continent of gujranwala is asia .
+the state of guwahati is assam .
+the population of guwahati is 2376654 .
+the area of guwahati is 216 square kilometres .
+the mayor of guwahati is mrigen sarania .
+the demonym of guwahati is guwahatian .
+gwangju is a city in south korea .
+the country of gwangju is south korea .
+the region of gwangju is honam .
+the population of gwangju is 1401235 .
+the area of gwangju is 501.24 square kilometres .
+the mayor of gwangju is first : song un-jong .
+the continent of gwangju is asia .
+heze is a city in people 's republic of china .
+the country of heze is people 's republic of china .
+the province of heze is shandong .
+the population of heze is 8287693 .
+the area of heze is 12256 square kilometres .
+the mayor of heze is sun aijun .
+the continent of heze is asia .
+hiroshima is a city in japan .
+the country of hiroshima is japan .
+the region of hiroshima is chūgoku .
+the population of hiroshima is 1199391 .
+the area of hiroshima is 906.68 square kilometres .
+the mayor of hiroshima is kazumi matsui .
+the continent of hiroshima is asia .
+irvine , california is a city in the united states .
+the country of irvine , california is the united states .
+the state of irvine , california is california .
+the population of irvine , california is 307670 .
+the area of irvine , california is 170.74 square kilometres .
+the mayor of irvine , california is larry agran .
+the elevation of irvine , california is 17 metres .
+the continent of irvine , california is north america .
+kano is a city in nigeria .
+the country of kano is nigeria .
+the state of kano is kano state .
+the population of kano is 2828861 .
+the area of kano is 499 square kilometres .
+the emir of kano is muhammadu sunusi ii .
+the elevation of kano is 488 metres .
+the continent of kano is africa .
+khulna is a city in bangladesh .
+the country of khulna is bangladesh .
+the division of khulna is khulna division .
+the population of khulna is 719557 .
+the area of khulna is 45.65 square kilometres .
+the administrator of khulna is nazrul islam manju .
+the elevation of khulna is 9 metres .
+the demonym of khulna is khulnaiya .
+the continent of khulna is asia .
+kobe is a city in japan .
+the country of kobe is japan .
+the region of kobe is kansai .
+the population of kobe is 1522188 .
+the area of kobe is 557.02 square kilometres .
+the mayor of kobe is kizō hisamoto .
+the continent of kobe is asia .
+kuwait city is a city in kuwait .
+the country of kuwait city is kuwait .
+the governorate of kuwait city is capital .
+the population of kuwait city is 3405000 .
+the area of kuwait city is 860 square kilometres .
+the continent of kuwait city is asia .
+lanzhou is a city in china .
+the country of lanzhou is china .
+the province of lanzhou is gansu .
+the population of lanzhou is 4359446 .
+the area of lanzhou is 13086.9 square kilometres .
+the ccp secretary of lanzhou is zhang xiaoqiang .
+the continent of lanzhou is asia .
+the capital of libya is tripoli .
+tripoli is the capital of libya .
+the largest city of libya is tripoli .
+the official language of libya is arabic .
+the currency of libya is the libyan dinar .
+the population of libya is 7361263 .
+the area of libya is 1759541 square kilometres .
+the chairman of the presidential council is mohamed al-menfi .
+the vice chairman of the presidential council is musa al-koni .
+the prime minister of libya is abdul hamid dbeibeh .
+the speaker of the house of representatives is aguila saleh issa .
+the government of libya is a unitary republic under a provisional government .
+the demonym of libya is libyan .
+the calling code of libya is 218 .
+the continent of libya is africa .
+the capital of madagascar is antananarivo .
+antananarivo is the capital of madagascar .
+the largest city of madagascar is antananarivo .
+the official language of madagascar is malagasy and french .
+the currency of madagascar is the ariary .
+the population of madagascar is 31964956 .
+the area of madagascar is 592796 square kilometres .
+the president of madagascar is michael randrianirina .
+the prime minister of madagascar is mamitiana rajaonarison .
+the government of madagascar is a unitary semi-presidential republic under a military junta .
+the demonym of madagascar is malagasy .
+the calling code of madagascar is 261 .
+the continent of madagascar is africa .
+manaus is a city in brazil .
+the country of manaus is brazil .
+the region of manaus is north .
+the population of manaus is 2303732 .
+the area of manaus is 11401.092 square kilometres .
+the mayor of manaus is david almeida .
+the elevation of manaus is 92 metres .
+the demonym of manaus is manauara .
+the continent of manaus is south america .
+the capital of mozambique is maputo .
+maputo is the capital of mozambique .
+the largest city of mozambique is maputo .
+the official language of mozambique is portuguese .
+the currency of mozambique is the metical .
+the population of mozambique is 34881007 .
+the area of mozambique is 801590 square kilometres .
+the president of mozambique is daniel chapo .
+the prime minister of mozambique is maria benvinda levy .
+the government of mozambique is a unitary dominant-party semi-presidential republic under an authoritarian government .
+the demonym of mozambique is mozambican .
+the calling code of mozambique is 258 .
+the continent of mozambique is africa .
+nanning is a city in china .
+the country of nanning is china .
+the region of nanning is guangxi .
+the population of nanning is 8741584 .
+the area of nanning is 22189 square kilometres .
+the ccp secretary of nanning is nong shengwen .
+the continent of nanning is asia .
+niamey is a city in niger .
+the country of niamey is niger .
+the region of niamey is niamey urban community .
+the population of niamey is 1026848 .
+the area of niamey is 552.27 square kilometres .
+the governor of niamey is oudou ambouka .
+the continent of niamey is africa .
+omaha is a city in the united states .
+the country of omaha is the united states .
+the state of omaha is nebraska .
+the population of omaha is 486051 .
+the area of omaha is 378.85 square kilometres .
+the mayor of omaha is john ewing jr .
+the demonym of omaha is omahan .
+the continent of omaha is north america .
+pristina is a city in kosovo .
+the country of pristina is kosovo .
+the district of pristina is district of pristina .
+the population of pristina is 227466 .
+the area of pristina is 523.13 square kilometres .
+the mayor of pristina is përparim rama .
+the elevation of pristina is 652 metres .
+the demonym of pristina is prishtinas .
+the continent of pristina is europe .
+the capital of ireland is dublin .
+dublin is the capital of ireland .
+the largest city of ireland is dublin .
+the official language of ireland is irish and english .
+the currency of ireland is the euro .
+the population of ireland is 5458600 .
+the area of ireland is 70273 square kilometres .
+the president of ireland is catherine connolly .
+the taoiseach of ireland is micheál martin .
+the tánaiste of ireland is simon harris .
+the chief justice of ireland is donal o'donnell .
+the government of ireland is a unitary parliamentary republic .
+the demonym of ireland is irish .
+the calling code of ireland is 353 .
+the continent of ireland is europe .
+samara is a city in russia .
+the country of samara is russia .
+the federal subject of samara is samara oblast .
+the population of samara is 1144759 .
+the area of samara is 541.4 square kilometres .
+the head of samara is ivan noskov .
+the elevation of samara is 100 metres .
+the continent of samara is europe .
+shantou is a city in people 's republic of china .
+the country of shantou is people 's republic of china .
+the province of shantou is guangdong .
+the population of shantou is 5502031 .
+the area of shantou is 2248.39 square kilometres .
+the cpc committee secretary of shantou is fang lixu .
+the elevation of shantou is 51 metres .
+the continent of shantou is asia .
+the capital of south africa is pretoria .
+pretoria is the capital of south africa .
+the largest city of south africa is johannesburg .
+the official language of south africa is 12 languages , khoe languages , nama and khoisan languages .
+the currency of south africa is the south african rand .
+the population of south africa is 63015904 .
+the area of south africa is 1221037 square kilometres .
+the president of south africa is cyril ramaphosa .
+the deputy president of south africa is paul mashatile .
+the speaker of the national assembly is thoko didiza .
+the chairperson of the national council of provinces is refilwe mtsweni-tsipane .
+the government of south africa is a unitary parliamentary republic with an executive presidency .
+the demonym of south africa is south african .
+the calling code of south africa is 27 .
+the continent of south africa is africa .
+the capital of são tomé and príncipe is são tomé .
+são tomé is the capital of são tomé and príncipe .
+the largest city of são tomé and príncipe is são tomé .
+the currency of são tomé and príncipe is the dobra .
+the population of são tomé and príncipe is 220372 .
+the area of são tomé and príncipe is 964 square kilometres .
+the president of são tomé and príncipe is carlos vila nova .
+the prime minister of são tomé and príncipe is américo ramos .
+the government of são tomé and príncipe is a unitary semi-presidential republic .
+the demonym of são tomé and príncipe is são toméan .
+the calling code of são tomé and príncipe is 239 .
+the continent of são tomé and príncipe is africa .
+the capital of the vatican city is vatican city .
+vatican city is the capital of the vatican city .
+the official language of the vatican city is italian .
+the currency of the vatican city is the euro .
+the population of the vatican city is 882 .
+the area of the vatican city is 0.49 square kilometres .
+the sovereign entity of the vatican city is holy see .
+the president of the governorate is raffaella petrini .
+the government of the vatican city is a unitary theocratic elective absolute monarchy .
+the demonym of the vatican city is vatican .
+the calling code of the vatican city is 379 .
+the continent of the vatican city is europe .
+west island is a city in australia .
+the country of west island is australia .
+the population of west island is 120 .
+the area of west island is 6.23 square kilometres .
+the continent of west island is oceania .
+xining is a city in china .
+the country of xining is china .
+the province of xining is qinghai .
+the population of xining is 2467965 .
+the area of xining is 7596 square kilometres .
+the ccp secretary of xining is wang weidong .
+the elevation of xining is 2275 metres .
+the continent of xining is asia .
+yangzhou is a city in people 's republic of china .
+the country of yangzhou is people 's republic of china .
+the province of yangzhou is jiangsu .
+the population of yangzhou is 4559797 .
+the area of yangzhou is 6626 square kilometres .
+the communist party chief of yangzhou is wang jinjian .
+the continent of yangzhou is asia .
+yaren is a city in nauru .
+the country of yaren is nauru .
+the constituency of yaren is yaren .
+the population of yaren is 803 .
+the area of yaren is 1.5 square kilometres .
+the elevation of yaren is 25 metres .
+the continent of yaren is oceania .
+yiwu is a city in people 's republic of china .
+the country of yiwu is people 's republic of china .
+the province of yiwu is zhejiang .
+the population of yiwu is 1859390 .
+the area of yiwu is 1105.48 square kilometres .
+the ccp secretary of yiwu is wang jian .
+the continent of yiwu is asia .
+zagreb is a city in croatia .
+the country of zagreb is croatia .
+the region of zagreb is central croatia .
+the population of zagreb is 767131 .
+the area of zagreb is 641.2 square kilometres .
+the mayor of zagreb is tomislav tomašević .
+the elevation of zagreb is 158 metres .
+the demonym of zagreb is zagreber .
+the continent of zagreb is europe .
+zhongshan is a city in people 's republic of china .
+the country of zhongshan is people 's republic of china .
+the province of zhongshan is guangdong .
+the population of zhongshan is 4418060 .
+the area of zhongshan is 1783.67 square kilometres .
+the ccp committee secretary of zhongshan is xue xiaofeng .
+the elevation of zhongshan is 11 metres .
+the continent of zhongshan is asia .
+zunyi is a city in people 's republic of china .
+the country of zunyi is people 's republic of china .
+the province of zunyi is guizhou .
+the population of zunyi is 6606675 .
+the area of zunyi is 30763 square kilometres .
+the party secretary of zunyi is wei shuwang .
+the elevation of zunyi is 865 metres .
+the continent of zunyi is asia .

@@ -1,0 +1,432 @@
+amritsar is a city in india .
+the country of amritsar is india .
+the state of amritsar is punjab .
+the population of amritsar is 1159227 .
+the area of amritsar is 139 square kilometres .
+the mayor of amritsar is jatinder singh bhatia .
+the demonym of amritsar is amritsariya .
+the continent of amritsar is asia .
+the capital of armenia is yerevan .
+yerevan is the capital of armenia .
+the largest city of armenia is yerevan .
+the official language of armenia is armenian .
+the currency of armenia is the dram .
+the population of armenia is 3100100 .
+the area of armenia is 29743 square kilometres .
+the president of armenia is vahagn khachaturyan .
+the prime minister of armenia is nikol pashinyan .
+the president of the national assembly is alen simonyan .
+the government of armenia is a unitary parliamentary republic .
+the demonym of armenia is armenian .
+the calling code of armenia is 374 .
+the continent of armenia is asia .
+avarua is a city in new zealand .
+the country of avarua is new zealand .
+the constituent country of avarua is cook islands .
+the population of avarua is 5120 .
+the area of avarua is 28 square kilometres .
+the continent of avarua is oceania .
+the capital of bahrain is manama .
+manama is the capital of bahrain .
+the largest city of bahrain is manama .
+the currency of bahrain is the bahraini dinar .
+the population of bahrain is 1501635 .
+the area of bahrain is 786.8 square kilometres .
+the king of bahrain is hamad bin isa al khalifa .
+the crown prince of bahrain is salman bin hamad al khalifa .
+the prime minister of bahrain is salman bin hamad al khalifa .
+the deputy prime minister of bahrain is khalid bin abdullah al khalifa .
+the government of bahrain is a unitary constitutional monarchy under an authoritarian government .
+the demonym of bahrain is bahraini .
+the calling code of bahrain is 973 .
+the continent of bahrain is asia .
+the capital of belgium is city of brussels .
+city of brussels is the capital of belgium .
+the largest city of belgium is brussels .
+the official language of belgium is dutch , french and german .
+the currency of belgium is the euro .
+the population of belgium is 11867634 .
+the area of belgium is 30689 square kilometres .
+the monarch of belgium is philippe .
+the prime minister of belgium is bart de wever .
+the government of belgium is a federal parliamentary constitutional monarchy .
+the demonym of belgium is belgian .
+the calling code of belgium is 32 .
+the continent of belgium is europe .
+the capital of brunei is bandar seri begawan .
+bandar seri begawan is the capital of brunei .
+the largest city of brunei is bandar seri begawan .
+the currency of brunei is the brunei dollar .
+the population of brunei is 458600 .
+the area of brunei is 5765 square kilometres .
+the sultan and prime minister of brunei is hassanal bolkiah .
+the crown prince and senior minister of brunei is al-muhtadee billah .
+the government of brunei is a unitary islamic absolute monarchy .
+the demonym of brunei is bruneian .
+the calling code of brunei is 673 .
+the continent of brunei is asia .
+cartagena is a city in colombia .
+the country of cartagena is colombia .
+the department of cartagena is bolívar .
+the population of cartagena is 914552 .
+the area of cartagena is 83.2 square kilometres .
+the mayor of cartagena is william jorge dau chamat .
+the elevation of cartagena is 2 metres .
+the demonym of cartagena is cartagenero .
+the continent of cartagena is south america .
+diyarbakır is a city in turkey .
+the country of diyarbakır is turkey .
+the region of diyarbakır is southeastern anatolia .
+the population of diyarbakır is 1833684 .
+the area of diyarbakır is 15058 square kilometres .
+the mayor of diyarbakır is ayşe serra bucak küçük .
+the elevation of diyarbakır is 675 metres .
+the continent of diyarbakır is europe .
+djibouti city is a city in djibouti .
+the country of djibouti city is djibouti .
+the region of djibouti city is djibouti region .
+the population of djibouti city is 776966 .
+the area of djibouti city is 200 square kilometres .
+the mayor of djibouti is said daoud .
+the elevation of djibouti city is 14 metres .
+the continent of djibouti city is africa .
+ecatepec de morelos is a city in mexico .
+the country of ecatepec de morelos is mexico .
+the state of ecatepec de morelos is state of mexico .
+the population of ecatepec de morelos is 1645352 .
+the area of ecatepec de morelos is 156.2 square kilometres .
+the municipal president of ecatepec de morelos is azucena cisneros coss .
+the elevation of ecatepec de morelos is 2250 metres .
+the continent of ecatepec de morelos is north america .
+fortaleza is a city in brazil .
+the country of fortaleza is brazil .
+the region of fortaleza is northeast .
+the population of fortaleza is 2574412 .
+the area of fortaleza is 312.353 square kilometres .
+the mayor of fortaleza is evandro leitão .
+the elevation of fortaleza is 16 metres .
+the demonym of fortaleza is portuguese : fortalezense .
+the continent of fortaleza is south america .
+georgetown is a city in the united kingdom .
+the country of georgetown is the united kingdom .
+the british overseas territory of georgetown is saint helena , ascension and tristan da cunha .
+the population of georgetown is 450 .
+the continent of georgetown is europe .
+guadalajara is a city in mexico .
+the country of guadalajara is mexico .
+the state of guadalajara is jalisco .
+the population of guadalajara is 1385629 .
+the area of guadalajara is 151 square kilometres .
+the mayor of guadalajara is verónica delgadillo .
+the elevation of guadalajara is 1566 metres .
+the continent of guadalajara is north america .
+the capital of iceland is reykjavík .
+reykjavík is the capital of iceland .
+the largest city of iceland is reykjavík .
+the currency of iceland is the icelandic króna .
+the population of iceland is 394324 .
+the area of iceland is 103125 square kilometres .
+the president of iceland is halla tómasdóttir .
+the prime minister of iceland is kristrún frostadóttir .
+the speaker of the althing is þórunn sveinbjarnardóttir .
+the government of iceland is a unitary parliamentary republic .
+the demonym of iceland is icelander .
+the calling code of iceland is 354 .
+the continent of iceland is europe .
+islamabad is a city in pakistan .
+the country of islamabad is pakistan .
+the administrative unit of islamabad is islamabad capital territory .
+the population of islamabad is 1108872 .
+the area of islamabad is 220.15 square kilometres .
+the elevation of islamabad is 666 metres .
+the continent of islamabad is asia .
+istanbul is a city in turkey .
+the country of istanbul is turkey .
+the region of istanbul is marmara .
+the population of istanbul is 15754053 .
+the mayor of istanbul is nuri aslan .
+the demonym of istanbul is istanbulite .
+the continent of istanbul is europe .
+jining is a city in people 's republic of china .
+the country of jining is people 's republic of china .
+the province of jining is shandong .
+the population of jining is 8081905 .
+the area of jining is 11186.97 square kilometres .
+the ccp committee secretary of jining is wen jinrong .
+the continent of jining is asia .
+kananga is a city in dr congo .
+the country of kananga is dr congo .
+the province of kananga is kasai-central .
+the population of kananga is 1271704 .
+the area of kananga is 743 square kilometres .
+the mayor of kananga is rose muadi .
+the elevation of kananga is 608 metres .
+kansas city is a city in the united states .
+the country of kansas city is the united states .
+the state of kansas city is missouri .
+the population of kansas city is 508090 .
+the area of kansas city is 825.69 square kilometres .
+the mayor of kansas city is quinton lucas .
+the elevation of kansas city is 277 metres .
+the demonym of kansas city is kansas citian .
+the continent of kansas city is north america .
+kolkata is a city in india .
+the country of kolkata is india .
+the state of kolkata is west bengal .
+the population of kolkata is 2011 .
+the area of kolkata is 206.08 square kilometres .
+the elevation of kolkata is 9 metres .
+the demonym of kolkata is kolkatan .
+the continent of kolkata is asia .
+the non-self-governing territory of laayoune is western sahara .
+the population of laayoune is 262791 .
+the area of laayoune is 247.8 square kilometres .
+the mayor of laayoune is moulay hamdi ould errachid .
+madrid is a city in spain .
+the country of madrid is spain .
+the autonomous community of madrid is community of madrid .
+the population of madrid is 3477497 .
+the area of madrid is 605.77 square kilometres .
+the mayor of madrid is josé luis martínez-almeida .
+the elevation of madrid is 660 metres .
+the demonym of madrid is madrilenian .
+the continent of madrid is europe .
+managua is a city in nicaragua .
+the country of managua is nicaragua .
+the department of managua is managua .
+the population of managua is 1061054 .
+the area of managua is 267 square kilometres .
+the mayor of managua is reyna rueda .
+the elevation of managua is 82.97 metres .
+the continent of managua is north america .
+matola is a city in mozambique .
+the country of matola is mozambique .
+the provinces of matola is maputo province .
+the population of matola is 1032197 .
+the area of matola is 373 square kilometres .
+the elevation of matola is 3 metres .
+the continent of matola is africa .
+munich is a city in germany .
+the country of munich is germany .
+the state of munich is bavaria .
+the population of munich is 1604384 .
+the area of munich is 310.71 square kilometres .
+the mayor of munich is dominik krause .
+the elevation of munich is 520 metres .
+the continent of munich is europe .
+the capital of namibia is windhoek .
+windhoek is the capital of namibia .
+the largest city of namibia is windhoek .
+the official language of namibia is english .
+the population of namibia is 3022401 .
+the area of namibia is 825615 square kilometres .
+the president of namibia is netumbo nandi-ndaitwah .
+the vice president of namibia is lucia witbooi .
+the prime minister of namibia is elijah ngurare .
+the government of namibia is a unitary semi-presidential republic .
+the demonym of namibia is namibian .
+the calling code of namibia is 264 .
+the continent of namibia is africa .
+nashville is a city in the united states .
+the country of nashville is the united states .
+the state of nashville is tennessee .
+the population of nashville is 689447 .
+the mayor of nashville is freddie o'connell .
+the elevation of nashville is 169 metres .
+the demonym of nashville is nashvillian .
+the continent of nashville is north america .
+the capital of norway is oslo .
+oslo is the capital of norway .
+the largest city of norway is oslo .
+the official language of norway is norwegian and sámi .
+the currency of norway is the norwegian krone .
+the population of norway is 5633770 .
+the area of norway is 385207 square kilometres .
+the monarch of norway is haakon viii .
+the prime minister of norway is jonas gahr støre .
+the president of the storting is masud gharahkhani .
+the government of norway is a unitary parliamentary constitutional monarchy .
+the demonym of norway is norwegian .
+the calling code of norway is 47 .
+the continent of norway is europe .
+nyala is a city in sudan .
+the country of nyala is sudan .
+the state of nyala is south darfur .
+the elevation of nyala is 673 metres .
+the continent of nyala is africa .
+port moresby is a city in papua new guinea .
+the country of port moresby is papua new guinea .
+the division of port moresby is national capital district .
+the population of port moresby is 756754 .
+the area of port moresby is 240 square kilometres .
+the governor of port moresby is powes parkop .
+the elevation of port moresby is 35 metres .
+the continent of port moresby is oceania .
+the capital of portugal is lisbon .
+lisbon is the capital of portugal .
+the largest city of portugal is lisbon .
+the official language of portugal is portuguese .
+the currency of portugal is the euro .
+the population of portugal is 11424031 .
+the area of portugal is 92225 square kilometres .
+the president of portugal is antónio josé seguro .
+the prime minister of portugal is luís montenegro .
+the assembly president of portugal is josé pedro aguiar-branco .
+the government of portugal is a unitary semi-presidential republic .
+the demonym of portugal is portuguese .
+the calling code of portugal is 351 .
+the continent of portugal is europe .
+putrajaya is a city in malaysia .
+the country of putrajaya is malaysia .
+the population of putrajaya is 119700 .
+the area of putrajaya is 49 square kilometres .
+the administered by of putrajaya is putrajaya corporation .
+the continent of putrajaya is asia .
+qinhuangdao is a city in people 's republic of china .
+the country of qinhuangdao is people 's republic of china .
+the province of qinhuangdao is hebei .
+the population of qinhuangdao is 3136879 .
+the area of qinhuangdao is 7791.57 square kilometres .
+the party secretary of qinhuangdao is meng xiangwei .
+the continent of qinhuangdao is asia .
+rabat is a city in morocco .
+the country of rabat is morocco .
+the region of rabat is rabat-salé-kénitra .
+the population of rabat is 515619 .
+the area of rabat is 117 square kilometres .
+the mayor of rabat is fatiha el moudni .
+the demonym of rabat is rbati .
+the continent of rabat is africa .
+rajkot is a city in india .
+the country of rajkot is india .
+the state of rajkot is gujarat .
+the population of rajkot is 2000000 .
+the area of rajkot is 170 square kilometres .
+the mayor of rajkot is nehal shukla .
+the elevation of rajkot is 134.42 metres .
+the demonym of rajkot is rajkotian .
+the continent of rajkot is asia .
+raleigh is a city in the united states .
+the country of raleigh is the united states .
+the state of raleigh is north carolina .
+the population of raleigh is 467665 .
+the area of raleigh is 387.50 square kilometres .
+the mayor of raleigh is janet cowell .
+the demonym of raleigh is raleighite .
+the continent of raleigh is north america .
+ranchi is a city in india .
+the country of ranchi is india .
+the state of ranchi is jharkhand .
+the population of ranchi is 1073427 .
+the area of ranchi is 175.12 square kilometres .
+the mp of ranchi is sanjay seth , bjp .
+the elevation of ranchi is 651 metres .
+the demonym of ranchi is ranchiite/ranchiwasi .
+the continent of ranchi is asia .
+rostov-on-don is a city in russia .
+the country of rostov-on-don is russia .
+the federal subject of rostov-on-don is rostov oblast .
+the population of rostov-on-don is 1125000 .
+the area of rostov-on-don is 348.5 square kilometres .
+the head of rostov-on-don is alexander skryabin .
+the continent of rostov-on-don is europe .
+sacramento is a city in the united states .
+the country of sacramento is the united states .
+the state of sacramento is california .
+the population of sacramento is 524943 .
+the area of sacramento is 260.81 square kilometres .
+the mayor of sacramento is kevin mccarty .
+the demonym of sacramento is sacramentan .
+the continent of sacramento is north america .
+shenzhen is a city in china .
+the country of shenzhen is china .
+the province of shenzhen is guangdong .
+the population of shenzhen is 17560000 .
+the area of shenzhen is 1997 square kilometres .
+the party secretary of shenzhen is jin lei .
+the continent of shenzhen is asia .
+the capital of somalia is mogadishu .
+mogadishu is the capital of somalia .
+the largest city of somalia is mogadishu .
+the official language of somalia is somali .
+the currency of somalia is the somali shilling .
+the population of somalia is 20305907 .
+the area of somalia is 637657 square kilometres .
+the president of somalia is hassan sheikh mohamud .
+the prime minister of somalia is hamza abdi barre .
+the deputy prime minister of somalia is salah jama and jibril abdirashid haji abdi .
+the government of somalia is a federal parliamentary republic under a provisional constitution .
+the demonym of somalia is somali .
+the calling code of somalia is 252 .
+the continent of somalia is africa .
+the administering country of srinagar is india .
+the population of srinagar is 1180570 .
+the area of srinagar is 294 square kilometres .
+the municipal commissioner of srinagar is owais ahmed rana , ias .
+the elevation of srinagar is 1585 metres .
+the demonym of srinagar is srinagari .
+sydney is a city in australia .
+the country of sydney is australia .
+the state of sydney is nsw .
+the population of sydney is 5638830 .
+the area of sydney is 12367.7 square kilometres .
+the continent of sydney is oceania .
+tabriz is a city in iran .
+the country of tabriz is iran .
+the region of tabriz is 3 .
+the area of tabriz is 325 square kilometres .
+the mayor of tabriz is yaghoub houshyar .
+the elevation of tabriz is 1351.4 metres .
+the continent of tabriz is asia .
+tangier is a city in morocco .
+the country of tangier is morocco .
+the region of tangier is tanger-tetouan-al hoceima .
+the population of tangier is 1275428 .
+the area of tangier is 124 square kilometres .
+the mayor of tangier is mounir laymouri .
+the demonym of tangier is tanjawi .
+the continent of tangier is africa .
+tirana is a city in albania .
+the country of tirana is albania .
+the region of tirana is central albania .
+the area of tirana is 1110 square kilometres .
+the mayor of tirana is erion veliaj .
+the elevation of tirana is 110 metres .
+the demonym of tirana is tiranas .
+the continent of tirana is europe .
+townsville is a city in australia .
+the country of townsville is australia .
+the state of townsville is qld .
+the population of townsville is 202367 .
+the area of townsville is 693.3 square kilometres .
+the mayor of townsville is nick dametto .
+the elevation of townsville is 15 metres .
+the continent of townsville is oceania .
+the capital of turkmenistan is ashgabat .
+ashgabat is the capital of turkmenistan .
+the largest city of turkmenistan is ashgabat .
+the official language of turkmenistan is turkmen .
+the currency of turkmenistan is the manat .
+the population of turkmenistan is 7057841 .
+the area of turkmenistan is 491210 square kilometres .
+the president of turkmenistan is serdar berdimuhamedow .
+the deputy chairman of the cabinet of ministers is raşit meredow .
+the chairman of the people 's council is gurbanguly berdimuhamedow .
+the chairperson of the assembly is dünýägözel gulmanowa .
+the government of turkmenistan is a unitary presidential republic under a totalitarian hereditary dictatorship .
+the demonym of turkmenistan is turkmenistani .
+the calling code of turkmenistan is 993 .
+the continent of turkmenistan is asia .
+victoria is a city in seychelles .
+the country of victoria is seychelles .
+the island of victoria is mahé .
+the population of victoria is 30145 .
+the area of victoria is 20.1 square kilometres .
+the mayor of victoria is josy michaud payet .
+the continent of victoria is africa .
+wanzhou is a city in people 's republic of china .
+the country of wanzhou is people 's republic of china .
+the municipality of wanzhou is chongqing .
+the population of wanzhou is 1753500 .
+the area of wanzhou is 3457 square kilometres .
+the continent of wanzhou is asia .

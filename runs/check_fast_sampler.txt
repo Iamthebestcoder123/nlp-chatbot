@@ -1,0 +1,7 @@
+model loaded in 45s
+36 histories, 2,657,448 probabilities: fast_distribution and top_k identical to Milestone 3 (exact float equality); two-level bin widths equal P(w | h), largest difference 1.1e-16
+gen1, 18 samples of 12 tokens: Milestone 3 layout 16.3s, two-level 2.5s (x6.4)
+beam search k = 5, 18 runs: identical output; Milestone 3 top_k 83.4s, Milestone 4 16.1s (x5.2)
+  gen1 sample: the capital of canada is | a dance-oriented in their mosques in prague fringe of the independentist ideas
+  gen1 sample: the population of dili is | the slowest growth of spain is pedro spadaro .
+  gen1 sample: the currency of kenya is | the picunche of its size and expanding the country , chinchwad is

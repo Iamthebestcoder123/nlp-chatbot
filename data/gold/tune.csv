@@ -1,0 +1,51 @@
+id,question,gold_answer,question_type,answer_in_corpus,entity,entity_split,unanswerable_kind,phrasing,source_fact
+t001,Which country is Antalya located in?,turkey,country,yes,Antalya,train,,Which country is {E} located in?,the country of antalya is turkey .
+t002,What language is spoken in Afghanistan?,pashto and dari,official_language,yes,Afghanistan,train,,What language is spoken in {E}?,the official language of afghanistan is pashto and dari .
+t003,What country is Rajkot in?,india,country,yes,Rajkot,heldout,,What country is {E} in?,the country of rajkot is india .
+t004,Which is the biggest city of France?,paris,largest_city,yes,France,train,,Which is the biggest city of {E}?,the largest city of france is paris .
+t005,How big is Indianapolis?,952.95 square kilometres,area,yes,Indianapolis,train,,How big is {E}?,the area of indianapolis is 952.95 square kilometres .
+t006,What do you call someone from Nicosia?,nicosian,demonym,yes,Nicosia,train,,What do you call someone from {E}?,the demonym of nicosia is nicosian .
+t007,What is the area of Tromsø?,,area,no,Tromsø,none,not_in_corpus,hand-written,
+t008,What is the currency of Bahrain?,bahraini dinar,currency,yes,Bahrain,heldout,,What is the currency of {E}?,the currency of bahrain is the bahraini dinar .
+t009,What is the calling code of Bahrain?,973,calling_code,yes,Bahrain,heldout,,What is the calling code of {E}?,the calling code of bahrain is 973 .
+t010,What is the official language of Belgium?,"dutch , french and german",official_language,yes,Belgium,heldout,,What is the official language of {E}?,"the official language of belgium is dutch , french and german ."
+t011,Where is Diego Garcia?,united kingdom,country,yes,Diego Garcia,train,,Where is {E}?,the country of diego garcia is the united kingdom .
+t012,What is the population of Djibouti City?,776966,population,yes,Djibouti City,heldout,,What is the population of {E}?,the population of djibouti city is 776966 .
+t013,What money is used in Pakistan?,pakistani rupee,currency,yes,Pakistan,train,,What money is used in {E}?,the currency of pakistan is the pakistani rupee .
+t014,What is the largest city in Iceland?,reykjavík,largest_city,yes,Iceland,heldout,,What is the largest city in {E}?,the largest city of iceland is reykjavík .
+t015,On which continent is Makassar?,asia,continent,yes,Makassar,train,,On which continent is {E}?,the continent of makassar is asia .
+t016,What currency does Tunisia use?,tunisian dinar,currency,yes,Tunisia,train,,What currency does {E} use?,the currency of tunisia is the tunisian dinar .
+t017,What is the state of Nagpur?,maharashtra,subdivision,yes,Nagpur,train,,What is the {X} of {E}?,the state of nagpur is maharashtra .
+t018,Who is the mayor of Europe?,,leader,no,Europe,none,not_applicable,hand-written,
+t019,What is the area of Managua?,267 square kilometres,area,yes,Managua,heldout,,What is the area of {E}?,the area of managua is 267 square kilometres .
+t020,What is the elevation of Tirana?,110 metres,elevation,yes,Tirana,heldout,,What is the elevation of {E}?,the elevation of tirana is 110 metres .
+t021,How high is Harare above sea level?,1490 metres,elevation,yes,Harare,train,,How high is {E} above sea level?,the elevation of harare is 1490 metres .
+t022,Which city is the capital of Israel?,jerusalem,capital,yes,Israel,train,,Which city is the capital of {E}?,the capital of israel is jerusalem .
+t023,What is the capital of Mordor?,,capital,no,Mordor,none,fictional,hand-written,
+t024,What continent is Somalia in?,africa,continent,yes,Somalia,heldout,,What continent is {E} in?,the continent of somalia is africa .
+t025,Who painted the Mona Lisa?,,none,no,,none,off_topic,hand-written,
+t026,What type of government does Norway have?,unitary parliamentary constitutional monarchy,government,yes,Norway,heldout,,What type of government does {E} have?,the government of norway is a unitary parliamentary constitutional monarchy .
+t027,What's Monterrey's altitude?,540 metres,elevation,yes,Monterrey,train,,What's {E}'s altitude?,the elevation of monterrey is 540 metres .
+t028,What is the international dialling code for Luxembourg?,352,calling_code,yes,Luxembourg,train,,What is the international dialling code for {E}?,the calling code of luxembourg is 352 .
+t029,What's Mexico's capital?,mexico city,capital,yes,Mexico,train,,What's {E}'s capital?,the capital of mexico is mexico city .
+t030,What's Ballarat's population?,116201,population,yes,Ballarat,train,,What's {E}'s population?,the population of ballarat is 116201 .
+t031,Who is the mayor of Gimli?,,leader,no,Gimli,none,not_in_corpus,hand-written,
+t032,What is the government of Nepal?,federal parliamentary republic,government,yes,Nepal,train,,What is the government of {E}?,the government of nepal is a federal parliamentary republic .
+t033,How is Liechtenstein governed?,constitutional monarchy,government,yes,Liechtenstein,train,,How is {E} governed?,the government of liechtenstein is a constitutional monarchy .
+t034,Which state is New Orleans located in?,louisiana,subdivision,yes,New Orleans,train,,Which {X} is {E} located in?,the state of new orleans is louisiana .
+t035,What is the demonym of Somalia?,somali,demonym,yes,Somalia,heldout,,What is the demonym of {E}?,the demonym of somalia is somali .
+t036,How many people live in Surabaya?,3003860,population,yes,Surabaya,train,,How many people live in {E}?,the population of surabaya is 3003860 .
+t037,What language do people speak in India?,hindi and english,official_language,yes,India,train,,What language do people speak in {E}?,the official language of india is hindi and english .
+t038,What is the currency of Edmonton?,,currency,no,Edmonton,heldout,not_applicable,hand-written,
+t039,What is the continent of Bogor?,asia,continent,yes,Bogor,train,,What is the continent of {E}?,the continent of bogor is asia .
+t040,Who is the current mayor of Riga?,viesturs kleinbergs,leader,yes,Riga,train,,Who is the current {X} of {E}?,the mayor of riga is viesturs kleinbergs .
+t041,What is the population of Gotham?,,population,no,Gotham,none,fictional,hand-written,
+t042,How many square kilometres is Havana?,728.26 square kilometres,area,yes,Havana,train,,How many square kilometres is {E}?,the area of havana is 728.26 square kilometres .
+t043,What is 2 plus 2?,,none,no,,none,off_topic,hand-written,
+t044,What region is Tabriz in?,3,subdivision,yes,Tabriz,heldout,,What {X} is {E} in?,the region of tabriz is 3 .
+t045,What's Ecuador's largest city?,guayaquil,largest_city,yes,Ecuador,train,,What's {E}'s largest city?,"the largest city of ecuador , garcía is guayaquil ."
+t046,What's South Ossetia's phone code?,7 929,calling_code,yes,South Ossetia,train,,What's {E}'s phone code?,the calling code of south ossetia is 7 929 .
+t047,Who's Rwanda's president?,paul kagame,leader,yes,Rwanda,train,,Who's {E}'s {X}?,the president of rwanda is paul kagame .
+t048,Who is the prime minister of Bahrain?,salman bin hamad al khalifa,leader,yes,Bahrain,heldout,,Who is the {X} of {E}?,the prime minister of bahrain is salman bin hamad al khalifa .
+t049,What are people from Maceió called?,maceioense,demonym,yes,Maceió,train,,What are people from {E} called?,the demonym of maceió is maceioense .
+t050,What is the capital of Turkmenistan?,ashgabat,capital,yes,Turkmenistan,heldout,,What is the capital of {E}?,the capital of turkmenistan is ashgabat .

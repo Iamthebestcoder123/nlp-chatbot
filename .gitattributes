@@ -1,0 +1,3 @@
+# Keep LF line endings everywhere so corpus lines never gain a trailing \r
+* text=auto eol=lf
+*.pdf binary

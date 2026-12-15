@@ -1,0 +1,501 @@
+setting	split	field	prefix	gold	continuation	ppl_own	ppl_final	answer	correct
+A	test	area	the area of bulgaria is	110993.6 square kilometres	a combined opera and ballet . </s>	3.207	3.207		0
+A	test	calling_code	the calling code of libya is	218	based in tripoli . </s>	4.061	4.061		0
+A	test	capital	the capital of são tomé and príncipe is	são tomé	located between bioko and annobón . </s>	2.569	2.569		0
+A	test	continent	the continent of manaus is	south america	a city in the united states . </s>	3.802	3.802		0
+A	test	country	the country of kobe is	japan	a city in the united states . </s>	3.802	3.802		0
+A	test	currency	the currency of bulgaria is	euro	a combined opera and ballet . </s>	3.207	3.207	combined opera and ballet	0
+A	test	demonym	the demonym of daegu is	daeguite	a city in the united states . </s>	3.802	3.802		0
+A	test	elevation	the elevation of edmonton is	645 metres	planned . </s>	6.622	6.622		0
+A	test	government	the government of madagascar is	unitary semi-presidential republic under a military junta	not of indo-european origin . </s>	5.333	5.333	not of indo-european origin	0
+A	test	largest_city	the largest city of libya is	tripoli	based in tripoli . </s>	4.061	4.061		0
+A	test	leader	the sovereign entity of the vatican city is	holy see	part of the city . </s>	4.516	4.516		0
+A	test	official_language	the official language of ireland is	irish and english	also based in the city . </s>	3.046	3.046		0
+A	test	population	the population of kuwait city is	3405000	located in the city . </s>	4.220	4.220		0
+A	test	subdivision	the region of fez is	fez-meknes	a city in the united states . </s>	3.802	3.802		0
+A	test	area	the area of daegu is	1499.51 square kilometres	a city in the united states . </s>	3.802	3.802		0
+A	test	calling_code	the calling code of madagascar is	261	not of indo-european origin . </s>	5.333	5.333		0
+A	test	capital	the capital of belarus is	minsk	located on this site . </s>	3.455	3.455		0
+A	test	continent	the continent of zhongshan is	asia	a city in the united states . </s>	3.802	3.802		0
+A	test	country	the country of ekurhuleni is	south africa	a city in the united states . </s>	3.802	3.802		0
+A	test	currency	the currency of libya is	libyan dinar	based in tripoli . </s>	4.061	4.061		0
+A	test	demonym	the demonym of andorra is	andorran	a city in the united states . </s>	3.802	3.802		0
+A	test	elevation	the elevation of chittagong is	29 metres	the second-largest city . </s>	5.671	5.671		0
+A	test	government	the government of south africa is	unitary parliamentary republic with an executive presidency	headquartered in lusaka . </s>	4.105	4.105	headquartered	0
+A	test	largest_city	the largest city of belarus is	minsk	located on this site . </s>	3.455	3.455		0
+A	test	leader	the ccp committee secretary of zhongshan is	xue xiaofeng	a city in the united states . </s>	3.802	3.802		0
+A	test	official_language	the official language of andorra is	catalan	a city in the united states . </s>	3.802	3.802		0
+A	test	population	the population of xining is	2467965	a city in the united states . </s>	3.802	3.802		0
+A	test	subdivision	the state of omaha is	nebraska	a city in the united states . </s>	3.802	3.802		0
+A	test	area	the area of shantou is	2248.39 square kilometres	a city in the united states . </s>	3.802	3.802		0
+A	test	calling_code	the calling code of belarus is	375	located on this site . </s>	3.455	3.455		0
+A	test	capital	the capital of mozambique is	maputo	a city in the united states . </s>	3.899	3.899		0
+A	test	continent	the continent of chittagong is	asia	the second-largest city . </s>	5.671	5.671	second-largest city	0
+A	test	country	the country of yiwu is	people 's republic of china	a city in the united states . </s>	3.899	3.899		0
+A	test	currency	the currency of são tomé and príncipe is	dobra	located between bioko and annobón . </s>	2.569	2.569		0
+A	test	demonym	the demonym of chittagong is	chittagonian	the second-largest city . </s>	5.671	5.671	second-largest city	0
+A	test	elevation	the elevation of yaren is	25 metres	its de facto capital . </s>	4.968	4.968		0
+A	test	government	the government of the vatican city is	unitary theocratic elective absolute monarchy	part of the city . </s>	4.516	4.516		0
+A	test	largest_city	the largest city of bulgaria is	sofia	a combined opera and ballet . </s>	3.207	3.207	combined opera and ballet	0
+A	test	leader	the chairperson of the national assembly is	mihaela dotsova	a unicameral body of 51 council members whose districts are divided into ...	3.864	3.864	unicameral body	0
+A	test	official_language	the official language of the vatican city is	italian	part of the city . </s>	4.516	4.516		0
+A	train	area	the area of port of spain is	12 square kilometres	the capital and largest city . </s>	4.090	4.090		0
+A	train	calling_code	the calling code of slovakia is	421	421 . </s>	2.364	2.364	421	1
+A	train	capital	the capital of sri lanka is	sri jayawardenepura kotte	asia . </s>	3.898	3.898	asia	0
+A	train	continent	the continent of vanuatu is	oceania	oceania . </s>	2.273	2.273	oceania	1
+A	train	country	the country of libreville is	gabon	gabon . </s>	2.586	2.586	gabon	1
+A	train	currency	the currency of latvia is	euro	riga . </s>	4.021	4.021	riga	0
+A	train	demonym	the demonym of malta is	maltese	maltese . </s>	3.047	3.047	maltese	1
+A	train	elevation	the elevation of stockholm is	28 metres	28 metres . </s>	2.642	2.642	28 metres	1
+A	train	government	the government of serbia is	unitary parliamentary republic	belgrade . </s>	3.799	3.799	belgrade	0
+A	train	largest_city	the largest city of brazil is	são paulo	são paulo . </s>	2.742	2.742	são paulo	1
+A	train	leader	the deputy prime minister of qatar is	saoud bin abdulrahman	doha . </s>	3.976	3.976	doha	0
+A	train	official_language	the official language of ivory coast is	french	africa . </s>	4.281	4.281	africa	0
+A	train	population	the population of liberia is	5437249	monrovia . </s>	3.815	3.815		0
+A	train	subdivision	the state of perth is	wa	wa . </s>	2.452	2.452	wa	1
+A	train	area	the area of denmark is	42926 square kilometres	copenhagen . </s>	3.711	3.711		0
+A	train	calling_code	the calling code of suriname is	597	597 . </s>	2.434	2.434	597	1
+A	train	capital	the capital of the gambia is	banjul	africa . </s>	3.998	3.998	africa	0
+A	train	continent	the continent of vijayawada is	asia	asia . </s>	2.150	2.150	asia	1
+A	train	country	the country of abuja is	nigeria	nigeria . </s>	2.459	2.459	nigeria	1
+A	train	currency	the currency of honduras is	lempira	the lempira . </s>	2.726	2.726	lempira	1
+A	train	demonym	the demonym of guyana is	guyanese	guyanese . </s>	2.541	2.541	guyanese	1
+A	train	elevation	the elevation of valletta is	56 metres	56 metres . </s>	2.468	2.468	56 metres	1
+A	train	government	the government of turkey is	unitary presidential republic	turkish . </s>	4.955	4.955	turkish	0
+A	train	largest_city	the largest city of north korea is	pyongyang	pyongyang . </s>	3.740	3.740	pyongyang	1
+A	train	leader	the prime minister of canada is	mark carney	mark carney . </s>	2.492	2.492	mark carney	1
+A	train	official_language	the official language of zambia is	english	english . </s>	2.898	2.898	english	1
+A	train	population	the population of tanzania is	67462121	located in dodoma . </s>	4.456	4.456		0
+A	train	subdivision	the province of shaoxing is	zhejiang	zhejiang . </s>	2.362	2.362	zhejiang	1
+A	train	area	the area of paramaribo is	182 square kilometres	182 square kilometres . </s>	2.087	2.087	182 square kilometres	1
+A	train	calling_code	the calling code of cuba is	53	53 . </s>	3.017	3.017	53	1
+A	train	capital	the capital of south ossetia is	tskhinvali	tskhinvali . </s>	3.084	3.084	tskhinvali	1
+A	train	continent	the continent of shenyang is	asia	asia . </s>	2.271	2.271	asia	1
+A	train	country	the country of orlando is	united states	north america . </s>	3.598	3.598	north america	0
+A	train	currency	the currency of afghanistan is	afghani	kabul . </s>	3.949	3.949	kabul	0
+A	train	demonym	the demonym of salvador is	portuguese : soteropolitano/a english : soteropolitan	portuguese . </s>	4.040	4.040	portuguese	0
+A	train	elevation	the elevation of george town is	3 metres	3 metres . </s>	3.412	3.412	3 metres	1
+A	train	government	the government of morocco is	unitary parliamentary semi-constitutional monarchy	africa . </s>	4.772	4.772	africa	0
+A	train	largest_city	the largest city of togo is	lomé	lomé . </s>	2.351	2.351	lomé	1
+A	train	leader	the vice president of azerbaijan is	mehriban aliyeva	ilham aliyev . </s>	2.650	2.650	ilham aliyev	0
+A	train	official_language	the official language of thailand is	thai	thai . </s>	2.424	2.424	thai	1
+A	train	population	the population of atlanta is	498715	498715 . </s>	2.212	2.212	498715	1
+A	train	subdivision	the region of arusha is	arusha region	arusha region . </s>	2.374	2.374	arusha region	1
+A	train	area	the area of honiara is	22 square kilometres	oceania . </s>	3.676	3.676		0
+A	train	calling_code	the calling code of eswatini is	268	268 . </s>	2.731	2.731	268	1
+A	train	capital	the capital of montenegro is	podgorica	podgorica . </s>	2.548	2.548	podgorica	1
+A	train	continent	the continent of ahvaz is	asia	asia . </s>	2.241	2.241	asia	1
+A	train	country	the country of ulsan is	south korea	asia . </s>	3.641	3.641	asia	0
+A	train	currency	the currency of italy is	euro	rome . </s>	3.790	3.790	rome	0
+A	train	demonym	the demonym of sri lanka is	sri lankan	asia . </s>	3.898	3.898	asia	0
+A	train	elevation	the elevation of douala is	13 metres	13 metres . </s>	2.656	2.656	13 metres	1
+A	train	government	the government of latvia is	unitary parliamentary republic	riga . </s>	4.021	4.021	riga	0
+A	train	largest_city	the largest city of sierra leone is	freetown	freetown . </s>	3.755	3.755	freetown	1
+A	train	leader	the ccp secretary of dongguan is	liang weidong	liang weidong . </s>	2.177	2.177	liang weidong	1
+A	train	official_language	the official language of latvia is	latviana	latvian . </s>	3.896	3.896	latvian	0
+A	train	population	the population of misrata is	881000	881000 . </s>	2.289	2.289	881000	1
+A	train	subdivision	the province of ottawa is	ontario	ontario . </s>	2.538	2.538	ontario	1
+A	train	area	the area of zimbabwe is	390757 square kilometres	harare . </s>	4.015	4.015		0
+A	train	calling_code	the calling code of oman is	968	968 . </s>	2.375	2.375	968	1
+A	train	capital	the capital of ghana is	accra	accra . </s>	2.406	2.406	accra	1
+A	train	continent	the continent of bareilly is	asia	asia . </s>	2.271	2.271	asia	1
+B	test	area	the area of bulgaria is	110993.6 square kilometres	a city . </s>	6.156	6.786		0
+B	test	calling_code	the calling code of libya is	218	based in the city . </s>	4.385	3.696		0
+B	test	capital	the capital of são tomé and príncipe is	são tomé	located in the city . </s>	4.278	3.202		0
+B	test	continent	the continent of manaus is	south america	the city . </s>	7.001	7.664		0
+B	test	country	the country of kobe is	japan	the city . </s>	7.001	7.664		0
+B	test	currency	the currency of bulgaria is	euro	a city . </s>	6.156	6.786		0
+B	test	demonym	the demonym of daegu is	daeguite	the city . </s>	7.001	7.664		0
+B	test	elevation	the elevation of edmonton is	645 metres	planned . </s>	4.557	6.622		0
+B	test	government	the government of madagascar is	unitary semi-presidential republic under a military junta	not of indo-european origin . </s>	6.159	5.333	not of indo-european origin	0
+B	test	largest_city	the largest city of libya is	tripoli	based in the city . </s>	4.385	3.696		0
+B	test	leader	the sovereign entity of the vatican city is	holy see	home to the city . </s>	6.147	6.220		0
+B	test	official_language	the official language of ireland is	irish and english	based in the city . </s>	6.040	4.024		0
+B	test	population	the population of kuwait city is	3405000	located in the city . </s>	5.695	4.220		0
+B	test	subdivision	the region of fez is	fez-meknes	the city . </s>	7.001	7.664		0
+B	test	area	the area of daegu is	1499.51 square kilometres	the city . </s>	7.001	7.664		0
+B	test	calling_code	the calling code of madagascar is	261	not of indo-european origin . </s>	6.159	5.333		0
+B	test	capital	the capital of belarus is	minsk	located in the city . </s>	4.286	3.465		0
+B	test	continent	the continent of zhongshan is	asia	the city . </s>	7.001	7.664		0
+B	test	country	the country of ekurhuleni is	south africa	the city . </s>	7.001	7.664		0
+B	test	currency	the currency of libya is	libyan dinar	based in the city . </s>	4.385	3.696		0
+B	test	demonym	the demonym of andorra is	andorran	the city . </s>	7.001	7.664		0
+B	test	elevation	the elevation of chittagong is	29 metres	the city . </s>	5.594	6.848		0
+B	test	government	the government of south africa is	unitary parliamentary republic with an executive presidency	headquartered in the city . </s>	5.531	3.774	headquartered	0
+B	test	largest_city	the largest city of belarus is	minsk	located in the city . </s>	4.286	3.465		0
+B	test	leader	the ccp committee secretary of zhongshan is	xue xiaofeng	the city . </s>	7.001	7.664		0
+B	test	official_language	the official language of andorra is	catalan	the city . </s>	7.001	7.664		0
+B	test	population	the population of xining is	2467965	the city . </s>	7.001	7.664		0
+B	test	subdivision	the state of omaha is	nebraska	the city . </s>	7.001	7.664		0
+B	test	area	the area of shantou is	2248.39 square kilometres	the city . </s>	7.001	7.664		0
+B	test	calling_code	the calling code of belarus is	375	located in the city . </s>	4.286	3.465		0
+B	test	capital	the capital of mozambique is	maputo	experiencing one of the city . </s>	4.826	5.495	experiencing one of the city	0
+B	test	continent	the continent of chittagong is	asia	the city . </s>	5.594	6.848		0
+B	test	country	the country of yiwu is	people 's republic of china	characterized by the city . </s>	4.552	6.331	characterized by the city	0
+B	test	currency	the currency of são tomé and príncipe is	dobra	located in the city . </s>	4.278	3.202		0
+B	test	demonym	the demonym of chittagong is	chittagonian	the city . </s>	5.594	6.848		0
+B	test	elevation	the elevation of yaren is	25 metres	the capital of the city . </s>	5.618	5.678		0
+B	test	government	the government of the vatican city is	unitary theocratic elective absolute monarchy	home to the city . </s>	6.147	6.220		0
+B	test	largest_city	the largest city of bulgaria is	sofia	a city . </s>	6.156	6.786		0
+B	test	leader	the chairperson of the national assembly is	mihaela dotsova	the city . </s>	7.171	8.801		0
+B	test	official_language	the official language of the vatican city is	italian	home to the city . </s>	6.147	6.220		0
+B	train	area	the area of port of spain is	12 square kilometres	one of the city . </s>	5.862	6.114		0
+B	train	calling_code	the calling code of slovakia is	421	the city . </s>	7.118	8.446		0
+B	train	capital	the capital of sri lanka is	sri jayawardenepura kotte	sri lanka . </s>	5.651	4.399	sri lanka	0
+B	train	continent	the continent of vanuatu is	oceania	the vatu . </s>	4.928	3.065	vatu	0
+B	train	country	the country of libreville is	gabon	gabon . </s>	6.208	2.586	gabon	1
+B	train	currency	the currency of latvia is	euro	riga . </s>	5.573	4.021	riga	0
+B	train	demonym	the demonym of malta is	maltese	maltese . </s>	7.007	3.047	maltese	1
+B	train	elevation	the elevation of stockholm is	28 metres	the city . </s>	6.911	7.915		0
+B	train	government	the government of serbia is	unitary parliamentary republic	belgrade . </s>	5.466	3.799	belgrade	0
+B	train	largest_city	the largest city of brazil is	são paulo	the city . </s>	6.741	7.963		0
+B	train	leader	the deputy prime minister of qatar is	saoud bin abdulrahman	doha . </s>	5.760	3.976	doha	0
+B	train	official_language	the official language of ivory coast is	french	home to the city . </s>	6.538	7.103		0
+B	train	population	the population of liberia is	5437249	monrovia . </s>	5.268	3.815		0
+B	train	subdivision	the state of perth is	wa	australia . </s>	5.987	4.318	australia	0
+B	train	area	the area of denmark is	42926 square kilometres	copenhagen . </s>	4.953	3.711		0
+B	train	calling_code	the calling code of suriname is	597	paramaribo . </s>	6.175	4.272		0
+B	train	capital	the capital of the gambia is	banjul	the city . </s>	7.035	8.187		0
+B	train	continent	the continent of vijayawada is	asia	asia . </s>	4.095	2.150	asia	1
+B	train	country	the country of abuja is	nigeria	nigeria . </s>	4.683	2.459	nigeria	1
+B	train	currency	the currency of honduras is	lempira	. </s>	8.406	9.103		0
+B	train	demonym	the demonym of guyana is	guyanese	georgetown . </s>	5.670	3.909	georgetown	0
+B	train	elevation	the elevation of valletta is	56 metres	europe . </s>	4.800	3.713		0
+B	train	government	the government of turkey is	unitary presidential republic	one of the city . </s>	5.837	6.328		0
+B	train	largest_city	the largest city of north korea is	pyongyang	the city . </s>	6.992	7.939		0
+B	train	leader	the prime minister of canada is	mark carney	one of the city . </s>	5.589	6.011		0
+B	train	official_language	the official language of zambia is	english	lusaka . </s>	5.965	4.174	lusaka	0
+B	train	population	the population of tanzania is	67462121	one of the city . </s>	5.728	6.186		0
+B	train	subdivision	the province of shaoxing is	zhejiang	asia . </s>	4.118	3.267	asia	0
+B	train	area	the area of paramaribo is	182 square kilometres	182 square kilometres . </s>	3.764	2.087	182 square kilometres	1
+B	train	calling_code	the calling code of cuba is	53	the city . </s>	7.053	8.272		0
+B	train	capital	the capital of south ossetia is	tskhinvali	tskhinvali . </s>	4.971	3.084	tskhinvali	1
+B	train	continent	the continent of shenyang is	asia	the railway station . </s>	6.759	7.345	railway station	0
+B	train	country	the country of orlando is	united states	home to the city . </s>	6.241	6.769		0
+B	train	currency	the currency of afghanistan is	afghani	the city . </s>	7.106	7.020		0
+B	train	demonym	the demonym of salvador is	portuguese : soteropolitano/a english : soteropolitan	located in the city . </s>	6.389	5.230		0
+B	train	elevation	the elevation of george town is	3 metres	located in the city . </s>	6.317	5.076		0
+B	train	government	the government of morocco is	unitary parliamentary semi-constitutional monarchy	one of the city . </s>	5.941	6.803		0
+B	train	largest_city	the largest city of togo is	lomé	lomé . </s>	5.014	2.351	lomé	1
+B	train	leader	the vice president of azerbaijan is	mehriban aliyeva	a unitary presidential republic . </s>	5.676	3.309	unitary presidential republic	0
+B	train	official_language	the official language of thailand is	thai	thai . </s>	5.520	2.424	thai	1
+B	train	population	the population of atlanta is	498715	andre dickens . </s>	4.597	3.294		0
+B	train	subdivision	the region of arusha is	arusha region	arusha region . </s>	4.997	2.374	arusha region	1
+B	train	area	the area of honiara is	22 square kilometres	located in the city . </s>	6.295	5.124		0
+B	train	calling_code	the calling code of eswatini is	268	swazi . </s>	6.757	4.950		0
+B	train	capital	the capital of montenegro is	podgorica	montenegrin . </s>	5.656	4.055	montenegrin	0
+B	train	continent	the continent of ahvaz is	asia	asia . </s>	4.454	2.241	asia	1
+B	train	country	the country of ulsan is	south korea	one of the city . </s>	5.630	6.125		0
+B	train	currency	the currency of italy is	euro	italian . </s>	6.443	4.134	italian	0
+B	train	demonym	the demonym of sri lanka is	sri lankan	sri lanka . </s>	5.651	4.399	sri lanka	0
+B	train	elevation	the elevation of douala is	13 metres	home to the city . </s>	6.402	6.666		0
+B	train	government	the government of latvia is	unitary parliamentary republic	riga . </s>	5.573	4.021	riga	0
+B	train	largest_city	the largest city of sierra leone is	freetown	one of the city . </s>	5.911	6.312		0
+B	train	leader	the ccp secretary of dongguan is	liang weidong	liang weidong . </s>	4.369	2.177	liang weidong	1
+B	train	official_language	the official language of latvia is	latviana	riga . </s>	5.573	3.971	riga	0
+B	train	population	the population of misrata is	881000	881000 . </s>	4.664	2.289	881000	1
+B	train	subdivision	the province of ottawa is	ontario	home to the city . </s>	6.456	7.236		0
+B	train	area	the area of zimbabwe is	390757 square kilometres	harare . </s>	5.737	4.015		0
+B	train	calling_code	the calling code of oman is	968	the city . </s>	7.148	8.553		0
+B	train	capital	the capital of ghana is	accra	accra . </s>	5.608	2.406	accra	1
+B	train	continent	the continent of bareilly is	asia	the city . </s>	7.284	8.348		0
+C	test	area	the area of bulgaria is	110993.6 square kilometres	a combined opera and ballet . </s>	2.606	3.207		0
+C	test	calling_code	the calling code of libya is	218	based in tripoli . </s>	2.507	4.061		0
+C	test	capital	the capital of são tomé and príncipe is	são tomé	located between bioko and annobón . </s>	2.049	2.569		0
+C	test	continent	the continent of manaus is	south america	. </s>	8.337	10.487		0
+C	test	country	the country of kobe is	japan	. </s>	8.337	10.487		0
+C	test	currency	the currency of bulgaria is	euro	a combined opera and ballet . </s>	2.606	3.207	combined opera and ballet	0
+C	test	demonym	the demonym of daegu is	daeguite	. </s>	8.337	10.487		0
+C	test	elevation	the elevation of edmonton is	645 metres	planned . </s>	4.463	6.622		0
+C	test	government	the government of madagascar is	unitary semi-presidential republic under a military junta	not of indo-european origin . </s>	3.001	5.333	not of indo-european origin	0
+C	test	largest_city	the largest city of libya is	tripoli	based in tripoli . </s>	2.507	4.061		0
+C	test	leader	the sovereign entity of the vatican city is	holy see	smaller . </s>	3.235	5.216	smaller	0
+C	test	official_language	the official language of ireland is	irish and english	also based in the city . </s>	2.721	3.046		0
+C	test	population	the population of kuwait city is	3405000	located in the city . </s>	4.200	4.220		0
+C	test	subdivision	the region of fez is	fez-meknes	. </s>	8.337	10.487		0
+C	test	area	the area of daegu is	1499.51 square kilometres	. </s>	8.337	10.487		0
+C	test	calling_code	the calling code of madagascar is	261	not of indo-european origin . </s>	3.001	5.333		0
+C	test	capital	the capital of belarus is	minsk	located on this site . </s>	2.529	3.455		0
+C	test	continent	the continent of zhongshan is	asia	. </s>	8.337	10.487		0
+C	test	country	the country of ekurhuleni is	south africa	. </s>	8.337	10.487		0
+C	test	currency	the currency of libya is	libyan dinar	based in tripoli . </s>	2.507	4.061		0
+C	test	demonym	the demonym of andorra is	andorran	. </s>	8.337	10.487		0
+C	test	elevation	the elevation of chittagong is	29 metres	. </s>	10.211	9.198		0
+C	test	government	the government of south africa is	unitary parliamentary republic with an executive presidency	in algiers . </s>	4.363	6.580		0
+C	test	largest_city	the largest city of belarus is	minsk	located on this site . </s>	2.529	3.455		0
+C	test	leader	the ccp committee secretary of zhongshan is	xue xiaofeng	. </s>	8.337	10.487		0
+C	test	official_language	the official language of andorra is	catalan	. </s>	8.337	10.487		0
+C	test	population	the population of xining is	2467965	. </s>	8.337	10.487		0
+C	test	subdivision	the state of omaha is	nebraska	. </s>	8.337	10.487		0
+C	test	area	the area of shantou is	2248.39 square kilometres	. </s>	8.337	10.487		0
+C	test	calling_code	the calling code of belarus is	375	located on this site . </s>	2.529	3.455		0
+C	test	capital	the capital of mozambique is	maputo	experiencing one of the fastest in the world . </s>	2.975	4.330	experiencing one of the fastest	0
+C	test	continent	the continent of chittagong is	asia	. </s>	10.211	9.198		0
+C	test	country	the country of yiwu is	people 's republic of china	characterized by hot , humid summers . </s>	3.429	4.277	characterized	0
+C	test	currency	the currency of são tomé and príncipe is	dobra	located between bioko and annobón . </s>	2.049	2.569		0
+C	test	demonym	the demonym of chittagong is	chittagonian	. </s>	10.211	9.198		0
+C	test	elevation	the elevation of yaren is	25 metres	its de facto capital . </s>	2.877	4.968		0
+C	test	government	the government of the vatican city is	unitary theocratic elective absolute monarchy	smaller . </s>	3.235	5.216	smaller	0
+C	test	largest_city	the largest city of bulgaria is	sofia	a combined opera and ballet . </s>	2.606	3.207	combined opera and ballet	0
+C	test	leader	the chairperson of the national assembly is	mihaela dotsova	the legislative body . </s>	4.677	5.394	legislative body	0
+C	test	official_language	the official language of the vatican city is	italian	smaller . </s>	3.235	5.216	smaller	0
+C	train	area	the area of port of spain is	12 square kilometres	a city in the united states . </s>	3.833	3.537		0
+C	train	calling_code	the calling code of slovakia is	421	421 . </s>	2.016	2.364	421	1
+C	train	capital	the capital of sri lanka is	sri jayawardenepura kotte	asia . </s>	3.999	3.898	asia	0
+C	train	continent	the continent of vanuatu is	oceania	oceania . </s>	1.981	2.273	oceania	1
+C	train	country	the country of libreville is	gabon	gabon . </s>	2.124	2.586	gabon	1
+C	train	currency	the currency of latvia is	euro	the euro . </s>	2.525	3.023	euro	1
+C	train	demonym	the demonym of malta is	maltese	maltese . </s>	2.553	3.047	maltese	1
+C	train	elevation	the elevation of stockholm is	28 metres	28 metres . </s>	2.179	2.642	28 metres	1
+C	train	government	the government of serbia is	unitary parliamentary republic	belgrade . </s>	3.526	3.799	belgrade	0
+C	train	largest_city	the largest city of brazil is	são paulo	são paulo . </s>	2.297	2.742	são paulo	1
+C	train	leader	the deputy prime minister of qatar is	saoud bin abdulrahman	doha . </s>	3.719	3.976	doha	0
+C	train	official_language	the official language of ivory coast is	french	africa . </s>	4.194	4.281	africa	0
+C	train	population	the population of liberia is	5437249	monrovia . </s>	3.593	3.815		0
+C	train	subdivision	the state of perth is	wa	wa . </s>	2.034	2.452	wa	1
+C	train	area	the area of denmark is	42926 square kilometres	copenhagen . </s>	3.533	3.711		0
+C	train	calling_code	the calling code of suriname is	597	597 . </s>	2.049	2.434	597	1
+C	train	capital	the capital of the gambia is	banjul	africa . </s>	3.927	3.998	africa	0
+C	train	continent	the continent of vijayawada is	asia	asia . </s>	1.883	2.150	asia	1
+C	train	country	the country of abuja is	nigeria	nigeria . </s>	2.119	2.459	nigeria	1
+C	train	currency	the currency of honduras is	lempira	the lempira . </s>	2.339	2.726	lempira	1
+C	train	demonym	the demonym of guyana is	guyanese	guyanese . </s>	2.088	2.541	guyanese	1
+C	train	elevation	the elevation of valletta is	56 metres	56 metres . </s>	2.035	2.468	56 metres	1
+C	train	government	the government of turkey is	unitary presidential republic	turkish . </s>	4.338	4.955	turkish	0
+C	train	largest_city	the largest city of north korea is	pyongyang	pyongyang . </s>	3.700	3.740	pyongyang	1
+C	train	leader	the prime minister of canada is	mark carney	mark carney . </s>	2.055	2.492	mark carney	1
+C	train	official_language	the official language of zambia is	english	english . </s>	2.486	2.898	english	1
+C	train	population	the population of tanzania is	67462121	the tanzanian shilling . </s>	3.185	3.528		0
+C	train	subdivision	the province of shaoxing is	zhejiang	zhejiang . </s>	2.007	2.362	zhejiang	1
+C	train	area	the area of paramaribo is	182 square kilometres	182 square kilometres . </s>	1.813	2.087	182 square kilometres	1
+C	train	calling_code	the calling code of cuba is	53	53 . </s>	2.351	3.017	53	1
+C	train	capital	the capital of south ossetia is	tskhinvali	tskhinvali . </s>	3.091	3.084	tskhinvali	1
+C	train	continent	the continent of shenyang is	asia	asia . </s>	1.967	2.271	asia	1
+C	train	country	the country of orlando is	united states	florida . </s>	4.049	4.504	florida	0
+C	train	currency	the currency of afghanistan is	afghani	the afghani . </s>	2.384	2.881	afghani	1
+C	train	demonym	the demonym of salvador is	portuguese : soteropolitano/a english : soteropolitan	portuguese . </s>	3.734	4.040	portuguese	0
+C	train	elevation	the elevation of george town is	3 metres	3 metres . </s>	2.953	3.412	3 metres	1
+C	train	government	the government of morocco is	unitary parliamentary semi-constitutional monarchy	africa . </s>	4.501	4.772	africa	0
+C	train	largest_city	the largest city of togo is	lomé	lomé . </s>	2.003	2.351	lomé	1
+C	train	leader	the vice president of azerbaijan is	mehriban aliyeva	ilham aliyev . </s>	2.289	2.650	ilham aliyev	0
+C	train	official_language	the official language of thailand is	thai	thai . </s>	2.036	2.424	thai	1
+C	train	population	the population of atlanta is	498715	498715 . </s>	1.941	2.212	498715	1
+C	train	subdivision	the region of arusha is	arusha region	arusha region . </s>	1.982	2.374	arusha region	1
+C	train	area	the area of honiara is	22 square kilometres	22 square kilometres . </s>	2.015	2.377	22 square kilometres	1
+C	train	calling_code	the calling code of eswatini is	268	268 . </s>	2.210	2.731	268	1
+C	train	capital	the capital of montenegro is	podgorica	podgorica . </s>	2.121	2.548	podgorica	1
+C	train	continent	the continent of ahvaz is	asia	asia . </s>	1.951	2.241	asia	1
+C	train	country	the country of ulsan is	south korea	south korea . </s>	2.326	2.885	south korea	1
+C	train	currency	the currency of italy is	euro	the euro . </s>	2.393	2.879	euro	1
+C	train	demonym	the demonym of sri lanka is	sri lankan	asia . </s>	3.999	3.898	asia	0
+C	train	elevation	the elevation of douala is	13 metres	13 metres . </s>	2.190	2.656	13 metres	1
+C	train	government	the government of latvia is	unitary parliamentary republic	riga . </s>	3.764	4.021	riga	0
+C	train	largest_city	the largest city of sierra leone is	freetown	freetown . </s>	3.755	3.755	freetown	1
+C	train	leader	the ccp secretary of dongguan is	liang weidong	liang weidong . </s>	1.889	2.177	liang weidong	1
+C	train	official_language	the official language of latvia is	latviana	latvian . </s>	3.348	3.896	latvian	0
+C	train	population	the population of misrata is	881000	881000 . </s>	1.968	2.289	881000	1
+C	train	subdivision	the province of ottawa is	ontario	ontario . </s>	2.110	2.538	ontario	1
+C	train	area	the area of zimbabwe is	390757 square kilometres	harare . </s>	3.718	4.015		0
+C	train	calling_code	the calling code of oman is	968	968 . </s>	2.028	2.375	968	1
+C	train	capital	the capital of ghana is	accra	accra . </s>	2.038	2.406	accra	1
+C	train	continent	the continent of bareilly is	asia	asia . </s>	1.969	2.271	asia	1
+D	test	area	the area of bulgaria is	110993.6 square kilometres	a combined jurisdiction agency . </s>	1.927	3.437		0
+D	test	calling_code	the calling code of libya is	218	based in tripoli . </s>	1.662	4.061		0
+D	test	capital	the capital of são tomé and príncipe is	são tomé	located between bioko and annobón . </s>	1.355	2.569		0
+D	test	continent	the continent of manaus is	south america	located in the city . </s>	4.768	5.030		0
+D	test	country	the country of kobe is	japan	located in the city . </s>	4.768	5.030		0
+D	test	currency	the currency of bulgaria is	euro	a combined jurisdiction agency . </s>	1.927	3.437	combined jurisdiction agency	0
+D	test	demonym	the demonym of daegu is	daeguite	located in the city . </s>	4.768	5.030		0
+D	test	elevation	the elevation of edmonton is	645 metres	planned as well . </s>	1.648	5.158		0
+D	test	government	the government of madagascar is	unitary semi-presidential republic under a military junta	not of indo-european origin . </s>	2.059	5.333	not of indo-european origin	0
+D	test	largest_city	the largest city of libya is	tripoli	based in tripoli . </s>	1.662	4.061		0
+D	test	leader	the sovereign entity of the vatican city is	holy see	smaller . </s>	2.057	5.216	smaller	0
+D	test	official_language	the official language of ireland is	irish and english	also based in the city . </s>	1.857	3.046		0
+D	test	population	the population of kuwait city is	3405000	the capital and most populous city in the united states . </s>	2.584	3.463		0
+D	test	subdivision	the region of fez is	fez-meknes	located in the city . </s>	4.768	5.030		0
+D	test	area	the area of daegu is	1499.51 square kilometres	located in the city . </s>	4.768	5.030		0
+D	test	calling_code	the calling code of madagascar is	261	not of indo-european origin . </s>	2.059	5.333		0
+D	test	capital	the capital of belarus is	minsk	located on this site . </s>	1.578	3.455		0
+D	test	continent	the continent of zhongshan is	asia	located in the city . </s>	4.768	5.030		0
+D	test	country	the country of ekurhuleni is	south africa	located in the city . </s>	4.768	5.030		0
+D	test	currency	the currency of libya is	libyan dinar	based in tripoli . </s>	1.662	4.061		0
+D	test	demonym	the demonym of andorra is	andorran	located in the city . </s>	4.768	5.030		0
+D	test	elevation	the elevation of chittagong is	29 metres	the second-largest city . </s>	2.603	5.671		0
+D	test	government	the government of south africa is	unitary parliamentary republic with an executive presidency	headquartered in lusaka . </s>	2.846	4.105	headquartered	0
+D	test	largest_city	the largest city of belarus is	minsk	located on this site . </s>	1.578	3.455		0
+D	test	leader	the ccp committee secretary of zhongshan is	xue xiaofeng	located in the city . </s>	4.768	5.030		0
+D	test	official_language	the official language of andorra is	catalan	located in the city . </s>	4.768	5.030		0
+D	test	population	the population of xining is	2467965	located in the city . </s>	4.768	5.030		0
+D	test	subdivision	the state of omaha is	nebraska	located in the city . </s>	4.768	5.030		0
+D	test	area	the area of shantou is	2248.39 square kilometres	located in the city . </s>	4.768	5.030		0
+D	test	calling_code	the calling code of belarus is	375	located on this site . </s>	1.578	3.455		0
+D	test	capital	the capital of mozambique is	maputo	experiencing one of the fastest in the world . </s>	2.040	4.330	experiencing one of the fastest	0
+D	test	continent	the continent of chittagong is	asia	the second-largest city . </s>	2.603	5.671	second-largest city	0
+D	test	country	the country of yiwu is	people 's republic of china	characterized by its six main natural regions that present their unique characteristics ...	1.806	4.244	characterized	0
+D	test	currency	the currency of são tomé and príncipe is	dobra	located between bioko and annobón . </s>	1.355	2.569		0
+D	test	demonym	the demonym of chittagong is	chittagonian	the second-largest city . </s>	2.603	5.671	second-largest city	0
+D	test	elevation	the elevation of yaren is	25 metres	its de facto capital . </s>	1.848	4.968		0
+D	test	government	the government of the vatican city is	unitary theocratic elective absolute monarchy	smaller . </s>	2.057	5.216	smaller	0
+D	test	largest_city	the largest city of bulgaria is	sofia	a combined jurisdiction agency . </s>	1.927	3.437	combined jurisdiction agency	0
+D	test	leader	the chairperson of the national assembly is	mihaela dotsova	responsible for adopting a five-year work plan for itself and for all ...	1.983	4.147	responsible	0
+D	test	official_language	the official language of the vatican city is	italian	smaller . </s>	2.057	5.216	smaller	0
+D	train	area	the area of port of spain is	12 square kilometres	one noted place for this . </s>	2.079	3.782		0
+D	train	calling_code	the calling code of slovakia is	421	421 . </s>	1.402	2.364	421	1
+D	train	capital	the capital of sri lanka is	sri jayawardenepura kotte	asia . </s>	3.045	3.898	asia	0
+D	train	continent	the continent of vanuatu is	oceania	oceania . </s>	1.397	2.273	oceania	1
+D	train	country	the country of libreville is	gabon	gabon . </s>	1.428	2.586	gabon	1
+D	train	currency	the currency of latvia is	euro	the euro . </s>	1.691	3.023	euro	1
+D	train	demonym	the demonym of malta is	maltese	maltese . </s>	1.762	3.047	maltese	1
+D	train	elevation	the elevation of stockholm is	28 metres	28 metres . </s>	1.454	2.642	28 metres	1
+D	train	government	the government of serbia is	unitary parliamentary republic	belgrade . </s>	2.781	3.799	belgrade	0
+D	train	largest_city	the largest city of brazil is	são paulo	são paulo . </s>	1.532	2.742	são paulo	1
+D	train	leader	the deputy prime minister of qatar is	saoud bin abdulrahman	mohammed bin abdulrahman . </s>	1.687	3.158	mohammed bin abdulrahman	0
+D	train	official_language	the official language of ivory coast is	french	africa . </s>	3.041	4.281	africa	0
+D	train	population	the population of liberia is	5437249	monrovia . </s>	2.873	3.815		0
+D	train	subdivision	the state of perth is	wa	wa . </s>	1.397	2.452	wa	1
+D	train	area	the area of denmark is	42926 square kilometres	copenhagen . </s>	2.884	3.711		0
+D	train	calling_code	the calling code of suriname is	597	597 . </s>	1.415	2.434	597	1
+D	train	capital	the capital of the gambia is	banjul	africa . </s>	2.938	3.998	africa	0
+D	train	continent	the continent of vijayawada is	asia	asia . </s>	1.341	2.150	asia	1
+D	train	country	the country of abuja is	nigeria	nigeria . </s>	1.485	2.459	nigeria	1
+D	train	currency	the currency of honduras is	lempira	the lempira . </s>	1.629	2.726	lempira	1
+D	train	demonym	the demonym of guyana is	guyanese	guyanese . </s>	1.423	2.541	guyanese	1
+D	train	elevation	the elevation of valletta is	56 metres	56 metres . </s>	1.378	2.468	56 metres	1
+D	train	government	the government of turkey is	unitary presidential republic	a unitary presidential republic . </s>	1.760	2.780	unitary presidential republic	1
+D	train	largest_city	the largest city of north korea is	pyongyang	pyongyang . </s>	2.604	3.740	pyongyang	1
+D	train	leader	the prime minister of canada is	mark carney	mark carney . </s>	1.390	2.492	mark carney	1
+D	train	official_language	the official language of zambia is	english	english . </s>	1.745	2.898	english	1
+D	train	population	the population of tanzania is	67462121	africa . </s>	3.875	5.092		0
+D	train	subdivision	the province of shaoxing is	zhejiang	zhejiang . </s>	1.392	2.362	zhejiang	1
+D	train	area	the area of paramaribo is	182 square kilometres	182 square kilometres . </s>	1.291	2.087	182 square kilometres	1
+D	train	calling_code	the calling code of cuba is	53	53 . </s>	1.508	3.017	53	1
+D	train	capital	the capital of south ossetia is	tskhinvali	tskhinvali . </s>	2.334	3.084	tskhinvali	1
+D	train	continent	the continent of shenyang is	asia	asia . </s>	1.383	2.271	asia	1
+D	train	country	the country of orlando is	united states	the united states . </s>	1.846	2.820	united states	1
+D	train	currency	the currency of afghanistan is	afghani	the afghani . </s>	1.575	2.881	afghani	1
+D	train	demonym	the demonym of salvador is	portuguese : soteropolitano/a english : soteropolitan	brazil . </s>	3.147	4.606	brazil	0
+D	train	elevation	the elevation of george town is	3 metres	3 metres . </s>	1.992	3.412	3 metres	1
+D	train	government	the government of morocco is	unitary parliamentary semi-constitutional monarchy	africa . </s>	3.591	4.772	africa	0
+D	train	largest_city	the largest city of togo is	lomé	lomé . </s>	1.390	2.351	lomé	1
+D	train	leader	the vice president of azerbaijan is	mehriban aliyeva	ilham aliyev . </s>	1.604	2.650	ilham aliyev	0
+D	train	official_language	the official language of thailand is	thai	thai . </s>	1.400	2.424	thai	1
+D	train	population	the population of atlanta is	498715	498715 . </s>	1.377	2.212	498715	1
+D	train	subdivision	the region of arusha is	arusha region	arusha region . </s>	1.362	2.374	arusha region	1
+D	train	area	the area of honiara is	22 square kilometres	22 square kilometres . </s>	1.384	2.377	22 square kilometres	1
+D	train	calling_code	the calling code of eswatini is	268	268 . </s>	1.467	2.731	268	1
+D	train	capital	the capital of montenegro is	podgorica	podgorica . </s>	1.434	2.548	podgorica	1
+D	train	continent	the continent of ahvaz is	asia	asia . </s>	1.379	2.241	asia	1
+D	train	country	the country of ulsan is	south korea	south korea . </s>	1.507	2.885	south korea	1
+D	train	currency	the currency of italy is	euro	the euro . </s>	1.583	2.879	euro	1
+D	train	demonym	the demonym of sri lanka is	sri lankan	asia . </s>	3.045	3.898	asia	0
+D	train	elevation	the elevation of douala is	13 metres	13 metres . </s>	1.461	2.656	13 metres	1
+D	train	government	the government of latvia is	unitary parliamentary republic	riga . </s>	2.997	4.021	riga	0
+D	train	largest_city	the largest city of sierra leone is	freetown	freetown . </s>	2.733	3.755	freetown	1
+D	train	leader	the ccp secretary of dongguan is	liang weidong	liang weidong . </s>	1.335	2.177	liang weidong	1
+D	train	official_language	the official language of latvia is	latviana	latvian . </s>	2.376	3.896	latvian	0
+D	train	population	the population of misrata is	881000	881000 . </s>	1.382	2.289	881000	1
+D	train	subdivision	the province of ottawa is	ontario	ontario . </s>	1.432	2.538	ontario	1
+D	train	area	the area of zimbabwe is	390757 square kilometres	harare . </s>	2.943	4.015		0
+D	train	calling_code	the calling code of oman is	968	968 . </s>	1.411	2.375	968	1
+D	train	capital	the capital of ghana is	accra	accra . </s>	1.405	2.406	accra	1
+D	train	continent	the continent of bareilly is	asia	asia . </s>	1.386	2.271	asia	1
+E	test	area	the area of bulgaria is	110993.6 square kilometres	 </s>	56.859	123.622		0
+E	test	calling_code	the calling code of libya is	218	. </s>	9.583	9.198		0
+E	test	capital	the capital of são tomé and príncipe is	são tomé	located in the city . </s>	4.979	3.202		0
+E	test	continent	the continent of manaus is	south america	 </s>	41.896	92.133		0
+E	test	country	the country of kobe is	japan	 </s>	41.896	92.133		0
+E	test	currency	the currency of bulgaria is	euro	 </s>	56.859	123.622		0
+E	test	demonym	the demonym of daegu is	daeguite	 </s>	41.896	92.133		0
+E	test	elevation	the elevation of edmonton is	645 metres	. </s>	9.583	9.198		0
+E	test	government	the government of madagascar is	unitary semi-presidential republic under a military junta	. </s>	9.583	9.198		0
+E	test	largest_city	the largest city of libya is	tripoli	. </s>	9.583	9.198		0
+E	test	leader	the sovereign entity of the vatican city is	holy see	smaller . </s>	6.239	5.216	smaller	0
+E	test	official_language	the official language of ireland is	irish and english	also based in the city . </s>	4.917	3.046		0
+E	test	population	the population of kuwait city is	3405000	located in the city . </s>	6.133	4.220		0
+E	test	subdivision	the region of fez is	fez-meknes	 </s>	41.896	92.133		0
+E	test	area	the area of daegu is	1499.51 square kilometres	 </s>	41.896	92.133		0
+E	test	calling_code	the calling code of madagascar is	261	. </s>	9.583	9.198		0
+E	test	capital	the capital of belarus is	minsk	. </s>	10.131	12.161		0
+E	test	continent	the continent of zhongshan is	asia	 </s>	41.896	92.133		0
+E	test	country	the country of ekurhuleni is	south africa	 </s>	41.896	92.133		0
+E	test	currency	the currency of libya is	libyan dinar	. </s>	9.583	9.198		0
+E	test	demonym	the demonym of andorra is	andorran	 </s>	41.896	92.133		0
+E	test	elevation	the elevation of chittagong is	29 metres	 </s>	50.874	69.986		0
+E	test	government	the government of south africa is	unitary parliamentary republic with an executive presidency	the promised land . </s>	5.717	5.168	promised land	0
+E	test	largest_city	the largest city of belarus is	minsk	. </s>	10.131	12.161		0
+E	test	leader	the ccp committee secretary of zhongshan is	xue xiaofeng	 </s>	41.896	92.133		0
+E	test	official_language	the official language of andorra is	catalan	 </s>	41.896	92.133		0
+E	test	population	the population of xining is	2467965	 </s>	41.896	92.133		0
+E	test	subdivision	the state of omaha is	nebraska	 </s>	41.896	92.133		0
+E	test	area	the area of shantou is	2248.39 square kilometres	 </s>	41.896	92.133		0
+E	test	calling_code	the calling code of belarus is	375	. </s>	10.131	12.161		0
+E	test	capital	the capital of mozambique is	maputo	. </s>	9.583	9.198		0
+E	test	continent	the continent of chittagong is	asia	 </s>	50.874	69.986		0
+E	test	country	the country of yiwu is	people 's republic of china	. </s>	9.583	9.198		0
+E	test	currency	the currency of são tomé and príncipe is	dobra	located in the city . </s>	4.979	3.202		0
+E	test	demonym	the demonym of chittagong is	chittagonian	 </s>	50.874	69.986		0
+E	test	elevation	the elevation of yaren is	25 metres	. </s>	9.583	9.607		0
+E	test	government	the government of the vatican city is	unitary theocratic elective absolute monarchy	smaller . </s>	6.239	5.216	smaller	0
+E	test	largest_city	the largest city of bulgaria is	sofia	 </s>	56.859	123.622		0
+E	test	leader	the chairperson of the national assembly is	mihaela dotsova	 </s>	59.851	215.198		0
+E	test	official_language	the official language of the vatican city is	italian	smaller . </s>	6.239	5.216	smaller	0
+E	train	area	the area of port of spain is	12 square kilometres	the capital and largest city . </s>	6.795	4.090		0
+E	train	calling_code	the calling code of slovakia is	421	421 . </s>	3.941	2.364	421	1
+E	train	capital	the capital of sri lanka is	sri jayawardenepura kotte	sri lanka . </s>	6.442	4.399	sri lanka	0
+E	train	continent	the continent of vanuatu is	oceania	oceania . </s>	3.764	2.273	oceania	1
+E	train	country	the country of libreville is	gabon	gabon . </s>	4.299	2.586	gabon	1
+E	train	currency	the currency of latvia is	euro	riga . </s>	5.958	4.021	riga	0
+E	train	demonym	the demonym of malta is	maltese	maltese . </s>	5.063	3.047	maltese	1
+E	train	elevation	the elevation of stockholm is	28 metres	28 metres . </s>	4.415	2.642	28 metres	1
+E	train	government	the government of serbia is	unitary parliamentary republic	belgrade . </s>	5.623	3.799	belgrade	0
+E	train	largest_city	the largest city of brazil is	são paulo	são paulo . </s>	4.559	2.742	são paulo	1
+E	train	leader	the deputy prime minister of qatar is	saoud bin abdulrahman	doha . </s>	5.935	3.976	doha	0
+E	train	official_language	the official language of ivory coast is	french	. </s>	10.394	15.591		0
+E	train	population	the population of liberia is	5437249	. </s>	10.394	14.117		0
+E	train	subdivision	the state of perth is	wa	wa . </s>	4.093	2.452	wa	1
+E	train	area	the area of denmark is	42926 square kilometres	copenhagen . </s>	5.465	3.711		0
+E	train	calling_code	the calling code of suriname is	597	597 . </s>	4.087	2.434	597	1
+E	train	capital	the capital of the gambia is	banjul	. </s>	10.394	15.591		0
+E	train	continent	the continent of vijayawada is	asia	asia . </s>	3.443	2.150	asia	1
+E	train	country	the country of abuja is	nigeria	nigeria . </s>	4.010	2.459	nigeria	1
+E	train	currency	the currency of honduras is	lempira	. </s>	8.564	9.103		0
+E	train	demonym	the demonym of guyana is	guyanese	guyanese . </s>	4.304	2.541	guyanese	1
+E	train	elevation	the elevation of valletta is	56 metres	europe . </s>	5.352	3.713		0
+E	train	government	the government of turkey is	unitary presidential republic	a unitary presidential republic . </s>	4.965	2.780	unitary presidential republic	1
+E	train	largest_city	the largest city of north korea is	pyongyang	the country . </s>	7.374	4.995		0
+E	train	leader	the prime minister of canada is	mark carney	mark carney . </s>	4.191	2.492	mark carney	1
+E	train	official_language	the official language of zambia is	english	english . </s>	4.769	2.898	english	1
+E	train	population	the population of tanzania is	67462121	. </s>	10.394	14.117		0
+E	train	subdivision	the province of shaoxing is	zhejiang	zhejiang . </s>	3.846	2.362	zhejiang	1
+E	train	area	the area of paramaribo is	182 square kilometres	182 square kilometres . </s>	3.332	2.087	182 square kilometres	1
+E	train	calling_code	the calling code of cuba is	53	53 . </s>	5.217	3.017	53	1
+E	train	capital	the capital of south ossetia is	tskhinvali	tskhinvali . </s>	5.193	3.084	tskhinvali	1
+E	train	continent	the continent of shenyang is	asia	asia . </s>	3.720	2.271	asia	1
+E	train	country	the country of orlando is	united states	the united states . </s>	4.876	2.820	united states	1
+E	train	currency	the currency of afghanistan is	afghani	. </s>	10.394	14.117		0
+E	train	demonym	the demonym of salvador is	portuguese : soteropolitano/a english : soteropolitan	portuguese . </s>	6.349	4.040	portuguese	0
+E	train	elevation	the elevation of george town is	3 metres	the capital of the . </s>	7.922	7.778		0
+E	train	government	the government of morocco is	unitary parliamentary semi-constitutional monarchy	 </s>	59.851	166.449		0
+E	train	largest_city	the largest city of togo is	lomé	lomé . </s>	3.927	2.351	lomé	1
+E	train	leader	the vice president of azerbaijan is	mehriban aliyeva	baku . </s>	6.546	4.375	baku	0
+E	train	official_language	the official language of thailand is	thai	thai . </s>	4.093	2.424	thai	1
+E	train	population	the population of atlanta is	498715	498715 . </s>	3.630	2.212	498715	1
+E	train	subdivision	the region of arusha is	arusha region	arusha region . </s>	3.897	2.374	arusha region	1
+E	train	area	the area of honiara is	22 square kilometres	22 square kilometres . </s>	3.899	2.377	22 square kilometres	1
+E	train	calling_code	the calling code of eswatini is	268	268 . </s>	4.653	2.731	268	1
+E	train	capital	the capital of montenegro is	podgorica	podgorica . </s>	4.310	2.548	podgorica	1
+E	train	continent	the continent of ahvaz is	asia	asia . </s>	3.648	2.241	asia	1
+E	train	country	the country of ulsan is	south korea	asia . </s>	5.225	3.641	asia	0
+E	train	currency	the currency of italy is	euro	rome . </s>	5.606	3.790	rome	0
+E	train	demonym	the demonym of sri lanka is	sri lankan	sri lanka . </s>	6.442	4.399	sri lanka	0
+E	train	elevation	the elevation of douala is	13 metres	13 metres . </s>	4.443	2.656	13 metres	1
+E	train	government	the government of latvia is	unitary parliamentary republic	riga . </s>	5.958	4.021	riga	0
+E	train	largest_city	the largest city of sierra leone is	freetown	freetown . </s>	6.545	3.755	freetown	1
+E	train	leader	the ccp secretary of dongguan is	liang weidong	asia . </s>	5.308	3.702	asia	0
+E	train	official_language	the official language of latvia is	latviana	riga . </s>	5.958	3.971	riga	0
+E	train	population	the population of misrata is	881000	881000 . </s>	3.747	2.289	881000	1
+E	train	subdivision	the province of ottawa is	ontario	ontario . </s>	4.249	2.538	ontario	1
+E	train	area	the area of zimbabwe is	390757 square kilometres	harare . </s>	5.948	4.015		0
+E	train	calling_code	the calling code of oman is	968	968 . </s>	3.976	2.375	968	1
+E	train	capital	the capital of ghana is	accra	accra . </s>	4.066	2.406	accra	1
+E	train	continent	the continent of bareilly is	asia	asia . </s>	3.721	2.271	asia	1

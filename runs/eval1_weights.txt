@@ -1,0 +1,130 @@
+model loaded in 17s
+
+dev: 15,034 sentences, 358,135 predicted tokens (collected in 2s)
+
+## Dev perplexity per weight setting
+
+| Setting | Dev perplexity |
+| :- | -: |
+| A. context-dependent EM (Milestone 2 final, chosen) | 145.33 |
+| B. one global EM vector (renormalised) | 157.56 |
+| C. uniform 0.2 each (renormalised) | 153.72 |
+| D. high orders first: l1..l5 = .05 .10 .15 .30 .40 | 168.87 |
+| E. low orders first:  l1..l5 = .40 .30 .15 .10 .05 | 165.39 |
+| (B without renormalising, as reported in Milestone 2) | 166.93 |
+
+## Continuations per weight setting (beam search, width 5, max 12 tokens)
+
+100 prefixes: 40 held-out (test split), 60 training facts
+
+  A. context-dependent EM (Milestone 2 final, chosen): 32s
+  B. one global EM vector (renormalised): 34s
+  C. uniform 0.2 each (renormalised): 24s
+  D. high orders first: l1..l5 = .05 .10 .15 .30 .40: 22s
+  E. low orders first:  l1..l5 = .40 .30 .15 .10 .05: 35s
+wrote runs\eval1_weights_rows.tsv (500 rows)
+
+| Setting | Dev PPL | Train facts: answer correct | Held-out: answer correct | Typed answer extracted | Generic continuation* | Median cont. PPL (own model) |
+| :- | -: | -: | -: | -: | -: | -: |
+| A. context-dependent EM (Milestone 2 final, chosen) | 145.33 | 37/60 | 0/40 | 61/100 | 43/100 | 3.75 |
+| B. one global EM vector (renormalised) | 157.56 | 13/60 | 0/40 | 33/100 | 63/100 | 5.89 |
+| C. uniform 0.2 each (renormalised) | 153.72 | 42/60 | 0/40 | 64/100 | 40/100 | 2.66 |
+| D. high orders first: l1..l5 = .05 .10 .15 .30 .40 | 168.87 | 44/60 | 0/40 | 67/100 | 39/100 | 1.78 |
+| E. low orders first:  l1..l5 = .40 .30 .15 .10 .05 | 165.39 | 35/60 | 0/40 | 51/100 | 54/100 | 6.19 |
+
+* produced (by any setting) for >= 3 different prefixes
+
+Most frequent continuations per setting:
+  A: a city in the united states . </s> x15; asia . </s> x7; a combined opera and ballet . </s> x3; based in tripoli . </s> x3
+  B: the city . </s> x26; located in the city . </s> x9; home to the city . </s> x7; one of the city . </s> x7
+  C: . </s> x16; asia . </s> x6; a combined opera and ballet . </s> x3; based in tripoli . </s> x3
+  D: located in the city . </s> x13; asia . </s> x6; africa . </s> x4; a combined jurisdiction agency . </s> x3
+  E:  </s> x21; . </s> x18; asia . </s> x6; located in the city . </s> x3
+
+Examples (training-fact prefixes), one column per setting:
+  the area of port of spain is  [gold: 12 square kilometres]
+     A: the capital and largest city . </s>  (PPL 4.09)
+     B: one of the city . </s>  (PPL 5.86)
+     C: a city in the united states . </s>  (PPL 3.83)
+     D: one noted place for this . </s>  (PPL 2.08)
+     E: the capital and largest city . </s>  (PPL 6.79)
+  the calling code of slovakia is  [gold: 421]
+     A: 421 . </s>  (PPL 2.36)  OK
+     B: the city . </s>  (PPL 7.12)
+     C: 421 . </s>  (PPL 2.02)  OK
+     D: 421 . </s>  (PPL 1.40)  OK
+     E: 421 . </s>  (PPL 3.94)  OK
+  the capital of sri lanka is  [gold: sri jayawardenepura kotte]
+     A: asia . </s>  (PPL 3.90)
+     B: sri lanka . </s>  (PPL 5.65)
+     C: asia . </s>  (PPL 4.00)
+     D: asia . </s>  (PPL 3.04)
+     E: sri lanka . </s>  (PPL 6.44)
+  the continent of vanuatu is  [gold: oceania]
+     A: oceania . </s>  (PPL 2.27)  OK
+     B: the vatu . </s>  (PPL 4.93)
+     C: oceania . </s>  (PPL 1.98)  OK
+     D: oceania . </s>  (PPL 1.40)  OK
+     E: oceania . </s>  (PPL 3.76)  OK
+  the country of libreville is  [gold: gabon]
+     A: gabon . </s>  (PPL 2.59)  OK
+     B: gabon . </s>  (PPL 6.21)  OK
+     C: gabon . </s>  (PPL 2.12)  OK
+     D: gabon . </s>  (PPL 1.43)  OK
+     E: gabon . </s>  (PPL 4.30)  OK
+  the currency of latvia is  [gold: euro]
+     A: riga . </s>  (PPL 4.02)
+     B: riga . </s>  (PPL 5.57)
+     C: the euro . </s>  (PPL 2.52)  OK
+     D: the euro . </s>  (PPL 1.69)  OK
+     E: riga . </s>  (PPL 5.96)
+  the demonym of malta is  [gold: maltese]
+     A: maltese . </s>  (PPL 3.05)  OK
+     B: maltese . </s>  (PPL 7.01)  OK
+     C: maltese . </s>  (PPL 2.55)  OK
+     D: maltese . </s>  (PPL 1.76)  OK
+     E: maltese . </s>  (PPL 5.06)  OK
+  the elevation of stockholm is  [gold: 28 metres]
+     A: 28 metres . </s>  (PPL 2.64)  OK
+     B: the city . </s>  (PPL 6.91)
+     C: 28 metres . </s>  (PPL 2.18)  OK
+     D: 28 metres . </s>  (PPL 1.45)  OK
+     E: 28 metres . </s>  (PPL 4.42)  OK
+  the government of serbia is  [gold: unitary parliamentary republic]
+     A: belgrade . </s>  (PPL 3.80)
+     B: belgrade . </s>  (PPL 5.47)
+     C: belgrade . </s>  (PPL 3.53)
+     D: belgrade . </s>  (PPL 2.78)
+     E: belgrade . </s>  (PPL 5.62)
+  the largest city of brazil is  [gold: são paulo]
+     A: são paulo . </s>  (PPL 2.74)  OK
+     B: the city . </s>  (PPL 6.74)
+     C: são paulo . </s>  (PPL 2.30)  OK
+     D: são paulo . </s>  (PPL 1.53)  OK
+     E: são paulo . </s>  (PPL 4.56)  OK
+  the deputy prime minister of qatar is  [gold: saoud bin abdulrahman]
+     A: doha . </s>  (PPL 3.98)
+     B: doha . </s>  (PPL 5.76)
+     C: doha . </s>  (PPL 3.72)
+     D: mohammed bin abdulrahman . </s>  (PPL 1.69)
+     E: doha . </s>  (PPL 5.93)
+  the official language of ivory coast is  [gold: french]
+     A: africa . </s>  (PPL 4.28)
+     B: home to the city . </s>  (PPL 6.54)
+     C: africa . </s>  (PPL 4.19)
+     D: africa . </s>  (PPL 3.04)
+     E: . </s>  (PPL 10.39)
+  the population of liberia is  [gold: 5437249]
+     A: monrovia . </s>  (PPL 3.81)
+     B: monrovia . </s>  (PPL 5.27)
+     C: monrovia . </s>  (PPL 3.59)
+     D: monrovia . </s>  (PPL 2.87)
+     E: . </s>  (PPL 10.39)
+  the state of perth is  [gold: wa]
+     A: wa . </s>  (PPL 2.45)  OK
+     B: australia . </s>  (PPL 5.99)
+     C: wa . </s>  (PPL 2.03)  OK
+     D: wa . </s>  (PPL 1.40)  OK
+     E: wa . </s>  (PPL 4.09)  OK
+
+total time 169s

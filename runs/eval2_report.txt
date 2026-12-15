@@ -1,0 +1,330 @@
+Gold set: 202 questions, 168 whose answer is in the corpus (112 training-split entities, 56 held-out), 34 that should be declined (16.8%). Tuning set: 50 other questions.
+gold.csv sha256 b4097b208c9fa6b9
+Matching: normalize_answer() (lowercase, NFC, tokenised like the corpus, punctuation and articles dropped, thousands separators removed, unit spellings unified), then exact equality of the token sequences.
+
+## 1. Confidence threshold chosen on the tuning set (accuracy, sweep values)
+
+  gen1 sample: threshold -1.42 (tuning accuracy 0.220, P 0.750, R 0.073)
+  gen2 best-of-20: threshold -1.80 (tuning accuracy 0.400, P 0.812, R 0.325)
+  gen3 beam k=3: threshold -2.00 (tuning accuracy 0.520, P 0.581, R 0.621)
+
+## 2. Overall, at the threshold chosen on the tuning set
+
+| System | Threshold | P | R | Acc | TP | FP | FN | TN | Mean s / question |
+| :- | -: | -: | -: | -: | -: | -: | -: | -: | -: |
+| Baseline: most common answer per type | - | 0.092 | 1.000 | 0.119 | 18 | 178 | 0 | 6 | 0 |
+| gen1 sample | -1.42 | 0.250 | 0.006 | 0.173 | 1 | 3 | 164 | 34 | 0.1 |
+| gen2 best-of-20 | -1.80 | 0.644 | 0.255 | 0.347 | 38 | 21 | 111 | 32 | 1.6 |
+| gen3 beam k=3 | -2.00 | 0.598 | 0.462 | 0.446 | 61 | 41 | 71 | 29 | 0.5 |
+
+Baseline answers (most common training-fact answer per type): area: 12 square kilometres (3); calling_code: 1 (13); capital: jerusalem (2); continent: asia (342); country: people 's republic of china (76); currency: euro (21); demonym: congolese (2); elevation: 10 metres (11); government: unitary presidential republic (36); largest_city: sukhumi (1); leader: charles iii (9); official_language: english (21); population: 1200000 (3); subdivision: jiangsu (15)
+
+## 3. Threshold sweep (precision vs recall), every generator
+
+| System | Threshold | P | R | Acc | TP | FP | FN | TN | Answered |
+| :- | -: | -: | -: | -: | -: | -: | -: | -: | -: |
+| gen1 sample | -1.00 | 0.000 | 0.000 | 0.168 | 0 | 1 | 167 | 34 | 1 |
+| gen1 sample | -1.20 | 0.000 | 0.000 | 0.168 | 0 | 1 | 167 | 34 | 1 |
+| gen1 sample | -1.42 | 0.250 | 0.006 | 0.173 | 1 | 3 | 164 | 34 | 4 |
+| gen1 sample | -1.60 | 0.167 | 0.006 | 0.173 | 1 | 5 | 162 | 34 | 6 |
+| gen1 sample | -1.80 | 0.143 | 0.006 | 0.173 | 1 | 6 | 161 | 34 | 7 |
+| gen1 sample | -2.00 | 0.167 | 0.013 | 0.178 | 2 | 10 | 156 | 34 | 12 |
+| gen1 sample | none (-inf) | 0.020 | 0.026 | 0.144 | 2 | 97 | 76 | 27 | 99 |
+| gen2 best-of-20 | -1.00 | 0.600 | 0.018 | 0.183 | 3 | 2 | 163 | 34 | 5 |
+| gen2 best-of-20 | -1.20 | 0.762 | 0.098 | 0.248 | 16 | 5 | 147 | 34 | 21 |
+| gen2 best-of-20 | -1.42 | 0.846 | 0.204 | 0.332 | 33 | 6 | 129 | 34 | 39 |
+| gen2 best-of-20 | -1.60 | 0.731 | 0.245 | 0.351 | 38 | 14 | 117 | 33 | 52 |
+| gen2 best-of-20 | -1.80 | 0.644 | 0.255 | 0.347 | 38 | 21 | 111 | 32 | 59 |
+| gen2 best-of-20 | -2.00 | 0.559 | 0.266 | 0.332 | 38 | 30 | 105 | 29 | 68 |
+| gen2 best-of-20 | none (-inf) | 0.285 | 0.547 | 0.322 | 41 | 103 | 34 | 24 | 144 |
+| gen3 beam k=3 | -1.00 | 1.000 | 0.024 | 0.188 | 4 | 0 | 164 | 34 | 4 |
+| gen3 beam k=3 | -1.20 | 0.960 | 0.144 | 0.287 | 24 | 1 | 143 | 34 | 25 |
+| gen3 beam k=3 | -1.42 | 0.869 | 0.331 | 0.431 | 53 | 8 | 107 | 34 | 61 |
+| gen3 beam k=3 | -1.60 | 0.803 | 0.396 | 0.465 | 61 | 15 | 93 | 33 | 76 |
+| gen3 beam k=3 | -1.80 | 0.741 | 0.423 | 0.465 | 63 | 22 | 86 | 31 | 85 |
+| gen3 beam k=3 | -2.00 | 0.598 | 0.462 | 0.446 | 61 | 41 | 71 | 29 | 102 |
+| gen3 beam k=3 | none (-inf) | 0.566 | 0.472 | 0.441 | 60 | 46 | 67 | 29 | 106 |
+
+## 4. By question type, every system at its chosen threshold
+
+| question type | n | Baseline P / R / Acc | gen1 sample P / R / Acc | gen2 best-of-20 P / R / Acc | gen3 beam k=3 P / R / Acc |
+| :- | -: | :-: | :-: | :-: | :-: |
+| area | 14 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.14 | 1.00 / 0.17 / 0.29 | 1.00 / 0.25 / 0.36 |
+| calling_code | 12 | 0.08 / 1.00 / 0.08 | 0.00 / 0.00 / 0.00 | 1.00 / 0.25 / 0.25 | 1.00 / 0.42 / 0.42 |
+| capital | 16 | 0.00 / 0.00 / 0.00 | 0.50 / 0.09 / 0.31 | 0.67 / 0.60 / 0.56 | 0.80 / 0.73 / 0.69 |
+| continent | 13 | 0.54 / 1.00 / 0.54 | 0.00 / 0.00 / 0.08 | 0.83 / 0.45 / 0.46 | 0.89 / 0.73 / 0.69 |
+| country | 13 | 0.15 / 1.00 / 0.15 | 0.00 / 0.00 / 0.08 | 0.43 / 0.38 / 0.31 | 0.40 / 0.57 / 0.31 |
+| currency | 13 | 0.31 / 1.00 / 0.31 | 0.00 / 0.00 / 0.08 | 0.00 / 0.00 / 0.08 | 0.56 / 0.62 / 0.46 |
+| demonym | 13 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.08 | 0.33 / 0.10 / 0.15 | 0.40 / 0.22 / 0.23 |
+| elevation | 15 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.20 | 1.00 / 0.42 / 0.53 | 1.00 / 0.50 / 0.60 |
+| government | 12 | 0.17 / 1.00 / 0.17 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.00 |
+| largest_city | 13 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.08 | 0.50 / 0.18 / 0.15 | 0.71 / 0.45 / 0.38 |
+| leader | 18 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.33 | 0.25 / 0.11 / 0.39 | 0.25 / 0.29 / 0.39 |
+| none | 6 | 0.00 / 0.00 / 1.00 | 0.00 / 0.00 / 1.00 | 0.00 / 0.00 / 1.00 | 0.00 / 0.00 / 1.00 |
+| official_language | 14 | 0.14 / 1.00 / 0.14 | 0.00 / 0.00 / 0.14 | 0.75 / 0.27 / 0.36 | 0.45 / 0.83 / 0.50 |
+| population | 17 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.29 | 1.00 / 0.17 / 0.41 | 1.00 / 0.17 / 0.41 |
+| subdivision | 13 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.08 | 1.00 / 0.42 / 0.46 | 0.86 / 0.50 / 0.46 |
+
+## 4. By entity split, every system at its chosen threshold
+
+| entity split | n | Baseline P / R / Acc | gen1 sample P / R / Acc | gen2 best-of-20 P / R / Acc | gen3 beam k=3 P / R / Acc |
+| :- | -: | :-: | :-: | :-: | :-: |
+| heldout | 56 | 0.09 / 1.00 / 0.09 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.00 | 0.00 / 0.00 / 0.00 |
+| none | 28 | 0.00 / 0.00 / 0.21 | 0.00 / 0.00 / 1.00 | 0.00 / 0.00 / 1.00 | 0.00 / 0.00 / 1.00 |
+| train | 118 | 0.11 / 1.00 / 0.11 | 0.33 / 0.01 / 0.06 | 0.67 / 0.40 / 0.36 | 0.69 / 0.68 / 0.53 |
+
+(n includes the questions that should be declined; P = 0 when nothing was answered.)
+
+TP/FP/FN/TN by entity split, gen1 sample (threshold -1.42):
+  heldout  0.000 | 0.000 | 0.000 | 0 | 1 | 55 | 0
+  none     0.000 | 0.000 | 1.000 | 0 | 0 | 0 | 28
+  train    0.333 | 0.009 | 0.059 | 1 | 2 | 109 | 6
+
+TP/FP/FN/TN by entity split, gen2 best-of-20 (threshold -1.80):
+  heldout  0.000 | 0.000 | 0.000 | 0 | 2 | 54 | 0
+  none     0.000 | 0.000 | 1.000 | 0 | 0 | 0 | 28
+  train    0.667 | 0.400 | 0.356 | 38 | 19 | 57 | 4
+
+TP/FP/FN/TN by entity split, gen3 beam k=3 (threshold -2.00):
+  heldout  0.000 | 0.000 | 0.000 | 0 | 14 | 42 | 0
+  none     0.000 | 0.000 | 1.000 | 0 | 0 | 0 | 28
+  train    0.693 | 0.678 | 0.525 | 61 | 27 | 29 | 1
+
+## 5. Which rules do the work (gen3 beam k=3, threshold -2.00)
+
+Matched = questions on which the rule fired (first matching rule); answered = it gave an answer; correct = TP; precision = correct / answered.
+
+| Rule | Field | Matched | Of which answerable | Field = gold type | Answered | Correct | Precision |
+| :- | :- | -: | -: | -: | -: | -: | -: |
+| capital_of | capital | 10 | 6 | 10 | 5 | 4 | 0.80 |
+| largest_city_of | largest_city | 7 | 6 | 7 | 5 | 4 | 0.80 |
+| continent_in | continent | 7 | 6 | 7 | 5 | 4 | 0.80 |
+| subdivision_in | subdivision | 7 | 6 | 7 | 5 | 4 | 0.80 |
+| country_in | country | 7 | 6 | 7 | 7 | 4 | 0.57 |
+| elevation_howhigh | elevation | 7 | 6 | 7 | 3 | 3 | 1.00 |
+| currency_used_in | currency | 6 | 6 | 6 | 4 | 3 | 0.75 |
+| leader_title | leader | 14 | 8 | 14 | 7 | 2 | 0.29 |
+| language_spoken | official_language | 7 | 6 | 7 | 6 | 2 | 0.33 |
+| calling_code_of | calling_code | 6 | 6 | 6 | 2 | 2 | 1.00 |
+| generic_of | generic | 5 | 5 | 5 | 3 | 2 | 0.67 |
+| language_of | official_language | 4 | 3 | 4 | 3 | 2 | 0.67 |
+| elevation_poss | elevation | 3 | 3 | 3 | 2 | 2 | 1.00 |
+| calling_code_dial | calling_code | 3 | 3 | 3 | 2 | 2 | 1.00 |
+| continent_of | continent | 3 | 3 | 3 | 2 | 2 | 1.00 |
+| continent_on | continent | 3 | 3 | 3 | 2 | 2 | 1.00 |
+| subdivision_of | subdivision | 3 | 3 | 3 | 2 | 2 | 1.00 |
+| capital_poss | capital | 2 | 2 | 2 | 2 | 2 | 1.00 |
+| population_of | population | 7 | 3 | 7 | 1 | 1 | 1.00 |
+| demonym_called | demonym | 7 | 6 | 7 | 3 | 1 | 0.33 |
+| demonym_of | demonym | 6 | 6 | 6 | 2 | 1 | 0.50 |
+| area_of | area | 5 | 3 | 5 | 1 | 1 | 1.00 |
+| elevation_of | elevation | 5 | 3 | 5 | 1 | 1 | 1.00 |
+| currency_does_use | currency | 4 | 3 | 4 | 2 | 1 | 0.50 |
+| population_howmany | population | 4 | 3 | 4 | 1 | 1 | 1.00 |
+| largest_city_poss | largest_city | 3 | 3 | 3 | 2 | 1 | 0.50 |
+| language_speak | official_language | 3 | 3 | 3 | 2 | 1 | 0.50 |
+| currency_of | currency | 3 | 3 | 3 | 3 | 1 | 0.33 |
+| area_km | area | 3 | 3 | 3 | 1 | 1 | 1.00 |
+| calling_code_poss | calling_code | 3 | 3 | 3 | 1 | 1 | 1.00 |
+| capital_where | capital | 2 | 2 | 2 | 1 | 1 | 1.00 |
+| (no rule matched) | - | 15 | 9 | 0 | 0 | 0 | - |
+| area_howbig | area | 3 | 3 | 3 | 0 | 0 | - |
+| leader_poss | leader | 3 | 3 | 3 | 1 | 0 | 0.00 |
+| government_type | government | 3 | 3 | 3 | 2 | 0 | 0.00 |
+| government_of | government | 3 | 3 | 3 | 3 | 0 | 0.00 |
+| government_how | government | 3 | 3 | 3 | 3 | 0 | 0.00 |
+| country_where | country | 3 | 3 | 3 | 3 | 0 | 0.00 |
+| generic_poss | generic | 3 | 3 | 3 | 2 | 0 | 0.00 |
+| population_howmany2 | population | 2 | 2 | 2 | 0 | 0 | - |
+| population_poss | population | 2 | 2 | 2 | 0 | 0 | - |
+| population_populous | population | 2 | 2 | 2 | 0 | 0 | - |
+| leader_generic | leader | 1 | 1 | 1 | 0 | 0 | - |
+| greeting | greeting | 0 | 0 | 0 | 0 | 0 | - |
+| goodbye | goodbye | 0 | 0 | 0 | 0 | 0 | - |
+| thanks | thanks | 0 | 0 | 0 | 0 | 0 | - |
+| help | help | 0 | 0 | 0 | 0 | 0 | - |
+| followup_field | followup_field | 0 | 0 | 0 | 0 | 0 | - |
+| followup_entity | followup_entity | 0 | 0 | 0 | 0 | 0 | - |
+| area_poss | area | 0 | 0 | 0 | 0 | 0 | - |
+| subdivision_generic | subdivision | 0 | 0 | 0 | 0 | 0 | - |
+| country_of | country | 0 | 0 | 0 | 0 | 0 | - |
+| country_inwhich | country | 0 | 0 | 0 | 0 | 0 | - |
+
+Rules that never fired (10 of 52): greeting, goodbye, thanks, help, followup_field, followup_entity, area_poss, subdivision_generic, country_of, country_inwhich
+The top 19 rules account for 49 of 61 correct answers (>= 80%).
+
+Phrasings vs rules (which phrasing landed on which rule):
+  area              How big is {E}?                                  -> area_howbig x3
+  area              How many square kilometres is {E}?               -> area_km x3
+  area              What is the area of {E}?                         -> area_of x3
+  area              What's the total area of {E}?                    -> generic_of x3
+  calling_code      What is the calling code of {E}?                 -> calling_code_of x3
+  calling_code      What is the international dialling code for {E}? -> calling_code_of x3
+  calling_code      What number do I dial to call {E}?               -> calling_code_dial x3
+  calling_code      What's {E}'s phone code?                         -> calling_code_poss x3
+  capital           Name the capital of {E}.                         -> capital_where x2
+  capital           Tell me the capital city of {E}.                 -> generic_of x2
+  capital           What is the capital of {E}?                      -> capital_of x3
+  capital           What's {E}'s capital?                            -> capital_poss x2
+  capital           Which city is the capital of {E}?                -> capital_of x3
+  continent         On which continent is {E}?                       -> continent_on x3
+  continent         What continent is {E} in?                        -> continent_in x3
+  continent         What is the continent of {E}?                    -> continent_of x3
+  continent         Which continent is {E} located on?               -> continent_in x3
+  country           In which country is {E}?                         -> (none) x3
+  country           What country is {E} in?                          -> country_in x3
+  country           Where is {E}?                                    -> country_where x3
+  country           Which country is {E} located in?                 -> country_in x3
+  currency          What currency does {E} use?                      -> currency_does_use x3
+  currency          What is the currency of {E}?                     -> currency_of x3
+  currency          What money is used in {E}?                       -> currency_used_in x3
+  currency          Which currency do they use in {E}?               -> currency_used_in x3
+  demonym           What are people from {E} called?                 -> demonym_called x3
+  demonym           What do you call someone from {E}?               -> demonym_called x3
+  demonym           What is the demonym for people from {E}?         -> demonym_of x3
+  demonym           What is the demonym of {E}?                      -> demonym_of x3
+  elevation         How far above sea level is {E}?                  -> elevation_howhigh x3
+  elevation         How high is {E} above sea level?                 -> elevation_howhigh x3
+  elevation         What is the elevation of {E}?                    -> elevation_of x3
+  elevation         What's {E}'s altitude?                           -> elevation_poss x3
+  government        How is {E} governed?                             -> government_how x3
+  government        What is the government of {E}?                   -> government_of x3
+  government        What is {E}'s form of government?                -> generic_poss x3
+  government        What type of government does {E} have?           -> government_type x3
+  largest_city      What is the largest city in {E}?                 -> largest_city_of x3
+  largest_city      What's {E}'s largest city?                       -> largest_city_poss x3
+  largest_city      Which city in {E} has the most people?           -> (none) x3
+  largest_city      Which is the biggest city of {E}?                -> largest_city_of x3
+  leader            Who is the current {X} of {E}?                   -> leader_title x3
+  leader            Who is the {X} of {E}?                           -> leader_title x5
+  leader            Who leads {E}?                                   -> leader_generic x1
+  leader            Who's {E}'s {X}?                                 -> leader_poss x3
+  official_language What is the official language of {E}?            -> language_of x3
+  official_language What language do people speak in {E}?            -> language_speak x3
+  official_language What language is spoken in {E}?                  -> language_spoken x3
+  official_language Which languages are official in {E}?             -> language_spoken x3
+  population        How many inhabitants does {E} have?              -> population_howmany2 x2
+  population        How many people live in {E}?                     -> population_howmany x3
+  population        How populous is {E}?                             -> population_populous x2
+  population        What is the population of {E}?                   -> population_of x3
+  population        What's {E}'s population?                         -> population_poss x2
+  subdivision       In which {X} is {E}?                             -> (none) x3
+  subdivision       What is the {X} of {E}?                          -> subdivision_of x3
+  subdivision       What {X} is {E} in?                              -> subdivision_in x3
+  subdivision       Which {X} is {E} located in?                     -> subdivision_in x3
+
+Prefixes the best rules produce, next to the Milestone 1 fact sentence:
+  [continent_in] What continent is Warsaw in?  (TP)
+      prefix:  the continent of warsaw is | europe . </s>
+      M1 fact: the continent of warsaw is europe .
+  [subdivision_in] What province is Jiaxing in?  (TP)
+      prefix:  the province of jiaxing is | zhejiang . </s>
+      M1 fact: the province of jiaxing is zhejiang .
+  [subdivision_in] Which state is Sokoto located in?  (TP)
+      prefix:  the state of sokoto is | sokoto state . </s>
+      M1 fact: the state of sokoto is sokoto state .
+  [country_in] Which country is Daegu located in?  (FP)
+      prefix:  daegu is a city in | india . </s>
+      M1 fact: the country of daegu is south korea .
+  [capital_of] What is the capital of São Tomé and Príncipe?  (FN)
+      prefix:  the capital of são tomé and príncipe is | located in the city . </s>
+      M1 fact: the capital of são tomé and príncipe is são tomé .
+  [country_in] Which country is Dunedin located in?  (TP)
+      prefix:  the country of dunedin is | new zealand . </s>
+      M1 fact: the country of dunedin is new zealand .
+  [subdivision_in] What state is Puebla in?  (TP)
+      prefix:  the state of puebla is | puebla . </s>
+      M1 fact: the state of puebla is puebla .
+  [capital_of] Which city is the capital of Lebanon?  (TP)
+      prefix:  the capital of lebanon is | beirut . </s>
+      M1 fact: the capital of lebanon is beirut .
+  [country_in] What country is Corpus Christi in?  (TP)
+      prefix:  the country of corpus christi is | the united states . </s>
+      M1 fact: the country of corpus christi is the united states .
+  [largest_city_of] What is the largest city in Libya?  (FN)
+      prefix:  the largest city of libya is | based in tripoli . </s>
+      M1 fact: the largest city of libya is tripoli .
+  [continent_in] What continent is Shantou in?  (FN)
+      prefix:  the continent of shantou is | a city in the united states . </s>
+      M1 fact: the continent of shantou is asia .
+  [continent_in] Which continent is Yibin located on?  (TP)
+      prefix:  the continent of yibin is | asia . </s>
+      M1 fact: the continent of yibin is asia .
+  [largest_city_of] What is the largest city in Greece?  (TP)
+      prefix:  the largest city of greece is | athens . </s>
+      M1 fact: the largest city of greece is athens .
+  [largest_city_of] Which is the biggest city of Comoros?  (TP)
+      prefix:  the largest city of the comoros is | moroni . </s>
+      M1 fact: the largest city of the comoros is moroni .
+  [capital_of] What is the capital of Switzerland?  (TP)
+      prefix:  the capital of switzerland is | bern . </s>
+      M1 fact: the capital of switzerland is bern .
+
+## 6. Error analysis: every wrong answer (FP) and false abstention (FN), gen3 beam k=3, threshold -2.00
+
+| Category | FP | FN | Total |
+| :- | -: | -: | -: |
+| no rule matched (or the rule that fired asks for another field) | 0 | 9 | 9 |
+| a rule matched but the prefix never occurs in the training data | 21 | 44 | 65 |
+| the prefix occurs but the generator drifted into a generic continuation | 8 | 17 | 25 |
+| right kind of thing for the wrong entity | 1 | 0 | 1 |
+| the continuation contained the right answer but extraction or normalisation lost it | 9 | 1 | 10 |
+| the gold answer itself was ambiguous | 2 | 0 | 2 |
+| (extra) the right answer was found but its confidence was below the threshold | 0 | 0 | 0 |
+| total | 41 | 71 | 112 |
+
+Examples (up to 4 per category; the first is the one quoted in the report):
+
+  no rule matched (or the rule that fired asks for another field):
+    FN q002 [train] Which city in Cook Islands has the most people?  gold: avarua
+        rule - -> field -, outcome no_rule; prefix: - | -  -> answer: (abstain)  conf -
+    FN q005 [heldout] In which country is City of Ekurhuleni Metropolitan Municipality?  gold: south africa
+        rule - -> field -, outcome no_rule; prefix: - | -  -> answer: (abstain)  conf -
+    FN q031 [heldout] Which city in Andorra has the most people?  gold: andorra la vella
+        rule - -> field -, outcome no_rule; prefix: - | -  -> answer: (abstain)  conf -
+    FN q039 [train] In which country is Newark?  gold: united states
+        rule - -> field -, outcome no_rule; prefix: - | -  -> answer: (abstain)  conf -
+
+  a rule matched but the prefix never occurs in the training data:
+    FP q001 [train] What is Montenegro's form of government?  gold: unitary parliamentary republic
+        rule generic_poss -> field government, outcome low_confidence; prefix: the government of what is montenegro is | a member of the united nations , the commonwealth of nations , ...  -> answer: member  conf -1.94
+    FP q006 [train] Who's Ghana's speaker?  gold: alban bagbin
+        rule leader_poss -> field leader, outcome low_confidence; prefix: the speaker of ghana is | the cedi . </s>  -> answer: cedi  conf -1.46
+    FN q007 [heldout] On which continent is Lanzhou?  gold: asia
+        rule continent_on -> field continent, outcome no_typed_answer; prefix: the continent of lanzhou is | a city in the united states . </s>  -> answer: (abstain)  conf -
+    FP q008 [train] What state is Canada in?  gold: (decline)
+        rule subdivision_in -> field subdivision, outcome low_confidence; prefix: the state of canada is | a federal parliamentary republic . </s>  -> answer: federal parliamentary republic  conf -1.62
+
+  the prefix occurs but the generator drifted into a generic continuation:
+    FN q003 [train] What's Caracas' population?  gold: 3242000
+        rule population_poss -> field population, outcome no_typed_answer; prefix: the population of caracas is | venezuela . </s>  -> answer: (abstain)  conf -
+    FN q024 [train] What is the population of Jamaica?  gold: 2824913
+        rule population_of -> field population, outcome no_typed_answer; prefix: the population of jamaica is | the jamaican dollar . </s>  -> answer: (abstain)  conf -
+    FN q047 [train] Who's The Gambia's president?  gold: adama barrow
+        rule leader_poss -> field leader, outcome low_confidence; prefix: the president of the gambia is | africa . </s>  -> answer: (abstain)  conf -2.00
+    FN q048 [train] What is the demonym of Coimbatore?  gold: coimbatorean
+        rule demonym_of -> field demonym, outcome low_confidence; prefix: the demonym of coimbatore is | asia . </s>  -> answer: (abstain)  conf -2.01
+
+  right kind of thing for the wrong entity:
+    FP q170 [train] Who is the governor-general of Australia?  gold: sam mostyn
+        rule leader_title -> field leader, outcome low_confidence; prefix: the governor-general of australia is | sam matekane . </s>  -> answer: sam matekane  conf -1.79
+
+  the continuation contained the right answer but extraction or normalisation lost it:
+    FP q015 [train] Which languages are official in Haiti?  gold: french and haitian creole
+        rule language_spoken -> field official_language, outcome low_confidence; prefix: the official language of haiti is | french . </s>  -> answer: french  conf -1.97
+    FP q019 [train] Where is Qingyuan?  gold: people 's republic of china
+        rule country_where -> field country, outcome low_confidence; prefix: the country of qingyuan is | guangdong . </s>  -> answer: guangdong  conf -1.72
+    FP q032 [train] What is the government of Dominican Republic?  gold: unitary presidential republic
+        rule government_of -> field government, outcome low_confidence; prefix: the government of the dominican republic is | the dominican republic . </s>  -> answer: dominican republic  conf -1.71
+    FP q057 [train] What type of government does Algeria have?  gold: unitary semi-presidential republic
+        rule government_type -> field government, outcome low_confidence; prefix: the government of algeria is | algiers . </s>  -> answer: algiers  conf -1.93
+
+  the gold answer itself was ambiguous:
+    FP q050 [train] What's Vanuatu's largest city?  gold: capital
+        rule largest_city_poss -> field largest_city, outcome low_confidence; prefix: the largest city of vanuatu is | the vatu . </s>  -> answer: vatu  conf -1.44
+    FP q185 [heldout] What language is spoken in South Africa?  gold: 12 languages , khoe languages , nama and khoisan languages
+        rule language_spoken -> field official_language, outcome low_confidence; prefix: the official language of south africa is | headquartered in lusaka . </s>  -> answer: headquartered  conf -1.91
+
+Error categories, gen1 sample (threshold -1.42): no_rule 9, prefix_unseen 60, generic 91, wrong_entity 2, extraction 1, gold_ambiguous 2, below_threshold 2
+
+Error categories, gen2 best-of-20 (threshold -1.80): no_rule 9, prefix_unseen 62, generic 34, wrong_entity 3, extraction 17, gold_ambiguous 2, below_threshold 5
