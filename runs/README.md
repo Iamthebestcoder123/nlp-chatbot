@@ -1,6 +1,6 @@
 # Saved evaluation outputs
 
-Licence: CC BY-SA 4.0. These files contain gold questions, answers and model output derived from Wikipedia text (see `data/README.md`).
+Licence: CC BY-SA 4.0 (see `data/LICENSE`). These files contain gold questions, answers and model output derived from Wikipedia text (see `data/README.md`).
 
 Every number in the README and in `docs/evaluation-report.md` comes from these files (default seed 461). Two commands regenerate the tables from the saved traces in seconds, without loading the model:
 

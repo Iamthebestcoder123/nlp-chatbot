@@ -3,12 +3,12 @@
 A command-line chatbot that answers factual questions about countries and cities, built from scratch in pure Python with no machine-learning libraries:
 
 - **an ELIZA-style rule layer** turns a question into a declarative sentence prefix (*"What is the capital of Switzerland?"* → `the capital of switzerland is`);
-- **a statistical 5-gram language model**, trained on 1,014 Wikipedia articles, continues the prefix;
+- **a statistical 5-gram language model**, trained on the 914-article training split of a corpus of 1,014 Wikipedia articles, continues the prefix;
 - **the answer is extracted, type-checked and scored**, and the bot abstains ("I'm not sure") when its confidence is too low.
 
 The project also includes a full **evaluation framework**:
 - perplexity-based tuning of the decoding parameters;
-- a 202-question hand-built gold set;
+- a 202-question gold set, generated semi-automatically from the corpus's fact sentences (`code/make_gold.py`), with hand-written unanswerable questions;
 - precision / recall / accuracy against a baseline;
 - a per-rule usefulness analysis;
 - a categorised error analysis.
@@ -142,7 +142,7 @@ The abstentions are real behaviour, not cherry-picked away.
 ## Evaluation and verified results
 
 All figures come from files in `runs/` and are recomputed by the scripts.
-- `python code/eval_qa.py report` reproduces `runs/eval2_report.txt`.
+- `python code/eval_qa.py report` reproduces every metric in `runs/eval2_report.txt`. Only the printed gold-set SHA-256 checksum differs on a fresh clone. The recorded value was computed on the original file with Windows (CRLF) line endings, and Git normalises line endings to LF, so the same content hashes differently (see [`data/README.md`](data/README.md)).
 - `python code/eval_generation.py --part summary` reproduces the tables in `runs/eval1_k.txt`.
 
 The full write-up is [`docs/evaluation-report.md`](docs/evaluation-report.md).
@@ -228,6 +228,8 @@ docs/      evaluation report and reproduction commands
 
 | What | Licence |
 | :- | :- |
-| Source code (`code/`, `tests/`) | **MIT**, see [`LICENSE`](LICENSE) |
-| Corpus, gold sets and model (`data/`), and evaluation traces (`runs/`) | **CC BY-SA 4.0**: adapted from Wikipedia; attribution in [`data/README.md`](data/README.md) and the article list in [`data/SOURCES.md`](data/SOURCES.md) |
+| Source code (`code/`, `tests/`) | **MIT**, see [`LICENSE`](LICENSE). The MIT licence covers only these two folders |
+| Corpus, gold sets and model (`data/`), and evaluation traces (`runs/`) | **CC BY-SA 4.0**, see [`data/LICENSE`](data/LICENSE): adapted from Wikipedia; attribution in [`data/README.md`](data/README.md) and the article list in [`data/SOURCES.md`](data/SOURCES.md) |
 | Documentation (`README.md`, `docs/`) | Not licensed for reuse (all rights reserved); it quotes short corpus excerpts, which remain CC BY-SA 4.0 |
+
+GitHub labels the whole repository "MIT" because it reads only the root `LICENSE` file. The data, the model and the evaluation traces are **not** MIT-licensed; they remain under CC BY-SA 4.0.

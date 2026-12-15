@@ -8,14 +8,22 @@
 | `corpus/{train,dev,test}.facts.txt` | The same fact sentences, one per line, per split | reference |
 | `corpus/train.all.txt` | The training split (prose + facts, 34 MB): checks whether a prefix occurs in training (error analysis) | `eval_qa.py report` |
 | `corpus/dev.all.txt` | The dev split: perplexity of interpolation-weight settings | `eval_generation.py --part weights` |
-| `gold/gold.csv` | The evaluation gold set: 202 questions (168 answerable, 34 that should be declined) | `eval_qa.py` |
+| `gold/gold.csv` | The evaluation gold set: 202 questions (168 answerable, 34 that should be declined); see [How the gold set was made](#how-the-gold-set-was-made) | `eval_qa.py` |
 | `gold/tune.csv` | A separate 50-question set used only to choose the confidence threshold | `eval_qa.py` |
 
 ## Where the corpus comes from
 
 - **Source.** 1,014 English Wikipedia articles about countries and cities, downloaded through the MediaWiki API (https://en.wikipedia.org/w/api.php) in an earlier stage of the project. That collection code is not included here.
 - **Processing.** The articles were cleaned, lower-cased and tokenised (punctuation split off), then split 90/5/5 **by page**, so held-out entities never appear in training. Infobox fields were turned into one templated fact sentence each (`the capital of canada is ottawa .`).
-- **Model.** The model was trained on the training split only.
+- **Model.** The model was trained on the training split only: 914 of the 1,014 articles. The other 100 (50 dev, 50 test) are held out.
+
+## How the gold set was made
+
+The gold set was **generated semi-automatically** by `code/make_gold.py`, not written question by question.
+- **Answerable questions (168)** are generated from the corpus's templated fact sentences (`corpus/facts.tsv`): the script picks fact sentences and turns each into a question using several hand-written phrasings per fact type. The gold answer is the value stated in the fact sentence.
+- **Unanswerable questions (34)** were hand-written: fictional places, real places the corpus doesn't cover, inapplicable questions and off-topic questions.
+- The script was run once, and its output was frozen before any chatbot run on it. The tuning set was built the same way, from different pages.
+- "Hand-written" means written individually rather than generated from fact sentences. Like the rest of the project, they were written with Claude Code's assistance.
 
 ## Gold set columns
 
@@ -25,6 +33,6 @@
 
 ## Licence and attribution
 
-The text in `corpus/`, and the gold questions and answers derived from it, are adapted from **Wikipedia** articles by Wikipedia contributors (https://en.wikipedia.org); the 1,014 source articles are listed, with links, in [`SOURCES.md`](SOURCES.md). They are licensed under the **Creative Commons Attribution-ShareAlike 4.0 International licence** (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/). Changes made: text extraction, cleaning, lower-casing, tokenisation, splitting, and conversion of infobox fields into templated sentences. Under the ShareAlike terms, these files may be redistributed only under CC BY-SA 4.0 (or a compatible licence).
+The licence notice is in [`LICENSE`](LICENSE) in this folder. The text in `corpus/`, and the gold questions and answers derived from it, are adapted from **Wikipedia** articles by Wikipedia contributors (https://en.wikipedia.org); the 1,014 source articles are listed, with links, in [`SOURCES.md`](SOURCES.md). They are licensed under the **Creative Commons Attribution-ShareAlike 4.0 International licence** (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/). Changes made: text extraction, cleaning, lower-casing, tokenisation, splitting, and conversion of infobox fields into templated sentences. Under the ShareAlike terms, these files may be redistributed only under CC BY-SA 4.0 (or a compatible licence).
 
-The language model in `model/` consists of n-gram counts computed from that text. It is distributed under the same CC BY-SA 4.0 terms as a precaution. The evaluation traces in `runs/` contain gold questions, answers and model continuations derived from the same text, and are also CC BY-SA 4.0. The source code is licensed separately (MIT, see `../LICENSE`).
+The language model in `model/` consists of n-gram counts computed from that text. It is distributed under the same CC BY-SA 4.0 terms as a precaution. The evaluation traces in `runs/` contain gold questions, answers and model continuations derived from the same text, and are also CC BY-SA 4.0. The source code in `code/` and `tests/` is licensed separately (MIT, see `../LICENSE`). The MIT licence does not apply to anything in `data/` or `runs/`.

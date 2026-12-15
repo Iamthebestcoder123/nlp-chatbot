@@ -1,0 +1,41 @@
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+
+Scope
+-----
+This notice applies to:
+  - everything in the data/ folder: the corpus (data/corpus/), the gold
+    question sets (data/gold/) and the language model (data/model/);
+  - the evaluation outputs in the runs/ folder.
+
+It does NOT apply to the source code in code/ and tests/, which is licensed
+separately under the MIT licence (see ../LICENSE). The MIT licence does not
+apply to any file covered by this notice.
+
+Attribution
+-----------
+The corpus text is adapted from English Wikipedia articles by Wikipedia
+contributors (https://en.wikipedia.org). The 1,014 source articles are listed,
+with links, in data/SOURCES.md.
+
+Changes made
+------------
+Text extraction, cleaning, lower-casing, tokenisation, splitting by article
+into training / dev / test sets, and conversion of infobox fields into
+templated fact sentences. The gold question sets were generated from those
+fact sentences, with additional hand-written questions. The language model
+consists of n-gram counts computed from the training split; it is placed
+under this licence as a precaution. The evaluation outputs in runs/ contain
+gold questions, answers and model output derived from the same text.
+
+Licence
+-------
+These files are licensed under the Creative Commons Attribution-ShareAlike
+4.0 International licence. To view a copy of the licence, visit
+https://creativecommons.org/licenses/by-sa/4.0/
+(full legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode).
+
+Under its ShareAlike terms, adapted versions of these files may be
+distributed only under CC BY-SA 4.0 or a compatible licence.
+
+No warranties are given. Wikipedia and its contributors do not endorse this
+project or this use of their work.
